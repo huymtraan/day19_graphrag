@@ -1,0 +1,837 @@
+List of mergers and acquisitions by Meta Platforms
+Meta Platforms (formerly Facebook, Inc.) is a technology company that has acquired 91 other companies, including
+WhatsApp. The WhatsApp acquisition closed at a steep $16 billion; more than $40 per user of the platform. Meta
+also purchased the defunct company ConnectU in a court settlement and acquired intellectual property formerly held
+by rival Friendster. The majority of the companies acquired by Meta are based in the United States, and in turn, a         Meta Platforms logo
+large percentage of these companies are based in or around the San Francisco Bay Area. Meta has also made
+investments in LuckyCal and Wildfire Interactive.
+
+Most of Meta's acquisitions have primarily been "talent acquisitions" and acquired products are often shut-down. In 2009, Meta (as Facebook) CEO Mark
+Zuckerberg posted a question on Quora, titled "What startups would be good acquisitions for Facebook?", receiving 79 answers.[1][2] He stated in 2010 that "We
+have not once bought a company for the company. We buy companies to get excellent people... In order to have a really entrepreneurial culture one of the key
+things is to make sure we're recruiting the best people. One of the ways to do this is to focus on acquiring great companies with great founders."[3] The
+Instagram acquisition, announced on April 9, 2012, appears to have been the first exception to this pattern.[4] While continuing with a pattern of primarily talent
+acquisitions, other notable product focused acquisitions include the $19 billion WhatsApp acquisition and the $2 billion Oculus VR acquisition.
+Acquisitions
+
+                                                                  Acquired for       Talent                           Used as /
+Number      Company          Location             Acquired on                                       Related to                       Ref.
+                                                                    (USD)           acquired                       integrated with
+                             USA,                                                                                  name change
+         facebook.com                        August 23, 2005                                                                         [5][6]
+1                        Boston,                                        200,000         —                —         from
+         domain name
+                         Massachusetts                                                                             Thefacebook.com
+
+                                                                                                    Y
+                              USA,
+                                             July 19, 2007                        Blake Ross,       Combinator,                       [7]
+2        Parakey         Mountain View,                                —                                           Facebook Mobile
+                                                                                  Joe Hewitt        Sequoia
+                         California
+                                                                                                    Capital
+
+                            USA,
+                                             June 23, 2008                                                         (Court            [8][9]
+3        ConnectU        Cambridge,                                  31,000,000         —           i2Hub
+                                                                                                                   settlement)
+                         Massachusetts
+                                                                                  Paul Buchheit,
+                                                                                  Bret Taylor,
+                              USA,                                                                  Benchmark
+                                             August 10, 2009                      Jim Norris,                                        [10]
+4        FriendFeed      Mountain View,                              47,500,000                     Capital, ex-          —
+                                                                                  Sanjeev
+                         California                                                                 Google
+                                                                                  Singh, 8
+                                                                                  others
+
+                             Malaysia,                                            2 engineers
+5        Octazen         Taman Melawati,     February 19, 2010         —          (remote                —         Websluths         [11]
+                         Kuala Lumpur                                             workers)
+
+                              USA, San                                                              Y
+                                             March 2, 2010                        Sam Odio,                                          [12]
+6        Divvyshot       Francisco,                                    —                            Combinator,    Facebook Photos
+                                                                                  Paul Carduner
+                         California                                                                 AngelList
+                              USA,
+                         Mountain View,
+7
+         Friendster
+                         California /        May 13, 2010            40,000,000         —                —                —          [13]
+         patents
+                              Malaysia,
+                         Kuala Lumpur
+
+                             USA, San        May 26, 2010                         Kent Libbey,      Elm Street                       [14]
+8        ShareGrove                                                    —                                           Facebook Groups
+                         Mateo, California                                        Adam Wolff        Ventures
+
+                              USA, New                                            Tom Alison,
+                                             July 6, 2010                                                          Facebook          [15]
+9        Zenbe           York, NY, New                                 —          Will Bailey,           —
+                                                                                                                   Messenger
+                         York                                                     Robert Kieffer
+                                                                                  Charles Lin,
+                              USA, San
+                                             July 8, 2010                         Carl Sjogreen,                                     [16]
+10       Nextstop        Francisco,                                   2,500,000                     ex-Google             —
+                                                                                  Adrian
+                         California
+                                                                                  Graham
+
+                                                                                  Gokul
+                              USA,                                                                  Merus
+                                             August 15, 2010                      Rajaram, Giri                                      [17]
+11       Chai Labs       Mountain View,                              10,000,000                     Capital, ex-          —
+                                                                                  Rajaram,
+                         California                                                                 Google
+                                                                                  others
+
+                                                                                  Saadiq
+                              USA,
+                                             August 20, 2010                      Rodgers-King,     RRE                              [18]
+12       Hot Potato      Brooklyn, New                             ~10,000,000                                     Facebook Places
+                                                                                  Justin Shaffer,   Ventures
+                         York
+                                                                                  6 others
+                              USA,
+                         Dumbo,              October 29, 2010                                       RRE                              [19]
+13       Drop.io                                                   ~10,000,000    Sam Lessin                              —
+                         Brooklyn, New                                                              Ventures
+                         York
+
+                              USA,
+14
+         FB.com domain
+                         Washington,         November 15, 2010        8,500,000         —                —                —          [20]
+         name
+                         D.C.
+
+                             USA,
+15       Rel8tion        Seattle,            January 25, 2011    undisclosed      Peter Wilson           —                —          [21]
+                         Washington
+                                                                                  Jonathan
+                              USA, Palo      March 2, 2011                        Perlow, Lucy                     Facebook          [22]
+16       Beluga                                                  undisclosed                             —
+                         Alto, California                                         Zhang, Ben                       Messenger
+                                                                                  Davenport
+
+                             Israel, Tel     March 20, 2011                                                                          [23]
+17       Snaptu                                                      70,000,000         —                —         —
+                         Aviv
+
+                              USA, San
+18       RecRec          Francisco,          March 24, 2011      undisclosed            —
+                                                                                                    Dogpatch
+                                                                                                                          —          [24]
+                                                                                                    Labs
+                         California
+
+                                                                                  Nicholas
+                            USA, SoHo,       April 27, 2011                                                                          [25]
+19       DayTum                                                  undisclosed      Felton, Ryan           —                —
+                         New York City
+                                                                                  Case
+                                                                                  Koen Bok,
+                                                                                  Dirk Stoop,
+                            Netherlands,     June 9, 2011                         Jasper                                             [26]
+20       Sofa                                                    undisclosed                             —                —
+                         Amsterdam                                                Hauser, Hugo
+                                                                                  van Heuven,
+                                                                                  Jorn van Dijk
+                                                                                 Bryan
+                                                                                 O'Sullivan and
+                            USA, New       June 9, 2011                                                                       [27]
+21   MailRank                                                  undisclosed       Bethanye          —          —
+                        York, New York
+                                                                                 McKinney
+                                                                                 Blount
+                                                                                 Co-founders
+                             USA, San
+                                           August 2, 2011                        Mike Matas                               [28][29][30]
+22   Push Pop Press     Francisco,                             undisclosed                         —          —
+                                                                                 and Kimon
+                        California
+                                                                                 Tsinteris
+
+                             USA,                                                Co-
+23   Friend.ly          Mountain View,     October 10, 2011    undisclosed       founder/CEO       —          —           [31][32][33]
+                        California                                               Ed Baker
+
+                                                                                 Founder and
+                             USA, San                                            CEO Charles
+                                           November 8, 2011                                            Mobile               [34][35]
+24   Strobe             Francisco,                             undisclosed       Jolley, other     —
+                                                                                                       engineering team
+                        California                                               Strobe
+                                                                                 employees
+
+
+25   Gowalla
+                            USA, Austin,   December 2, 2011    —                       —           —          —               [36]
+                        Texas
+
+
+26   Caffeinatedmind
+                             USA,          February 20, 2012          —                —           —          —               —
+                        California
+
+                             USA, San
+27   Instagram          Francisco,         April 9, 2012        1,000,000,000          —           —          —               —
+                        California
+
+                             USA, San
+28   Tagtile            Francisco,         April 13, 2012      undisclosed
+                                                                                 Tagtile's
+                                                                                                   —          —             [37][38]
+                                                                                 founders
+                        California
+
+                                                                                 Andrea
+                             USA, San
+                                           May 5, 2012                           Vaccari,              Facebook Nearby      [39][40]
+29   Glancee            Francisco,                             undisclosed                         —
+                                                                                 Alberto Tretti,           Friends
+                        California
+                                                                                 Gabriel Grisé
+                                                                                 Thai Tran,
+                            UK, London,    May 15, 2012                          Nilesh Patel,                                [41]
+30   Lightbox.com                                              undisclosed                         —          —
+                        England                                                  Five
+                                                                                 employees
+
+                             USA, San
+31   Karma              Francisco,         May 21, 2012        undisclosed
+                                                                                 Lee Linden,
+                                                                                                   —   Facebook Gifts         [42]
+                                                                                 Ben Lewis
+                        California
+
+                            Israel, Tel    June 18, 2012                                                                    [43][44]
+32   Face.com                                                      100,000,000         —           —          —
+                        Aviv
+
+                                                                                 Avichal Garg,
+                             USA, San
+                                           July 14, 2012                         Curtis                Mobile                 [45]
+33   Spool              Francisco,                             undisclosed                         —
+                                                                                 Spencer, Six          engineering team
+                        California
+                                                                                 employees
+                              Canada,
+                                           July 20, 2012                         Two                   Facebook's             [46]
+34   Acrylic Software   Vancouver,                             undisclosed                         —
+                                                                                 employees             design team
+                        British Columbia
+
+                             USA, San
+35   Threadsy           Francisco,         August 24, 2012     undisclosed             —           —          —               [47]
+                        California
+
+                            USA,
+36   Atlas Solutions    Seattle,           February 28, 2013    <100,000,000           —           —          —               [48]
+                        Washington
+                           USA,
+37   osmeta             Mountain View,     March 2013                 —          17 engineers      —          —               [49]
+                        CA
+
+                                                                                 Jonathan
+     Storylane               USA, Palo     March 2013                                                                         [50]
+38                                                                    —          Gheller, 5        —          —
+     (Mixtent)          Alto, CA
+                                                                                 engineers
+
+                             USA, New
+39   Hot Studio
+                        York, New York,    March 14, 2013             —                —           —          —               [51]
+                        San Francisco,
+                        California
+                             USA,
+40   Spaceport          Burlingame,        April 23, 2013             —                —           —          —               [52]
+                        California
+
+                             USA, San
+41   Parse              Francisco,         April 25, 2013           85,000,000         —           —          —               [53]
+                        California
+
+                            UK, London,    July 18, 2013                                                                      [54]
+42   Monoidics                                                        —                —           —          —
+                        England
+
+                             USA,
+43   Jibbigo            Pittsburgh,        August 12, 2013            —                —           —          —               [55]
+                        Pennsylvania
+
+                            Israel, Tel    October 13, 2013                       Guy Rosen,                                  [56]
+44   Onavo                                                            —                            —          —
+                        Aviv                                                        CEO
+                            USA, San
+45   SportStream       Francisco,          December 17, 2013         —                —               —              —                 [57]
+                       California
+                           India,
+46   Little Eye Labs   Bengaluru,          January 8, 2014         15,000,000         —               —              —                [58][59]
+                       Karnataka
+
+                           USA, New        January 13, 2014                                                                            [60]
+47   Branch                                                        15,000,000         —               —              —
+                       York, New York
+
+                            USA,                                                Co-founder
+48   WhatsApp          Mountain View,      February 19, 2014   19,000,000,000   and CEO Jan           —              —                [61][62]
+                       California                                               Koum
+
+                                                                                Co-founders
+                                                                                Palmer
+                                                                                Luckey and
+                            USA, Irvine,   March 25, 2014                       Brendan Iribe,                                        [63][64]
+49   Oculus VR                                                  2,000,000,000                         —         Reality Labs
+                       California                                               Engineer
+                                                                                Chris Dycus,
+                                                                                and CTO John
+                                                                                D. Carmack
+                           UK,
+50   Ascenta           Somerset,           March 27, 2014          20,000,000         —               —              —                 [65]
+                       England
+
+                            USA, Palo                                           Santanu
+51   Salorix                               April 14, 2014       undisclosed                           —        Facebook Ads
+                       Alto, CA                                                 Bhattacharya
+
+                                                                                                              Moves mobile
+                           Finland,        April 24, 2014                                                                         [66][67][68][69]
+52   ProtoGeo Oy                                               undisclosed            —               —       app; discontinued
+                       Helsinki
+                                                                                                              in July 2018
+
+
+53   PrivateCore
+                            USA, Palo      August 7, 2014      undisclosed            —               —              —                 [70]
+                       Alto, California
+
+                            USA, San
+                                           August 14, 2014      400,000,000 -                                                          [71]
+54   LiveRail          Francisco,                                                     —               —              —
+                                                                 500,000,000
+                       California
+
+                            USA,
+55
+     WaveGroup
+                       Burlingame,         August 26, 2014     undisclosed            —               —              —                 [72]
+     Sound
+                       California
+
+                            USA, Palo      January 6, 2015                                                                             [73]
+56   Wit.ai                                                    undisclosed            —               —              —
+                       Alto, California
+
+     Quickfire             USA, San        January 8, 2015                                                                             [74]
+57                                                             undisclosed            —               —              —
+     Networks          Diego, California
+
+                            USA,
+58   TheFind, Inc.     Mountain View,      March 14, 2015      undisclosed            —               —              —                 [75]
+                       California
+
+                           UK, London,     May 26, 2015                                                                                [76]
+59   Surreal Vision                                            undisclosed            —               —              —
+                       England
+
+                            US,
+60   Endaga            Oakland,            October 3, 2015     undisclosed            —               —              —                 [77]
+                       California
+
+                          Israel, Kfar     July 16, 2015                                                                               [78]
+61   Pebbles                                                       60,000,000         —               —              —
+                       Saba
+
+                                                                                CEO, Eugene
+                                                                                Nevgen,
+                                                                                Sergey
+     MSQRD                 Belarus,        March 9, 2016                                                                              [79][80]
+62                                                             undisclosed      Gonchar,              —              —
+     (Masquerade)      Minsk
+                                                                                Eugene
+                                                                                Zatepyakin
+                                                                                (co-founders)
+
+                           UK,                                                                                                         [81]
+63   Two Big Ears                          May 23, 2016        undisclosed            —               —              —
+                       Scotland
+     Nascent                US,                                                                                                        [82]
+64                                         Sep 19, 2016        undisclosed            —               —              —
+     Objects           California
+
+                           Ireland,
+65   Infiniled                             October 10, 2016    undisclosed            —               —              —
+                       Cork
+
+66   CrowdTangle           USA             November 11, 2016   undisclosed            —               —              —                [83][84]
+
+
+                            USA,                                                                 Carnegie
+                                                                                Fernando De                                            [85]
+67   Faciometrics      Pittsburgh,         November 16, 2016   undisclosed                       Mellon              —
+                                                                                la Torre
+                       Pennsylvania                                                              University
+
+68   Zurich Eye            Switzerland     November 2016       undisclosed            —               —       Oculus VR                [86]
+
+
+                            USA, Palo                                                                         Facebook                 [87]
+69   Ozlo                                  July 31, 2017       undisclosed            —               —
+                       Alto, California                                                                       Messenger
+
+70   Fayteq AG             Germany         August 2017         undisclosed            —               —       Facebook Live            [88]
+
+
+71   tbh                    USA,           October 16, 2017    undisclosed      CEO Nikita            —              —                 [89]
+                       Oakland,                                                 Bier, CTO Erik
+                       California                                               Hazzard, Kyle
+                                                                                Zaragoza,
+                                                                               Nicolas
+                                                                               Ducdodon
+
+                                                                               Bob Geiman,
+                         USA,
+                                                                               Ralph                                                     [90]
+72   Confirm         Boston,             January 23, 2018     undisclosed                            —              —
+                                                                               Rodriguez,
+                     Massachusetts
+                                                                               Walt Doyle
+                         UK, London,                                                                                                     [91]
+73   Bloomsbury AI                       July 2018                30,000,000         —               —              —
+                     England
+
+                         Israel, Tel                                           Oudi Antebi,                  Workplace by                [92]
+74   Redkix                              July 26, 2018           100,000,000                         —
+                     Aviv                                                      Roy Antebi                    Facebook
+
+                                                                               Randall
+                                                                               Bennett,
+                        USA,                                                   Justin Carter,   Y                                        [93]
+75   Vidpresso                           August 13, 2018      undisclosed                                           —
+                     Ogden, Utah                                               Pauli Ojala,     Combinator
+                                                                               Hassan
+                                                                               Salahuddin
+                                                                                     Ira
+                         USA,                                                                   University
+                                                                               Kemelmacher-                                              [94]
+76   Dreambit        Seattle,            September 2016       undisclosed                           of         Reality Labs
+                                                                                Shlizerman,
+                     Washington                                                                 Washington
+                                                                               Eli Shlizerman
+
+                                                                               George
+                                                                               Danezis,         University
+                         UK, London,                                                                         Facebook                    [95]
+77   Chainspace                          February 2019              —          Shehar Bano,     College
+                     England                                                                                 Blockchain
+                                                                               Alberto          London
+                                                                               Sonnino
+
+                          USA, San
+                                                                               Kavita Bala,                                              [96]
+78   GrokStyle       Francisco,          February 8, 2019     undisclosed                            —              —
+                                                                               Sean Bell
+                     California
+                                                                               Ido Arad,
+                         Israel, Tel                                                                                                     [97]
+79   Servicefriend                       September 2019       undisclosed      Shahar Ben            —       Novi
+                     Aviv
+                                                                               Ami
+
+                                                              undisclosed,
+                                                                               Thomas
+                          USA, New                            but reportedly
+                                                                               Reardon,                                                  [98]
+80   CTRL-labs       York City, New      September 2019       between $500                           —       Reality Labs
+                                                                               Patrick
+                     York                                     million and $1
+                                                                               Kaifosh
+                                                              billion
+
+                          USA, San
+                                                                                                             Facebook                    [99]
+81   Packagd         Francisco,          September 2019       undisclosed            —               —
+                                                                                                             Marketplace
+                     California
+                        Czech                                                                                                           [100]
+82   Beat Games                          November 2019        undisclosed            —               —       Oculus Studio
+                     Republic, Prague
+
+                         UK, London,                                                                                                  [101][102]
+83   Atlas ML                            December 2019        undisclosed            —               —              —
+                     England
+
+                        Spain,                                                                                                        [103][104]
+84   PlayGiga                            December 2019            70,000,000         —               —              —
+                     Madrid
+
+                          USA, Foster                                                                                                   [105]
+85   Sanzaru Games                       February 2020        undisclosed            —               —       Oculus Studio
+                     City, California
+
+     Scape               UK, London,                                                                                                    [106]
+86                                       February 2020           ~40,000,000         —               —       Reality Labs
+     Technologies    England
+                          USA, San
+87   Giphy           Francisco, New      May 15, 2020            400,000,000         —               —       Instagram                [107][108]
+                     York
+
+                        Sweden,                                                                                                         [109]
+88   Mapillary                           June 18, 2020        undisclosed            —               —              —
+                     Malmö
+                          USA, Irvine,                                                                                                  [105]
+89   Ready at Dawn                       June 22, 2020        undisclosed            —               —       Oculus Studio
+                     California
+
+     Lemnis              Singapore,                                            Pierre-Yves                                              [110]
+90                                       September 18, 2020   undisclosed                            —       Reality Labs
+     Technologies    Singapore                                                 Laffont
+
+                         USA, New                                                                                                       [111]
+91   Kustomer                            November 30, 2020     1,000,000,000         —               —              —
+                     York, New York
+                          USA, San
+     Downpour                                                                                                                           [112]
+92                   Francisco,          April 30, 2021       undisclosed            —               —       Oculus Studio
+     Interactive
+                     California
+
+                        UK,                                                                                  Facebook         [113]
+93   Unit 2 Games                        June 4, 2021         undisclosed            —               —
+                     Leamington Spa                                                                          Gaming
+
+                         USA,                                                                                                 [114]
+94   BigBox VR       Seattle,            June 11, 2021        undisclosed            —               —       Oculus Studio
+                     Washington
+
+                          USA, New
+95   AI.Reverie      York, NY, New       October 11, 2021     undisclosed            —               —              —                   [115]
+                     York
+                          USA, Los
+96   Within          Angeles,            October 29, 2021     undisclosed            —               —       Oculus Studio              [116]
+                     California
+
+     Twisted Pixel                                                                                                                      [117]
+97                       USA             November 1, 2021     undisclosed            —               —       Oculus Studio
+     Games
+                                                                                       Leon Szeli,      Technical    Facebook Shops,
+                                  Germany,                                                                                               [118]
+ 98          Presize                             April 8, 2022        ~100,000,000     Tomislav         University   Instagram
+                               Munich
+                                                                                       Tomov            of Munich    Shopping
+                                    Germany,                                                                                                     [119]
+ 99          Lofelt                              September 2022       undisclosed            —               —              —
+                               Berlin
+
+ 100         Armature Studio       USA           October 11, 2022     undisclosed            —               —       Oculus Studio               [117]
+
+
+ 101         Camouflaj             USA           October 11, 2022     undisclosed            —               —       Oculus Studio               [117]
+
+
+ 102         Luxexcel              Netherlands   December 30, 2022    undisclosed            —               —       Oculus Studio               [120]
+
+
+                                                                                                                     Meta
+ 103         Play AI               USA           July 11, 2025        undisclosed            —               —       Superintelligence           [121]
+                                                                                                                     Labs
+
+                                                                                                                     Meta
+ 104         WaveForms             USA           August 8, 2025       undisclosed            —               —       Superintelligence           [122]
+                                                                                                                     Labs
+                                                                                                                     Meta Training
+ 105         Rivos                 USA           September 30, 2025   undisclosed            —               —       and Inference               [123]
+                                                                                                                     Accelerator
+
+ 106         Limitless             USA           December 5, 2025     undisclosed            —               —              —                    [124]
+
+
+ 107         Manus AI              Singapore     December 29, 2025    >2,000,000,000         —               —              —                    [125]
+
+
+                                                                                                                     Meta
+                                                                                       Matt Schlicht,                                            [126]
+ 108         Moltbook              USA           March 10, 2026       undisclosed                            —       Superintelligence
+                                                                                       Ben Parr
+                                                                                                                     Labs
+
+
+
+
+See also
+      List of largest mergers and acquisitions
+      Lists of corporate acquisitions and mergers
+
+
+References
+ 1. "What startups would be good acquisitions for Facebook?" (https://      12. "Facebook Buys Up Divvyshot To Make Facebook Photos Even
+    www.quora.com/What-startups-would-be-good-acquisitions-for-Fac              Better" (https://techcrunch.com/2010/04/02/facebook-buys-up-divvy
+    ebook). Quora.                                                              shot-to-make-facebook-photos-even-better/). TechCrunch. April 2,
+ 2. "Mark Zuckerberg" (https://www.quora.com/profile/Mark-Zuckerber             2010. Retrieved October 30, 2010.
+    g). Quora.                                                              13. "Facebook buys friendster patents for 40m" (https://web.archive.or
+ 3. "Why Facebook buys startups" (https://www.youtube.com/watch?v=              g/web/20100806102633/http://gigaom.com/2010/08/04/facebook-bu
+    OlBDyItD0Ak). YouTube. October 18, 2010. Archived (https://ghosta           ys-friendster-patents-for-40m/). GigaOm. August 4, 2010. Archived
+    rchive.org/varchive/youtube/20211221/OlBDyItD0Ak) from the                  from the original (http://gigaom.com/2010/08/04/facebook-buys-frie
+    original on December 21, 2021. Retrieved October 30, 2010.                  ndster-patents-for-40m/) on August 6, 2010. Retrieved October 30,
+ 4. "Facebook buys Instagram for $1 billion" (https://web.archive.org/w         2010.
+    eb/20120411095346/https://dealbook.nytimes.com/2012/04/09/face          14. "Facebook Acquires ShareGrove" (http://mashable.com/2010/05/2
+    book-buys-instagram-for-1-billion/). April 9, 2012. Archived from the       6/facebook-acquires-sharegrove/). Mashable. May 26, 2010.
+    original (https://dealbook.nytimes.com/2012/04/09/facebook-buys-in          Retrieved October 30, 2010.
+    stagram-for-1-billion/) on April 11, 2012. Retrieved April 11, 2012.    15. "Facebook Buys Yet Another NYC Startup -- Why Doesn't It Just
+ 5. Williams, Chris (October 1, 2007). "Facebook wins Manx battle for           Open An Engineering Office Here Already?" (https://www.businessi
+    face-book.com" (https://www.theregister.co.uk/2007/10/01/facebook           nsider.com/facebook-zenbe-2010-11). Business Insider. November
+    _domain_dispute/). The Register. London. Retrieved June 13,                 16, 2010. Retrieved January 9, 2018.
+    2008.|                                                                  16. "Facebook acquires social travel-recommendation site Nextstop" (ht
+ 6. "thefacebook.com becomes facebook.com for $200,000" (https://we             tps://techcrunch.com/2010/07/08/facebook-acquires-social-travel-re
+    b.archive.org/web/20111006093601/http://www.xtimeline.com/evt/vi            commendation-site-nextstop/). TechCrunch. July 8, 2010. Retrieved
+    ew.aspx?id=1391). Timeline of Facebook.com. Xtimeline.com.                  October 30, 2010.
+    August 23, 2005. Archived from the original (http://www.xtimeline.co    17. "Facebook Acquires Chai Labs, Gains 'Godfather of Google
+    m/evt/view.aspx?id=1391) on October 6, 2011.                                Adsense' " (https://www.pcmag.com/article2/0,2817,2367828,00.as
+ 7. "Facebook buys Parakey" (http://gigaom.com/2007/07/19/facebook-             p). PCMag. August 15, 2010. Retrieved October 30, 2010.
+    buys-parakey/). Gigaom. July 19, 2007. Retrieved October 30,            18. "Facebook acquires Hot Potato" (http://mashable.com/2010/08/20/f
+    2010.                                                                       acebook-acquires-hotpotato/). Mashable. August 20, 2010.
+ 8. "Judge Blocks Rival's Effort to Learn Value of Facebook's Stock" (ht        Retrieved October 30, 2010.
+    tp://www.law.com/jsp/article.jsp?id=1202446331523). New York            19. "Facebook Acquires Drop.io, Nabs Sam Lessin" (https://techcrunch.
+    Law Journal. March 17, 2010. Retrieved October 30, 2010.                    com/2010/10/29/facebook-acquires-drop-io-nabs-sam-lessin/).
+ 9. "The AP Reveals Details of Facebook/ConnectU Settlement With                TechCrunch. October 29, 2010. Retrieved October 30, 2010.
+    Greatest Hack Ever" (https://techcrunch.com/2009/02/11/the-ap-rev       20. "FB.com acquired by Facebook" (https://web.archive.org/web/2011
+    eals-details-of-facebookconnectu-settlement-with-best-hack-ever/).          0204210357/http://namemon.com/news/1-latest-news/115-fbcom-a
+    TechCrunch. February 11, 2009. Retrieved October 30, 2010.                  cquired-by-facebook). NameMon News. January 11, 2011. Archived
+10. "Facebook Acquires FriendFeed" (https://techcrunch.com/2009/08/1            from the original (http://namemon.com/news/1-latest-news/115-fbco
+    0/facebook-acquires-friendfeed/). TechCrunch. August 10, 2009.              m-acquired-by-facebook) on February 4, 2011.
+    Retrieved October 30, 2010.                                             21. "Facebook Acquires Mobile Advertising Company Out of Stealth
+11. "Octazen: What The Heck Did Facebook Just Buy Exactly, And                  Mode" (http://emoney.allthingsd.com/20110125/facebook-acquires-
+    Why?" (https://techcrunch.com/2010/02/19/octazen-what-the-heck-             mobile-advertising-company-out-of-stealth-mode/). AllThingsD.
+    did-facebook-just-buy-exactly-and-why/). TechCrunch. February 19,           January 25, 2011. Retrieved January 25, 2011.
+    2010. Retrieved October 30, 2010.                                       22. "Facebook Acquires Group Messaging Service Beluga In A Talent
+                                                                                AND Technology Deal" (https://techcrunch.com/2011/03/01/faceboo
+                                                                                k-beluga/). TechCrunch. March 1, 2011. Retrieved March 1, 2011.
+23. "Confirmed: Facebook Acquires Snaptu (For An Estimated $60 –            40. DesMarais, Christina (May 5, 2012). "Facebook Acquisition Points
+    $70 Million)" (https://techcrunch.com/2011/03/20/facebook-reported          to Future of More Phone Tracking" (https://web.archive.org/web/201
+    ly-acquires-snaptu-for-an-estimated-60-70-million/). TechCrunch.            20505170659/http://www.pcworld.com/article/255090/facebook_acq
+    March 20, 2011. Retrieved March 20, 2011.                                   uisition_points_to_future_of_more_phone_tracking.html). PCWorld.
+24. "Facebook Acq-hires Data Organization Startup Daytum" (https://te           Archived from the original (https://www.pcworld.com/article/255090/
+    chcrunch.com/2011/04/27/facebook-acq-hires-daytum/). April 27,              facebook_acquisition_points_to_future_of_more_phone_tracking.ht
+    2011.                                                                       ml) on May 5, 2012. Retrieved May 5, 2012.
+25. "Daytum's Dataviz Wizards, Nick Felton and Ryan Case, Join              41. "Facebook Hires Team From Android Photosharing App Dev
+    Facebook" (http://www.designtaxi.com/news/34630/Daytum-s-Data               Lightbox To Quiet Mobile Fears" (https://techcrunch.com/2012/05/1
+    viz-Wizards-Nick-Felton-and-Ryan-Case-Join-Facebook/).                      5/facebook-lightbox/). May 15, 2012.
+    DesignTaxi. April 27, 2011. Retrieved April 27, 2011.                   42. "Facebook stumbles, buys startup Karma" (http://www.theaustralia
+26. "Facebook Buys Sofa, A Software Design Team That Will Help                  n.com.au/australian-it/facebook-stumbles-buys-startup-karma/story-
+    Make Facebook More Beautiful" (https://techcrunch.com/2011/06/0             e6frgakx-1226361795547).
+    9/facebook-sofa/). TechCrunch. June 9, 2011. Retrieved June 9,          43. Levy, Ari (June 19, 2012). "Facebook acquires Face.com — stock
+    2011.                                                                       up 4.7 percent" (https://web.archive.org/web/20120619123827/htt
+27. "Facebook buys e-mail prioritiser MailRank" (https://web.archive.or         p://www.sfgate.com/cgi-bin/article.cgi?f=/c/a/2012/06/19/BUHV1P4
+    g/web/20111117142346/http://www.firstpost.com/tech/facebook-buy             13T.DTL&type=tech). San Francisco Gate. Archived from the
+    s-e-mail-prioritiser-mailrank-132586.html). FirstPost. November 16,         original (http://www.sfgate.com/cgi-bin/article.cgi?f=/c/a/2012/06/19/
+    2011. Archived from the original (http://www.firstpost.com/tech/face        BUHV1P413T.DTL&type=tech) on June 19, 2012. Retrieved
+    book-buys-e-mail-prioritiser-mailrank-132586.html) on November              June 19, 2012.
+    17, 2011. Retrieved November 16, 2011.                                  44. Gil (June 18, 2012). "Awesome News – Facebook Acquires
+28. Matas, Mike; Tsinteris, Kimon (August 2, 2011). "Push Pop Press             Face.com" (https://web.archive.org/web/20120619170605/http://fac
+    acquired by Facebook" (http://pushpoppress.com/about/). Push                e.com/blog/facebook-acquires-face-com/). Face.com. Archived from
+    Pop Pres. Retrieved May 5, 2012.                                            the original (http://face.com/blog/facebook-acquires-face-com/) on
+                                                                                June 19, 2012. Retrieved June 19, 2012.
+29. Reisinger, Don (August 2, 2011). "Facebook buys digital
+    bookmaker Push Pop Press" (https://news.cnet.com/8301-13506_3           45. "Facebook acquires mobile-bookmarking service Spool" (https://ne
+    -20087032-17/facebook-buys-digital-bookmaker-push-pop-press/).              ws.cnet.com/8301-1023_3-57472471-93/facebook-acquires-mobile-
+    CNET. Retrieved May 5, 2012.                                                bookmarking-service-spool/). CNET. July 14, 2012.
+30. Olivarez-Giles, Nathan (August 2, 2011). "Facebook buys iPad            46. "Facebook acquires Mac, iOS developer Acrylic Software" (https://n
+    book maker Push Pop Press [Updated]" (http://latimesblogs.latime            ews.cnet.com/8301-1023_3-57476876-93/facebook-acquires-mac-i
+    s.com/technology/2011/08/facebook-buys-apple-ipad-book-maker-p              os-developer-acrylic-software/). CNET. July 20, 2012.
+    ush-pop-press.html). Los Angeles Times. Retrieved May 5, 2012.          47. "Facebook Acquires Threadsy, Maker of Social Marketing Tool
+31. Protalinski, Emil (October 11, 2011). "Facebook acquires Q&A                Swaylo" (https://techcrunch.com/2012/08/24/facebook-threadsy/).
+    service Friend.ly" (https://web.archive.org/web/20111012141147/htt          Techcrunch. August 24, 2012.
+    p://www.zdnet.com/blog/facebook/facebook-acquires-q-a-service-fri       48. "Facebook Confirms It Will Acquire Atlas Advertiser Suite From
+    endly/4489). ZDNet. Archived from the original (https://www.zdnet.c         Microsoft To Close The Ad Spend Loop" (https://techcrunch.com/20
+    om/blog/facebook/facebook-acquires-q-a-service-friendly/4489) on            13/02/28/facebook-acquires-atlas/). Techcrunch. February 28,
+    October 12, 2011. Retrieved May 5, 2012.                                    2013.
+32. Gaudin, Sharon (October 10, 2011). "Facebook acquires start-up          49. "Confirmed: Facebook Has Acquired Osmeta, A Stealth Mobile
+    friend.ly" (https://web.archive.org/web/20111011144606/http://www.          Software Startup" (https://techcrunch.com/2013/04/10/has-faceboo
+    computerworld.com/s/article/9220696/Facebook_acquires_start_up              k-quietly-acquired-osmeta-a-stealth-mobile-software-startup/).
+    _friend.ly). Computerworld. Archived from the original (https://www.        TechCrunch. April 10, 2013.
+    computerworld.com/s/article/9220696/Facebook_acquires_start_up          50. "Facebook acquires Storylane, a brand-new blogging/sharing
+    _friend.ly) on October 11, 2011. Retrieved May 5, 2012.                     platform" (https://venturebeat.com/2013/03/08/facebook-acquires-st
+33. Hernandez, Barbara E. (October 13, 2011). "Facebook Acquires                orylane-a-brand-new-bloggingsharing-platform/). venturebeat.
+    Startup Friend.ly" (http://www.nbcbayarea.com/blogs/press-here/Fa           March 8, 2013.
+    cebook--131532863.html). NBC Bay Area. Retrieved May 5, 2012.           51. "Welcoming the Talented Team Behind Hot Studio" (https://www.fac
+34. Wauters, Robin (November 8, 2011). "Facebook Acquires Team                  ebook.com/notes/facebook-design/welcoming-the-talented-team-be
+    Behind HTML5 App Platform Strobe; SproutCore Lives On" (https://            hind-hot-studio/10151320205982793). Facebook. March 29, 2013.
+    techcrunch.com/2011/11/08/facebook-acquires-html5-app-delivery-         52. "Facebook Acqhires Team From HTML5 Game Platform
+    network-strobe-sproutcore-lives-on/). TechCrunch. Retrieved                 Spaceport.io, Which Will Keep Running" (https://techcrunch.com/20
+    May 5, 2012.                                                                13/04/23/facebook-acqhires-part-of-team-from-html5-game-platform
+35. Oreskovic, Alexi (November 8, 2011). "Facebook hires mobile tech            -spaceport-io-but-co-founder-will-keep-running-it/). TechCrunch.
+    developer team" (https://www.reuters.com/article/us-facebook-strob          April 23, 2013.
+    e-idUSTRE7A75A220111108). Reuters. Retrieved May 5, 2012.               53. "Welcoming Parse to Facebook" (https://developers.facebook.com/
+36. "Facebook's Acquisitions on its Journey to Perfection" (https://taxan       blog/post/2013/04/25/welcoming-parse-to-facebook/). Facebook.
+    dbusinessonline.villanova.edu/blog/facebooks-acquisitions-on-its-jo         April 25, 2013.
+    urney-to-perfection/). Villanova University. December 10, 2015.         54. "Facebook to Acquire Monoidics' Assets!" (http://www.monoidics.co
+37. MacMillan, Douglas (April 14, 2012). "Facebook Acquires Team                m/uncategorized/facebook-to-acquire-monoidics-assets).
+    Behind Customer-Loyalty App Tagtile" (https://www.bloomberg.com/            Monoidics. July 18, 2013.
+    news/2012-04-13/facebook-acquires-team-behind-customer-loyalty-         55. "Facebook Acquires "Mobile Technologies", Developer Of Speech
+    app-tagtile-1-.html). Bloomberg News. Retrieved May 5, 2012.                Translation App Jibbigo" (https://techcrunch.com/2013/08/12/facebo
+38. The Tagtile Team (April 12, 2012). "We are joining Facebook!" (http         ok-acquires-mobile-technologies-speech-recognition-and-jibbigo-ap
+    s://web.archive.org/web/20120504115645/http://tagtile.com/so-that-          p-developer/). TechCrunch. August 12, 2013.
+    happened.php). Tagtile. Archived from the original (http://tagtile.co   56. "Facebook Buys Mobile Data Analytics Company Onavo,
+    m/so-that-happened.php) on May 4, 2012. Retrieved May 5, 2012.              Reportedly For Up To $200M... And (Finally?) Gets Its Office In
+39. Protalinski, Emil (May 5, 2012). "Facebook acquires location-based          Israel" (https://techcrunch.com/2013/10/13/facebook-buys-mobile-a
+    social discovery startup Glancee" (https://web.archive.org/web/201          nalytics-company-onavo-and-finally-gets-its-office-in-israel/).
+    20508012258/http://www.zdnet.com/blog/facebook/facebook-acquir              TechCrunch. October 14, 2013.
+    es-location-based-social-discovery-startup-glancee/12566). ZDNet.       57. "Sporty Facebook acquires a San Francisco-based startup" (http://
+    Archived from the original (https://www.zdnet.com/blog/facebook/fa          www.woolor.com/thetechbook/sporty-facebook-acquires-a-san-fran
+    cebook-acquires-location-based-social-discovery-startup-glancee/1           cisco-based-startup/). Woolor. December 17, 2013.
+    2566) on May 8, 2012. Retrieved May 5, 2012.
+                                                                            58. "It's Official, Bengaluru Based Little Eye Labs Acquired by
+                                                                                Facebook" (https://web.archive.org/web/20140108070251/http://ww
+                                                                                w.nextbigwhat.com/facebook-acquires-little-eye-labs-297/).
+                                                                                NextBigWhat. January 8, 2013. Archived from the original (http://ww
+                                                                                w.nextbigwhat.com/facebook-acquires-little-eye-labs-297/) on
+                                                                                January 8, 2014.
+59. "Indian Startup Little Eye Labs Confirms Its Acquisition By            77. "Facebook Hires Founders Of Cellular-Network-In-A-Box Company
+    Facebook, Deal Worth $10-$15M" (https://techcrunch.com/2014/01/            Endaga" (https://techcrunch.com/2015/10/05/facebook-hires-founde
+    07/little-eye-labs-acquisition/). TechCrunch. January 7, 2014.             rs-of-cellular-network-in-a-box-company-endaga/). Techcrunch.
+    Retrieved March 26, 2014.                                                  Retrieved October 6, 2015.
+60. "Facebook Acquires Branch Media Team To Lead New                       78. "Facebook's Oculus to Pay About $60 Million for Gesture-Control
+    "Conversations" Group" (https://techcrunch.com/2014/01/13/facebo           Firm Pebbles" (https://blogs.wsj.com/digits/2015/07/16/facebook-to-
+    ok-acquires-branch/). TechCrunch. January 13, 2013.                        pay-about-60-million-for-gesture-control-firm-pebbles/). Wall Street
+61. "Facebook to Acquire WhatsApp" (https://web.archive.org/web/2014           Journal. July 16, 2015. Retrieved July 16, 2015.
+    0224184730/http://newsroom.fb.com/News/805/Facebook-to-Acquir          79. "Facebook acquires video filter app Msqrd" (http://www.techinsider.i
+    e-WhatsApp). Facebook. February 19, 2014. Archived from the                o/facebook-buys-popular-msqrd-face-swapping-app-2016-3/). Wall
+    original (http://newsroom.fb.com/News/805/Facebook-to-Acquire-W            Street Journal. March 9, 2016. Retrieved March 9, 2016.
+    hatsApp) on February 24, 2014.                                         80. Khrennikov, Ilya (March 3, 2016). "Leonardo DiCaprio Helped Make
+62. Etherington, Darrell (October 6, 2014). "Facebook Closes                   This Belarusian App Go Viral" (https://www.bloomberg.com/news/ar
+    WhatsApp Acquisition, Jan Koum To Match Zuckerberg's $1 Annual             ticles/2016-03-03/as-dicaprio-honed-oscar-speech-a-snapchat-com
+    Salary" (https://techcrunch.com/2014/10/06/facebook-closes-whats           petitor-mobilized). Bloomberg.com. Retrieved June 3, 2016.
+    app-acquisition/). TechCrunch. Retrieved October 8, 2025.              81. "Two Big Ears" (https://web.archive.org/web/20160526222942/htt
+63. "Facebook acquires Oculus VR" (https://www.facebook.com/zuck/p             p://www.twobigears.com/). www.twobigears.com. Archived from the
+    osts/10101319050523971?stream_ref=1). Facebook. March 25,                  original (http://www.twobigears.com) on May 26, 2016. Retrieved
+    2014.                                                                      May 23, 2016.
+64. King, Rachael (March 25, 2014). "Facebook's latest multi-billion       82. "Facebook Acquisitions complete list" (https://www.techwyse.com/bl
+    buy: 3D gaming company Oculus" (https://www.zdnet.com/article/fa           og/infographics/facebook-acquisitions-the-complete-list-infographi
+    cebooks-latest-multi-billion-buy-3d-gaming-company-oculus/)                c). www.techwyse.com. Retrieved August 19, 2017.
+    (blog). Between the Lines. United States: ZDNet. Archived (https://    83. "Facebook buys CrowdTangle, the tool publishers use to win the
+    web.archive.org/web/20140326000013/http://www.zdnet.com/faceb              internet" (https://www.theverge.com/2016/11/11/13594338/faceboo
+    ooks-latest-multi-billion-buy-3d-gaming-company-oculus-70000277            k-acquires-crowdtangle). The Verge. November 11, 2016.
+    10/) from the original on March 26, 2014.                                  Retrieved November 11, 2016.
+65. "Facebook to Acquire Ascenta" (https://web.archive.org/web/20160       84. Inside Facebook’s Data Wars (https://www.nytimes.com/2021/07/1
+    128213206/http://www.ascenta-hale.co.uk/). Facebook. March 27,             4/technology/facebook-data.html) The New York Times. 2021
+    2014. Archived from the original (http://www.ascenta-hale.co.uk/) on
+                                                                           85. "Facebook acquires FacioMetrics to add 'fun effects' to photos and
+    January 28, 2016. Retrieved November 11, 2014.
+                                                                               videos" (https://venturebeat.com/2016/11/16/facebook-acquires-faci
+66. Albergott, Reed (April 24, 2014). "With App Acquisition, Facebook          ometrics-to-add-fun-effects-to-photos-and-videos/). VentureBeat.
+    Enters Fitness Tracking Market" (https://blogs.wsj.com/digits/2014/0       November 16, 2016. Retrieved June 13, 2017.
+    4/24/with-app-acquisition-facebook-enters-fitness-tracking-market/).
+    Digits. The Wall Street Journal. Archived (https://web.archive.org/w   86. "Facebook  收购计算机视觉公司          Zurich Eye" (http://www.eepw.com.c
+    eb/20140425224456/http://blogs.wsj.com/digits/2014/04/24/with-ap           n/article/201611/340360.htm). www.eepw.com.cn. Retrieved
+    p-acquisition-facebook-enters-fitness-tracking-market/) from the           November 16, 2018.
+    original on April 25, 2014. Retrieved April 25, 2014.                  87. "Facebook Acquires AI Startup Ozlo" (https://www.entrepreneur.co
+67. Etherington, Darrell (April 24, 2014). "Facebook Acquires Fitness          m/video/298180). Entrepreneur. August 4, 2017. Retrieved
+    And Activity Tracking App Moves" (https://techcrunch.com/2014/04/          August 11, 2017.
+    24/facebook-acquires-activity-tracking-app-moves/). TechCrunch.
+    Retrieved February 10, 2021.
+                                                                           88. "Facebook  收购         ，将在直播中植入 技术
+                                                                                                Fayteq                  AR       " (http://www.sohu.c
+                                                                               om/a/164465790_599244). www.sohu.com. August 14, 2017.
+68. Wagner, Kurt (May 6, 2014). "Moves App Backtracks, Shares User             Retrieved November 16, 2018.
+    Data With Facebook" (https://mashable.com/2014/05/06/moves-dat         89. O'Brien, Sara Ashley (October 16, 2017). "Facebook acquires
+    a-sharing-facebook/). Mashable. Retrieved February 10, 2021.               beloved teen app 'tbh' " (https://money.cnn.com/2017/10/16/technol
+69. "Hello. tbh, We're Moving On" (https://about.fb.com/news/2018/07/h         ogy/business/facebook-tbh/index.html). CNNMoney. Retrieved
+    ello-tbh-moving-on/). About Facebook. July 2, 2018. Retrieved              October 21, 2017.
+    February 10, 2021.                                                     90. Wagner, Kurt (January 23, 2018). "Facebook bought a startup that
+70. Perez, Sarah (August 7, 2014). "Facebook Buys Secure Server                specializes in verifying government IDs" (https://www.recode.net/20
+    Technology Provider PrivateCore" (https://techcrunch.com/2014/08/          18/1/23/16925312/facebook-mark-zuckerberg-acquisition-confirm-s
+    07/facebook-buys-secure-server-technology-provider-privatecore/).          ecurity-drivers-licenses). Recode. Retrieved January 24, 2018.
+    TechCrunch. Retrieved August 7, 2014.
+                                                                           91. "Facebook  收购                 ，以提高自然语言处理能力打击假新
+                                                                                                 Bloomsbury AI
+71. Constine, Josh (August 14, 2014). "Facebook's $400M-$500M
+    Acquisition Of Video Ad Tech Startup LiveRail Is Now Official" (http      闻  " (https://www.sohu.com/a/239617148_118778). www.sohu.com.
+    s://techcrunch.com/2014/08/14/facebooks-400m-500m-acquisition-             July 6, 2018. Retrieved November 16, 2018.
+    of-video-ad-tech-startup-liverail-is-now-official/). TechCrunch.       92. "Facebook acquires Israeli co Redkix for $100m" (https://en.globes.
+    Retrieved September 24, 2015.                                              co.il/en/article-facebook-acquires-israeli-co-redkix-for-100m-100124
+72. "Facebook Acquires A Sound Studio To Help Power Its App                    7773). Globes. July 26, 2018. Retrieved July 29, 2018.
+    Factory" (https://techcrunch.com/2014/08/26/facebook-acquires-a-s      93. Constine, Josh (August 14, 2018). "Facebook buys Vidpresso's
+    ound-studio-to-help-power-its-app-factory/?ncid=rss&cps=gravity).          team and tech to make video interactive" (https://techcrunch.com/2
+    TechCrunch. Retrieved August 26, 2014.                                     018/08/13/facebook-vidpresso/). TechCrunch. Retrieved
+73. "Facebook acquires speech recognition startup Wit.ai" (https://then        December 23, 2020.
+    extweb.com/facebook/2015/01/05/facebook-acquires-speech-recog          94. "Allen School News » UW's Ira Kemelmacher-Shlizerman and Eli
+    nition-startup-wit-ai/). The Next Web. January 5, 2015. Retrieved          Shlizerman to timeshare with Facebook" (https://news.cs.washingto
+    January 6, 2015.                                                           n.edu/2016/11/01/uws-ira-kemelmacher-shlizerman-and-eli-shlizer
+74. "Facebook Acquires QuickFire Networks, A 'Pied Piper' For Video"           man-to-timeshare-with-facebook/). Retrieved February 3, 2022.
+    (https://techcrunch.com/2015/01/08/facebook-acquires-quickfire-net     95. "Facebook Makes First Blockchain Acquisition With Chainspace:
+    works-a-pied-piper-for-video/). TechCrunch. January 8, 2015.               Sources" (https://cheddar.com/videos/facebook-blockchain-acquisiti
+    Retrieved January 9, 2015.                                                 on-chainspace). Cheddar (TV channel). February 4, 2019.
+75. "Facebook Buys And Shuts Down Shopping Site TheFind To Boost               Retrieved February 5, 2019.
+    Commerce In Ads" (https://techcrunch.com/2015/03/13/to-boost-co        96. "Facebook picks up retail computer vision outfit GrokStyle" (https://t
+    mmerce-in-ads-facebook-buys-and-shuts-down-shopping-site-thefin            echcrunch.com/2019/02/08/facebook-picks-up-retail-computer-visio
+    d). TechCrunch. March 13, 2015. Retrieved March 13, 2015.                  n-outfit-grokstyle/). TechCrunch. February 8, 2019. Retrieved
+76. "Oculus acquires 3D mapping company Surreal Vision to turn                 February 9, 2019.
+    reality into a video game" (https://www.theverge.com/2015/5/26/866     97. "Facebook has acquired Servicefriend, which builds 'hybrid'
+    2107/oculus-acquires-surreal-vision-computer-vision-company).              chatbots, for Calibra customer service" (https://techcrunch.com/201
+    The Verge. Retrieved May 27, 2015.                                         9/09/21/facebook-servicefriend/). TechCrunch. September 21,
+                                                                               2019. Retrieved September 22, 2019.
+ 98. "Facebook just bought a brain-computer interface startup" (https://fu 113. "Facebook buys studio behind Roblox-like Crayta gaming platform"
+     turism.com/the-byte/facebook-brain-computer-startup). Futurism.               (https://techcrunch.com/2021/06/04/facebook-buys-studio-behind-ro
+     September 24, 2019. Retrieved September 24, 2019.                             blox-like-crayta-gaming-platform/). TechCrunch. June 4, 2021.
+ 99. "Facebook Acquires Video Commerce Startup 'Packagd' to Help                   Retrieved June 9, 2021.
+     Boost In-Stream Buying Options" (https://www.socialmediatoday.co 114. Verdu, Mike. "Welcoming BigBox VR to Facebook" (https://www.ocu
+     m/news/facebook-acquires-video-commerce-startup-packagd-to-hel                lus.com/blog/welcoming-bigbox-vr-to-facebook/). www.oculus.com.
+     p-boost-in-stream/569542/). Social Media Today. Retrieved                     Retrieved June 11, 2021.
+     December 22, 2019.                                                       115. "Facebook quietly acquires synthetic data startup AI.Reverie" (http
+100. "Facebook buys VR studio behind Beat Saber" (https://techcrunch.c             s://venturebeat.com/2021/10/11/facebook-quietly-acquires-synthetic
+     om/2019/11/26/facebook-buys-the-vr-studio-behind-beat-saber/).                -data-startup-ai-reverie/). VentureBeat. October 12, 2021. Retrieved
+     Techcrunch. November 26, 2019. Retrieved November 26, 2019.                   October 16, 2021.
+101. "Facebook quietly acquired another UK AI startup and almost no           116. "Meta (Facebook) is buying Within, creators of the 'Supernatural'
+     one noticed" (https://techcrunch.com/2020/02/10/facebook-quietly-a            VR fitness app" (https://techcrunch.com/2021/10/29/meta-facebook
+     cquired-atlast-ml/). Techcrunch. February 10, 2020. Retrieved                 -is-buying-within-creators-of-the-supernatural-vr-fitness-app/).
+     November 29, 2024.                                                            TechCrunch. October 29, 2021. Retrieved October 29, 2021.
+102. "13 acquisitions highlight Big Tech's AI talent grab in 2020" (https://v 117. Statt, Nick (October 11, 2022). "Meta acquires three new VR game
+     enturebeat.com/ai/13-acquisitions-highlight-big-techs-ai-talent-grab-         developers for Oculus Studios" (https://www.protocol.com/bulletins/
+     in-2020/). VentureBeat. December 25, 2020. Retrieved                          meta-oculus-studios-game-developer). Protocol.com. Protocol.
+     February 25, 2024.                                                            Retrieved October 12, 2022.
+103. "Facebook Acquires Cloud Gaming Company PlayGiga" (https://ww 118. "Die Höhle der Löwen: Facebook-Konzern Meta kauft "Presize" -
+     w.finsmes.com/2019/12/facebook-acquires-cloud-gaming-company-                 Mega-Deal für Gründer" (https://www.tz.de/tv/hoehle-der-loewen-fa
+     playgiga.html). Finsems. December 19, 2019. Retrieved                         cebook-konzern-meta-kauft-presize-millionendeal-fuer-gruender-vo
+     December 22, 2019.                                                            x-zr-91484361.html). www.tz.de (in German). April 20, 2022.
+104. Rodriguez, Salvador (December 18, 2019). "Facebook acquires                   Retrieved July 9, 2023.
+     Spanish cloud video gaming company PlayGiga" (https://www.cnbc. 119. Salvador Rodriguez (September 2, 2022). "Meta Acquires Berlin
+     com/2019/12/18/facebook-acquires-spanish-cloud-video-gaming-co                Startup to Boost Virtual-Reality Ambitions" (https://www.wsj.com/arti
+     mpany-playgiga.html). CNBC. Retrieved February 25, 2020.                      cles/meta-acquires-berlin-startup-to-boost-virtual-reality-ambitions-1
+105. "Facebook acquires VR studio behind 'Lone Echo' " (https://techcru            1662147631). Wall Street Journal. Retrieved September 8, 2022.
+     nch.com/2020/06/22/facebook-acquires-vr-studio-behind-lone-ech 120. Roth, Emma (December 30, 2022). "Meta acquires smart
+     o/). June 22, 2020.                                                           lensmaker Luxexcel as it works toward AR glasses goal" (https://ww
+106. "Facebook reportedly acquires computer vision startup Scape                   w.theverge.com/2022/12/30/23532567/meta-acquires-lensmaker-lu
+     Technologies" (https://siliconangle.com/2020/02/09/facebook-acquir            xexcel-ar-glasses). The Verge.
+     es-computer-vision-startup-scape-technologies/). SiliconANGLE.           121. Wagner, Kurt (July 11, 2025). "Meta Acquires Voice AI Startup
+     February 9, 2020. Retrieved August 7, 2020.                                   PlayAI, Continuing to Add Talent" (https://www.bloomberg.com/new
+107. Gartenberg, Chaim (May 15, 2020). "Facebook is buying Giphy and               s/articles/2025-07-11/meta-acquires-voice-ai-startup-playai-continui
+     integrating it with Instagram" (https://www.theverge.com/2020/5/15/           ng-to-add-talent). Bloomberg News.
+     21259965/facebook-giphy-gif-acquisition-buy-instagram-integration- 122. Huang, Kalley (August 8, 2025). "Meta Acquires AI Audio Startup
+     cost). The Verge. Retrieved May 15, 2020.                                     WaveForms" (https://www.theinformation.com/articles/meta-acquire
+108. "Facebook buys popular GIF platform Giphy for $400 million" (http             s-ai-audio-startup-waveforms). The Information.
+     s://www.digitaltrends.com/news/facebook-buys-giphy-for-400-millio 123. Wagner, Kurt; Griffin, Riley (September 30, 2025). "Meta Is Said to
+     n/). Digital Trends. May 15, 2020. Retrieved May 15, 2020.                    Acquire Chips Startup Rivos to Push AI Effort" (https://www.bloomb
+109. "Mapillary, the crowdsourced database of street-level imagery, has            erg.com/news/articles/2025-09-30/meta-is-said-to-acquire-chips-sta
+     been acquired by Facebook" (https://techcrunch.com/2020/06/18/m               rtup-rivos-to-push-ai-effort). Bloomberg News.
+     apillary-facebook/). TechCrunch. June 18, 2020. Retrieved June 18, 124. Vanian, Jonathan (December 5, 2025). "AI wearable company
+     2020.                                                                         Limitless says it has been acquired by Meta" (https://www.cnbc.co
+110. "Facebook may have acquired Lemnis Technologies for its varifocal             m/2025/12/05/meta-limitless-ai-wearable.html). CNBC. Retrieved
+     tech" (https://www.tweaktown.com/news/75300/facebook-may-have                 December 5, 2025.
+     -acquired-lemnis-technologies-for-its-varifocal-tech/index.html).        125. "Meta Buys AI Startup Manus for More Than $2 Billion" (https://ww
+     TweakTown. September 22, 2020. Retrieved February 8, 2021.                    w.wsj.com/tech/ai/meta-buys-ai-startup-manus-adding-millions-of-p
+111. Rodriguez, Salvador (November 30, 2020). "Facebook acquires                   aying-users-f1dc7ef8). The Wall Street Journal. December 30,
+     Kustomer, a CRM start-up" (https://www.cnbc.com/2020/11/30/face               2025.
+     book-acquires-kustomer-a-crm-start-up.html). CNBC. Retrieved             126. Silberling, Amanda (March 10, 2026). "Meta acquired Moltbook, the
+     December 20, 2020.                                                            AI agent social network that went viral because of fake posts" (http
+112. Peters, Jay (April 30, 2021). "Facebook acquires the developers of            s://techcrunch.com/2026/03/10/meta-acquired-moltbook-the-ai-age
+     VR military simulator Onward" (https://www.theverge.com/2021/4/3              nt-social-network-that-went-viral-because-of-fake-posts/).
+     0/22412882/facebook-oculus-studios-onward-developer-downpour-i                TechCrunch.
+     nteractive-acqusition). The Verge. Retrieved April 30, 2021.
+
+ Retrieved from "https://en.wikipedia.org/w/index.php?title=List_of_mergers_and_acquisitions_by_Meta_Platforms&oldid=1352059965"
+

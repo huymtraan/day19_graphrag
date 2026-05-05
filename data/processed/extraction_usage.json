@@ -1,0 +1,688 @@
+{
+  "model": "gpt-4o-mini",
+  "chunk_count": 40,
+  "triple_count": 292,
+  "elapsed_seconds": 332.12,
+  "usage": [
+    {
+      "chunk_id": "Big_Tech::chunk_000",
+      "triple_count": 10,
+      "completion_tokens": 718,
+      "prompt_tokens": 794,
+      "total_tokens": 1512,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_001",
+      "triple_count": 8,
+      "completion_tokens": 615,
+      "prompt_tokens": 799,
+      "total_tokens": 1414,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_002",
+      "triple_count": 7,
+      "completion_tokens": 494,
+      "prompt_tokens": 733,
+      "total_tokens": 1227,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_003",
+      "triple_count": 10,
+      "completion_tokens": 792,
+      "prompt_tokens": 820,
+      "total_tokens": 1612,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_004",
+      "triple_count": 8,
+      "completion_tokens": 721,
+      "prompt_tokens": 795,
+      "total_tokens": 1516,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_005",
+      "triple_count": 9,
+      "completion_tokens": 669,
+      "prompt_tokens": 805,
+      "total_tokens": 1474,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_006",
+      "triple_count": 7,
+      "completion_tokens": 569,
+      "prompt_tokens": 781,
+      "total_tokens": 1350,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_007",
+      "triple_count": 8,
+      "completion_tokens": 618,
+      "prompt_tokens": 707,
+      "total_tokens": 1325,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_008",
+      "triple_count": 10,
+      "completion_tokens": 498,
+      "prompt_tokens": 787,
+      "total_tokens": 1285,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_009",
+      "triple_count": 5,
+      "completion_tokens": 439,
+      "prompt_tokens": 687,
+      "total_tokens": 1126,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_010",
+      "triple_count": 6,
+      "completion_tokens": 457,
+      "prompt_tokens": 752,
+      "total_tokens": 1209,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_011",
+      "triple_count": 6,
+      "completion_tokens": 463,
+      "prompt_tokens": 709,
+      "total_tokens": 1172,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_012",
+      "triple_count": 8,
+      "completion_tokens": 630,
+      "prompt_tokens": 661,
+      "total_tokens": 1291,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_013",
+      "triple_count": 7,
+      "completion_tokens": 565,
+      "prompt_tokens": 751,
+      "total_tokens": 1316,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_014",
+      "triple_count": 8,
+      "completion_tokens": 678,
+      "prompt_tokens": 714,
+      "total_tokens": 1392,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_015",
+      "triple_count": 12,
+      "completion_tokens": 917,
+      "prompt_tokens": 683,
+      "total_tokens": 1600,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_016",
+      "triple_count": 8,
+      "completion_tokens": 396,
+      "prompt_tokens": 741,
+      "total_tokens": 1137,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_017",
+      "triple_count": 6,
+      "completion_tokens": 312,
+      "prompt_tokens": 546,
+      "total_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_018",
+      "triple_count": 10,
+      "completion_tokens": 814,
+      "prompt_tokens": 741,
+      "total_tokens": 1555,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "Big_Tech::chunk_019",
+      "triple_count": 5,
+      "completion_tokens": 415,
+      "prompt_tokens": 731,
+      "total_tokens": 1146,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_000",
+      "triple_count": 10,
+      "completion_tokens": 493,
+      "prompt_tokens": 722,
+      "total_tokens": 1215,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_001",
+      "triple_count": 6,
+      "completion_tokens": 510,
+      "prompt_tokens": 722,
+      "total_tokens": 1232,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_002",
+      "triple_count": 6,
+      "completion_tokens": 476,
+      "prompt_tokens": 785,
+      "total_tokens": 1261,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_003",
+      "triple_count": 6,
+      "completion_tokens": 339,
+      "prompt_tokens": 540,
+      "total_tokens": 879,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_004",
+      "triple_count": 5,
+      "completion_tokens": 370,
+      "prompt_tokens": 611,
+      "total_tokens": 981,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_005",
+      "triple_count": 4,
+      "completion_tokens": 262,
+      "prompt_tokens": 679,
+      "total_tokens": 941,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_006",
+      "triple_count": 8,
+      "completion_tokens": 630,
+      "prompt_tokens": 800,
+      "total_tokens": 1430,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_007",
+      "triple_count": 6,
+      "completion_tokens": 483,
+      "prompt_tokens": 741,
+      "total_tokens": 1224,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_008",
+      "triple_count": 6,
+      "completion_tokens": 540,
+      "prompt_tokens": 721,
+      "total_tokens": 1261,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_009",
+      "triple_count": 6,
+      "completion_tokens": 466,
+      "prompt_tokens": 732,
+      "total_tokens": 1198,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_010",
+      "triple_count": 5,
+      "completion_tokens": 265,
+      "prompt_tokens": 636,
+      "total_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_011",
+      "triple_count": 6,
+      "completion_tokens": 463,
+      "prompt_tokens": 605,
+      "total_tokens": 1068,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_012",
+      "triple_count": 7,
+      "completion_tokens": 532,
+      "prompt_tokens": 767,
+      "total_tokens": 1299,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_013",
+      "triple_count": 8,
+      "completion_tokens": 609,
+      "prompt_tokens": 635,
+      "total_tokens": 1244,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_014",
+      "triple_count": 7,
+      "completion_tokens": 355,
+      "prompt_tokens": 680,
+      "total_tokens": 1035,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_015",
+      "triple_count": 6,
+      "completion_tokens": 454,
+      "prompt_tokens": 674,
+      "total_tokens": 1128,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_016",
+      "triple_count": 9,
+      "completion_tokens": 414,
+      "prompt_tokens": 664,
+      "total_tokens": 1078,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_017",
+      "triple_count": 5,
+      "completion_tokens": 392,
+      "prompt_tokens": 612,
+      "total_tokens": 1004,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_018",
+      "triple_count": 8,
+      "completion_tokens": 602,
+      "prompt_tokens": 772,
+      "total_tokens": 1374,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    {
+      "chunk_id": "History_of_Apple_Inc.::chunk_019",
+      "triple_count": 10,
+      "completion_tokens": 758,
+      "prompt_tokens": 785,
+      "total_tokens": 1543,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  ]
+}

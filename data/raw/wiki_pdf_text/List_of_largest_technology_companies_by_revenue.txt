@@ -1,0 +1,592 @@
+List of largest technology companies by
+revenue
+This is a global list of largest technology companies by revenue, according to the Fortune Global 500.
+It shows companies identified by Fortune as being in the technology sector, ranked by total annual
+revenue. Other metrics not shown here, in particular market capitalization, are often used alternatively to
+define the size of a company. The list includes companies whose primary business activities are
+associated with the technology industry, which includes computer hardware, software, electronics,
+semiconductors, telecom equipment, e-commerce and computer services. Note: This list shows only
+companies with annual revenues exceeding US$50 billion.
+
+
+
+Abbreviations
+
+    Column                      Explanation
+     Rank               Rank of company by revenue
+
+   Company           Name of the international company
+                  The revenue of the company in billions of
+   Revenue
+                        USDs in the fiscal year noted
+
+                 The net income of the company in billions of
+     Profit
+                        USDs in the fiscal year noted
+
+  Employees           Number of employees of company
+ Headquarters        Location of company's headquarters
+2025 list
+
+                                    Profit
+                       Revenue                               Country
+       Company                       ($B)    Employees[1]                       Headquarters
+                      ($B) USD[1]                            (origin)
+                                    USD[1]
+                                                                            Seattle, Washington &
+ 1      Amazon          $637.9      $59.2     1,556,000           US
+                                                                            Arlington, Virginia, US
+ 2       Apple          $416.0      $112.0     166,100            US       Cupertino, California, US
+
+                                                                               Mountain View,
+ 3     Alphabet         $350.0      $100.1     190,167            US
+                                                                               California, US
+
+                                                                           Redmond, Washington,
+ 4     Microsoft        $281.7      $101.8     228,000            US
+                                                                                   US
+
+      Samsung                                                    South
+ 5                      $220.3      $25.3      270,372                       Suwon, South Korea
+      Electronics                                              Korea
+
+ 6     Foxconn          $213.9       $4.6      767,062          Taiwan     New Taipei City, Taiwan
+
+                                                                            Menlo Park, California,
+ 7       Meta           $164.5      $62.4       78,450            US
+                                                                                    US
+
+ 8     Jingdong         $158.8       $3.3      620,000          China           Beijing, China
+
+                                                                             Hangzhou, China &
+ 9      Alibaba         $137.3      $17.8      124,320          China       George Town, Cayman
+                                                                                   Islands
+
+                                                                            Sunnyvale, California,
+10       Nvidia         $130.5      $72.9       36,000            US
+                                                                                    US
+11       AT&T           $122.3      $50.2      140,990            US          Dallas, Texas, US
+
+12      Huawei          $118.1       $8.5      208,000          China         Shenzhen, China
+
+       Deutsche
+13                      $112.0       $9.0      205,000         Germany         Bonn, Germany
+       Telekom
+
+         Dell
+14                      $95.6        $4.6      108,000            US       Round Rock, Texas, US
+     Technologies
+
+15      Tencent         $91.8       $27.3      105,417          China         Shenzhen, China
+
+16       Sony           $90.1        $6.7      113,000          Japan           Tokyo, Japan
+
+17      TSMC            $88.3       $35.3       83,825          Taiwan     New Taipei City, Taiwan
+
+18      Hitachi         $80.39       $3.8      322,525          Japan           Tokyo, Japan
+
+                                                                                Hong Kong
+                                                                  Hong     China/Morrisville, North
+19      Lenovo          $69.0        $1.5       72,000
+                                                            Kong/    US
+                                                                               Carolina, US[2]
+                                                                Ireland/   Dublin, Ireland/New York,
+20     Accenture        $64.9        $7.4      774,000
+                                                                   US                  US
+
+21        IBM           $62.7        $6.0      270,300            US        Armonk, New York, US
+
+                                                                 South
+22   LG Electronics     $57.7        $1.3       75,000                       Seoul, South Korea
+                                                               Korea
+23      Oracle          $57.4       $12.4      162,000            US          Austin, Texas, US
+
+24       Cisco          $56.7       $10.1       86,200            US       San Jose, California, US
+ 25     Panasonic        $55.3         $2.9        228,420            Japan       Kadoma, Osaka, Japan
+
+
+
+
+2023 list
+Companies are ranked by total revenues for their respective fiscal years ended on or before March 31,
+2023.[3] All data in the table is taken from the Fortune Global 500 list of technology sector companies for
+2023[4] unless otherwise specified. As of 2023, Fortune lists Amazon (revenue of $513.98 billion),
+Jingdong ($155.53 billion), and Alibaba ($126.81 billion) in the retailing sector rather than the
+technology sector.[5]
+                        Revenue ($B)
+        Company                         Employees[4]    Country (origin)            Headquarters
+                           USD[4]
+                                                                                Seattle, Washington &
+  1      Amazon            $574.8         1,525,000              US
+                                                                                Arlington, Virginia, US
+
+  2        Apple           $394.33         164,000               US            Cupertino, California, US
+
+  3      Alphabet          $282.84         190,234               US         Mountain View, California, US
+        Samsung
+  4                        $234.13         270,372           South Korea         Suwon, South Korea
+        Electronics
+
+  5      Foxconn           $222.54         767,062             Taiwan          New Taipei City, Taiwan
+
+  6      Microsoft         $198.27         221,000               US           Redmond, Washington, US
+
+  7      Jingdong          $152.8          310,000              China               Beijing, China
+
+                                                                 China
+                                                                             Hangzhou, China & George
+  8       Alibaba          $130.35         204,891             Cayman
+                                                                               Town, Cayman Islands
+                                                             Islands
+
+  9        AT&T            $122.4          149,900               US               Dallas, Texas, US
+ 10        Meta            $116.61         86,482                US           Menlo Park, California, US
+
+         Deutsche
+ 11                        $112.0          205,000            Germany              Bonn, Germany
+         Telekom
+
+           Dell
+ 12                        $102.30         133,000               US            Round Rock, Texas, US
+       Technologies
+
+ 13       Huawei           $95.49          207,000              China             Shenzhen, China
+
+ 14        Sony            $85.25          112,994             Japan                Tokyo, Japan
+
+ 15       Tencent          $82.44          108,436              China             Shenzhen, China
+
+ 16       Hitachi          $80.39          322,525             Japan                Tokyo, Japan
+
+ 17       TSMC             $76.02          73,090              Taiwan          New Taipei City, Taiwan
+
+ 18   LG Electronics       $64.95          74,000            South Korea         Seoul, South Korea
+
+ 19        Intel           $63.05          131,900               US           Santa Clara, California, US
+
+ 20       HP Inc.          $62.98          53,000                US            Palo Alto, California, US
+
+                                                             Hong Kong/      Hong Kong China/Morrisville,
+ 21       Lenovo           $61.95          71,500
+                                                                US              North Carolina, US[6]
+
+ 22     Panasonic          $61.90          233,391             Japan                Osaka, Japan
+
+                                                               Ireland/
+ 23      Accenture         $61.59          721,000                           Dublin, Ireland/New York, US
+                                                                  US
+
+ 24       Nvidia           $60.93          29,600                US           Santa Clara, California, US
+ 25        IBM             $60.53          303,100               US             Armonk, New York, US
+
+
+
+
+2021 list
+Companies are ranked by total revenues for their respective fiscal years ended on or before March 31,
+2021.[7] All data in the table is taken from the Fortune Global 500 list of technology sector companies for
+2021[8] unless otherwise specified. As of 2021, Fortune lists Amazon (revenue of $386.064 billion),
+Jingdong ($108.087 billion), and Alibaba ($105.865 billion) in the retailing sector rather than the
+technology sector.[5]
+
+                                Revenue                    Revenue per
+                                                                             Country
+ Rank         Company             ($B)      Employees[8]   employee ($K
+                                                                             (origin)
+                                                                                           Headquarters
+                                 USD[8]                      USD)[8]
+                                                                                            Cupertino,
+   1               Apple        $383.93       147,000        1867.44897           US
+                                                                                           California, US
+
+                Samsung                                                          South     Suwon, South
+   2                            $200.734      267,937        749.18357
+                Electronics                                                    Korea          Korea
+
+                                                                                          Mountain View,
+   3             Alphabet       $182.527      135,301        1349.04398           US
+                                                                                          California, US
+                                                                                          New Taipei City,
+   4              Foxconn       $181.945      878,429        207.12544          Taiwan
+                                                                                             Taiwan
+
+                                                                                            Redmond,
+   5             Microsoft      $143.015      163,000        877.39263            US
+                                                                                          Washington, US
+
+                                                                                            Shenzhen,
+   6              Huawei        $129.184      197,000        655.75634           China
+                                                                                              China
+                   Dell                                                                    Round Rock,
+   7                            $92.224       158,000         583.6962            US
+               Technologies                                                                 Texas, US
+
+                                                                                            Menlo Park,
+   8               Meta         $85.965        58,604        1466.87939           US
+                                                                                           California, US
+
+   9               Sony         $84.893       109,700        773.86508           Japan     Tokyo, Japan
+
+  10              Hitachi       $82.345       350,864        234.69207           Japan     Tokyo, Japan
+
+                                                                                           Santa Clara,
+  11                Intel       $77.867       110,600        704.04159            US
+                                                                                           California, US
+
+                                                                                           Armonk, New
+  12                IBM         $73.620       364,800        201.80921            US
+                                                                                             York, US
+                                                                                            Shenzhen,
+  13              Tencent       $69.864        85,858        813.71567           China
+                                                                                              China
+
+  14             Panasonic      $63.191       243,540        259.46867           Japan     Osaka, Japan
+
+                                                                                            Hong Kong,
+  15              Lenovo        $60.742        71,500        849.53846           China
+                                                                                             China[6]
+
+                                                                                            Palo Alto,
+  16              HP Inc.       $56.639        53,000        1068.66037           US
+                                                                                           California, US
+
+                    LG                                                           South     Seoul, South
+  17                            $53.625        75,000        715.00000
+                Electronics                                                    Korea          Korea
+
+
+
+
+2020 list
+Companies are ranked by total revenues for their respective fiscal years ended on or before March 31,
+2020.[9] All data in the table is taken from the Fortune Global 500 list of technology sector companies for
+2020[10] unless otherwise specified. As of 2020, Fortune lists Amazon (revenue of $280.522 billion) in
+the retailing sector rather than the technology sector.[5]
+                                                                   Revenue per
+                                     Revenue
+ Rank          Company                            Employees[10]    employee ($K        Headquarters
+                                   ($B) USD[10]
+                                                                     USD)[10]
+                                                                                        Cupertino,
+   1                Apple           $260.174        137,000         1899.08029
+                                                                                       California, US
+
+                  Samsung                                                              Suwon, South
+   2                                $197.705        287,439          687.8155
+                  Electronics                                                             Korea
+
+                                                                                      New Taipei City,
+   3               Foxconn          $178.869        757,404         236.16062
+                                                                                         Taiwan
+                                                                                       Mountain View,
+   4               Alphabet         $161.857        118,899         1361.29824
+                                                                                       California, US
+
+                                                                                        Redmond,
+   5               Microsoft        $125.843        144,000         873.90972
+                                                                                      Washington, US
+
+   6               Huawei           $124.316        194,000         640.80412         Shenzhen, China
+
+                                                                                        Round Rock,
+   7           Dell Technologies     $92.154        165,000         558.50909
+                                                                                         Texas, US
+
+   8                Hitachi          $80.639        301,056         267.85382          Tokyo, Japan
+
+                                                                                       Armonk, New
+   9                 IBM             $77.147        383,056         201.39875
+                                                                                         York, US
+
+  10                 Sony            $75.972        111,700         680.14324          Tokyo, Japan
+
+                                                                                       Santa Clara,
+  11                 Intel           $71.965        110,800         649.50361
+                                                                                       California, US
+
+                                                                                        Menlo Park,
+  12           Meta(Facebook)        $70.697         44,942         1573.07195
+                                                                                       California, US
+
+  13              Panasonic          $68.897        259,385         265.61674          Osaka, Japan
+
+                                                                                        Palo Alto,
+  14               HP Inc.           $58.756         56,000         1049.21428
+                                                                                       California, US
+
+  15               Tencent           $54.613         62,885         868.45829         Shenzhen, China
+
+                                                                                        Seoul, South
+  16            LG Electronics       $53.464         74,000         722.48648
+                                                                                           Korea
+
+                                                                                        San Jose,
+  17                Cisco            $51.904         75,900         683.84716
+                                                                                       California, US
+
+                                                                                        Hong Kong,
+  18               Lenovo            $50.716         63,000         805.01587
+                                                                                         China[6]
+
+
+
+
+2019 list
+Companies are ranked by total revenues for their respective fiscal years ended on or before March 31,
+2019.[11] All data in the table is taken from the Fortune Global 500 list of technology sector companies
+for 2019[12] unless otherwise specified. As of 2019, Fortune lists Amazon (revenue of $232.887 billion)
+in the retailing sector rather than the technology sector.[13]
+                                                                   Revenue per
+                                    Revenue
+      Rank       Company                         Employees[12]     employee ($K         Headquarters
+                                  ($B) USD[12]
+                                                                     USD)[12]
+                                                                                         Cupertino,
+ 1                 Apple           $265.595        132,000          $2012.08333
+                                                                                        California, US
+
+                 Samsung                                                                Suwon, South
+ 2                                 $197.700        309,630          $638.50402
+                 Electronics                                                               Korea
+
+                                                                                       New Taipei City,
+ 3                Foxconn          $175.617        667,680           $263.0257
+                                                                                          Taiwan
+                                                                                        Mountain View,
+ 4                Alphabet         $136.819         98,771          $1385.21428
+                                                                                        California, US
+
+                                                                                         Redmond,
+ 5                Microsoft        $110.360        131,000          $842.44274
+                                                                                       Washington, US
+
+ 6                Huawei           $109.030        188,000           $579.9468         Shenzhen, China
+
+                                                                                         Round Rock,
+ 7            Dell Technologies     $90.621        157,000          $577.20382
+                                                                                          Texas, US
+
+ 8                 Hitachi          $85.507        295,941          $288.93259           Tokyo, Japan
+
+                                                                                      Armonk, New York,
+ 9                  IBM             $79.591        381,100          $208.84544
+                                                                                            US
+
+ 10                 Sony            $78.157        114,400          $683.19055           Tokyo, Japan
+
+ 11              Panasonic          $72.178        271,869          $265.48815          Osaka, Japan
+
+                                                                                        Santa Clara,
+ 12                 Intel           $70.848        107,400           $659.6648
+                                                                                        California, US
+                                                                                         Palo Alto,
+ 13               HP Inc.           $58.472         55,000          $1063.12727
+                                                                                        California, US
+
+                                                                                         Menlo Park,
+ 14           Meta(Facebook)        $55.838         35,587          $1569.05611
+                                                                                        California, US
+
+                                                                                         Seoul, South
+ 15            LG Electronics       $55.757         72,600          $768.00275
+                                                                                            Korea
+                                                                                         Hong Kong,
+ 16               Lenovo            $51.037         57,000          $895.38596
+                                                                                          China[6]
+
+
+
+2018 list
+Ranked by total revenues for respective fiscal years ended on or before March 31, 2018.[14]
+                                                                                          Revenue
+                                    Fiscal
+            [14]                                  Revenue ($B)                               per
+     Rank           Company          year                               Employees                      Headquarters
+                                                      USD                                 employee
+                                    ending
+                                                                                          ($K USD)
+
+                                   September
+                                                                                                        Cupertino,
+1                   Apple Inc.        30,          $229.2[14][16]       123,000[16]      $1863.41463
+                                                                                                       California, US
+                                    2017[15]
+                                   December
+                    Samsung                                                                            Suwon, South
+2
+                    Electronics
+                                      31,         $211.9[14][18][19]   320,670[20][21]   $660.80394
+                                                                                                          Korea
+                                    2017[17]
+                                   December                                                             Seattle,
+3                    Amazon           31,          $177.9[14][23]       613,300[24]      $290.07011    Washington,
+                                   2017[22][23]                                                           US
+
+                                   December
+                                                     $154.7–                                            New Taipei
+4                    Foxconn          31,                               803,126[28]      $192.62232
+                                                   158[14][26][27]                                      City, Taiwan
+                                   2017[25][26]
+                                   December                                                              Mountain
+5                  Alphabet Inc.      31,          $110.8[14][30]        80,110[31]      $1383.09823        View,
+                                   2017[29][30]                                                        California, US
+
+                                                                                                        Redmond,
+                                    June 30,
+6                   Microsoft                         $90.0[14]         124,000[32]      $725.80645    Washington,
+                                    2017[32]                                                               US
+
+                                   December
+                                                      $89.3–                                            Shenzhen,
+7                    Huawei           31,                                 180,000        $496.11111
+                                                     92.5[14][34]                                         China
+                                   2017[33][34]
+                                   March 31,
+8                     Hitachi                         $84.6[14]           307,275         $275.3234    Tokyo, Japan
+                                    2018[35]
+                                   December
+                                                                                                       Armonk, New
+9                      IBM            31,             $79.1[14]           397,800        $198.84364
+                                                                                                         York, US
+                                   2017[36][37]
+                                    January
+                       Dell                                                                            Round Rock,
+10
+                   Technologies
+                                      31,           $78.7[14][39]       145,000[38]      $542.75862
+                                                                                                        Texas, US
+                                   2018[38][39]
+                                   March 31,
+11                    Sony                          $77.1[14][41]       117,300[40]       $657.289     Tokyo, Japan
+                                    2018[40]
+
+                                   March 31,
+12                  Panasonic                         $72.0[14]           274,143        $262.63665    Osaka, Japan
+                                    2018[42]
+                                   December
+                                                                                                       Santa Clara,
+13                     Intel          31,             $62.8[14]           102,700        $611.48977
+                                                                                                       California, US
+                                    2017[43]
+                                   December
+                        LG                                                                             Seoul, South
+14
+                    Electronics
+                                      31,             $54.3[14]           74,000         $733.78378
+                                                                                                          Korea
+                                    2017[44]
+                                   December
+15                   JD.com           31,             $54.0[14]           157,831         $342.1381    Beijing, China
+                                    2017[45]
+                                    October
+                                                                                                        Palo Alto,
+16                   HP Inc.          31,             $52.0[14]           49,000         $1061.22448
+                                                                                                       California, US
+                                    2017[46]
+See also
+   List of largest Internet companies
+   List of the largest software companies
+   List of largest manufacturing companies by revenue
+   List of largest companies by revenue
+   List of largest United States–based employers globally
+   List of largest employers
+
+
+References
+ 1. "Global 500" (https://fortune.com/global500/2023/). Fortune. Retrieved 2023-08-11.
+ 2. Corporate headquarters in Hong Kong, dual operational headquarters in Beijing and
+    Morrisville, North Carolina: "Locations - Lenovo US" (https://www.lenovo.com/us/en/about/lo
+    cations). Lenovo. Retrieved July 4, 2020.
+ 3. "Methodology for Global 500" (https://fortune.com/franchise-list-page/global-500-methodolo
+    gy-2023/). Fortune. Retrieved 2021-08-11.
+ 4. "Global 500" (https://fortune.com/global500/2023/). Fortune. Retrieved 2023-08-11.
+ 5. "Amazon.com" (https://fortune.com/company/amazon-com/global500/). Fortune. Retrieved
+    August 11, 2021.
+ 6. Corporate headquarters in Hong Kong, dual operational headquarters in Beijing and
+    Morrisville, North Carolina: "Locations - Lenovo US" (https://www.lenovo.com/us/en/about/lo
+    cations). Lenovo. Retrieved July 4, 2020.
+ 7. "Methodology for Global 500" (https://fortune.com/franchise-list-page/global-500-methodolo
+    gy-2021/). Fortune. Retrieved 2021-08-11.
+ 8. "Global 500" (https://fortune.com/global500/2021/). Fortune. Retrieved 2021-08-11.
+ 9. "Methodology for Global 500" (https://fortune.com/franchise-list-page/global-500-methodolo
+    gy-2020/). Fortune. Retrieved January 11, 2021.
+10. "Global 500" (https://fortune.com/global500/2020/search/?sector=Technology). Fortune.
+    Retrieved January 11, 2021.
+11. "Methodology for Global 500" (https://fortune.com/global500/2019/methodology). Fortune.
+    Retrieved January 15, 2020.
+12. "Global 500" (https://fortune.com/global500/2019/search/?sector=Technology). Fortune.
+    Retrieved January 15, 2020.
+13. "Amazon.com" (https://fortune.com/global500/2019/amazon-com). Fortune. Retrieved
+    January 15, 2020.
+14. "Top 50 Global Technology Companies" (https://fortune.com/global500/2018/search/?sector
+    =Technology). Fortune Global 500.
+15. "Apple" (http://fortune.com/global500/apple/). Fortune. Retrieved March 26, 2019.
+16. "Apple Form 10-K Annual Report" (http://pdf.secdatabase.com/2624/0000320193-17-00007
+    0.pdf) (PDF). November 3, 2017.
+17. "Samsung Electronics" (http://fortune.com/global500/samsung-electronics/). Fortune.
+    Retrieved March 26, 2019.
+18. Samsung Electronics Financial Statements (http://images.samsung.com/is/content/samsun
+    g/p5/global/ir/docs/2017_4Q_Earnings_Release_Samsung_Electronics.pdf) (PDF),
+    Samsung Electronics, February 27, 2018, retrieved February 28, 2018
+19. "Samsung Electronics Announces Fourth Quarter and FY 2017 Results" (https://news.sams
+    ung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2017-results).
+    news.samsung.com.
+20. "Samsung Employees Worldwide" (https://www.statista.com/statistics/236919/number-of-sa
+    msung-electronics-employees-worldwide/). statista.com.
+21. "Fast Facts: Samsung Electronics-All data as of 2016" (https://news.samsung.com/global/fa
+    st-facts). Samsung Electronics. March 28, 2017.
+22. "Amazon.com" (http://fortune.com/global500/amazon-com/). Fortune. Retrieved March 26,
+    2019.
+23. "AMAZON.COM, INC. FORM 10-K For the Fiscal Year Ended December 31, 2017" (https://
+    www.google.com/finance/quote/AMZN:NASDAQ?fstype=ii) (XBRL). Google Finance. August
+    5, 2018.
+24. Levy, Nat (October 25, 2018). "Amazon tops 600K worldwide employees for the 1st time, a
+    13% jump from a year ago" (https://www.geekwire.com/2018/amazon-tops-600k-worldwide-
+    employees-1st-time-13-jump-year-ago/). Geekwire.com.
+25. "Hon Hai Precision Industry" (http://fortune.com/global500/hon-hai-precision-industry/).
+    Fortune. Retrieved March 26, 2019.
+26. "HON HAI PRECISION INDUSTRY Financial Statements" (http://www.foxconn.com/Files/Q_
+    report(e)/2017Q4_consolidated_report(e).pdf) (PDF).
+27. "Foxconn Technology Group: global revenue 2005-2017 | Statistic" (https://www.statista.co
+    m/statistics/277582/revenue-of-foxconn-electronics-since-2005/). Statista.
+28. "Hon Hai Precision Industry" (http://fortune.com/global500/hon-hai-precision-industry/).
+    Fortune. Retrieved February 1, 2019.
+29. "Alphabet" (http://fortune.com/global500/alphabet/). Fortune. Retrieved March 26, 2019.
+30. "Alphabet Inc. 2017 Annual Report Form (10-K)" (https://www.sec.gov/Archives/edgar/data/1
+    652044/000165204418000007/goog10-kq42017.htm). sec.gov. U.S. Securities and
+    Exchange Commission. February 6, 2018. Retrieved August 24, 2018.
+31. "Alphabet Announces Fourth Quarter 2017 Results" (https://abc.xyz/investor/pdf/2017Q4_al
+    phabet_earnings_release.pdf) (PDF). Alphabet Inc. February 1, 2018. Retrieved April 7,
+    2018.
+32. "Microsoft" (http://fortune.com/global500/microsoft/). Fortune. Retrieved February 1, 2019.
+33. "Huawei Investment & Holding" (http://fortune.com/global500/huawei-investment-holding/).
+    Fortune. Retrieved March 26, 2019.
+34. "Huawei's 2017 Annual Report: Solid Performance and Lasting Value for Customers -
+    Huawei Press Center" (http://www.huawei.com/en/press-events/news/2018/3/Huawei-2017-
+    Annual-Report). huawei.
+35. "Hitachi" (http://fortune.com/global500/hitachi/). Fortune. Retrieved March 26, 2019.
+36. "IBM" (http://fortune.com/global500/ibm/). Fortune. Retrieved March 26, 2019.
+37. "IBM 2017 Annual Report Form (10-K)" (https://www.sec.gov/Archives/edgar/data/51143/00
+    0104746918001117/a2233835z10-k.htm). www.sec.gov. Retrieved March 26, 2019.
+38. "Dell Technologies" (http://fortune.com/global500/dell-technologies/). Fortune. Retrieved
+    March 26, 2019.
+39. Dell Technologies 2018 Form 10-K Annual Report (https://www.sec.gov/Archives/edgar/data/
+    1571996/000157199618000004/delltechnologiesfy1810k.htm)
+40. "Sony" (http://fortune.com/global500/sony/). Fortune. Retrieved March 26, 2019.
+41. "Sony revenue 2007-2017 | Statistic" (https://www.statista.com/statistics/279269/total-reven
+    ue-of-sony-since-2008/). Statista.
+42. "Panasonic" (http://fortune.com/global500/panasonic/). Fortune. Retrieved March 26, 2019.
+43. "Intel" (http://fortune.com/global500/intel/). Fortune. Retrieved March 26, 2019.
+44. "LG Electronics" (http://fortune.com/global500/lg-electronics/). Fortune. Retrieved March 26,
+    2019.
+45. "JD.com" (http://fortune.com/global500/jd-com/). Fortune. Retrieved March 26, 2019.
+46. "HP" (http://fortune.com/global500/hp/). Fortune. Retrieved March 26, 2019.
+
+
+External links
+   Fortune Global 500 (https://fortune.com/global500/search/?sector=Technology)
+   Fortune Global 500 (https://rushkar.com/?sector=Technology)
+
+Retrieved from "https://en.wikipedia.org/w/index.php?
+title=List_of_largest_technology_companies_by_revenue&oldid=1343243285"
+

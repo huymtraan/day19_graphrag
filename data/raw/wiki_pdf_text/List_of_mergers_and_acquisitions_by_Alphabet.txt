@@ -1,0 +1,1997 @@
+List of mergers and acquisitions by Alphabet
+Google is a computer software and a web search engine company that acquired, on average,
+more than one company per week in 2010 and 2011.[1] The table below is an incomplete list
+of acquisitions, with each acquisition listed being for the respective company in its entirety,
+unless otherwise specified. The acquisition date listed is the date of the agreement between
+Google and the acquisition subject. As Google is headquartered in the United States,
+                                                                                                     Google's logo
+acquisition is listed in US dollars. If the price of an acquisition is unlisted, then it is
+undisclosed. If the Google service that is derived from the acquired company is known,
+then it is also listed here. Google itself was re-organized into a subsidiary of a larger holding company known as Alphabet Inc. in 2015.
+
+As of March 2025, Alphabet has acquired over 200 companies, with its largest acquisition
+being the purchase of Wiz, a cloud security company, for $32 billion in 2025 (the
+acquisition received unconditional approval from the European Union in
+February 2026[2][3]). Most of the firms acquired by Google are based in the United States,
+and, in turn, most of these are based in or around the San Francisco Bay Area. To date,
+Alphabet has divested itself of four[4] business units: Frommers, which was sold back to
+Arthur Frommer in April 2012;[5] SketchUp, which was sold to Trimble in April 2012,[6]
+Boston Dynamics in early 2016 and Google Radio Automation, which was sold to
+WideOrbit in 2009.[7]
+
+Many Google products originated as services provided by companies that Google has since
+acquired. For example, Google's first acquisition was the Usenet company Deja News, and
+its services became Google Groups. Similarly, Google acquired Dodgeball, a social
+networking service company, and eventually replaced it with Google Latitude. Other
+acquisitions include web application company JotSpot, which became Google Sites; Voice              Timeline of Google products, services,
+over IP company GrandCentral, which became Google Voice; and video hosting service                  and acquisitions ending in 2015
+company Next New Networks, which became YouTube Next Lab and Audience
+Development Group. CEO Larry Page has explained that potential acquisition candidates
+must pass a sort of "toothbrush test": Are their products potentially useful once or twice a day, and do they improve your life?[8]
+
+Following the acquisition of Israel-based startup Waze in June 2013, Google submitted a 10-Q filing with the Securities Exchange
+Commission (SEC) that revealed that the corporation spent $1.3 billion on acquisitions during the first half of 2013, with $966 million
+of that total going to Waze.[9]
+
+
+
+Key Acquisitions
+In October 2006, Google announced that it had acquired the video-sharing site YouTube for $1.65 billion in Google stock,[10][11] and
+the deal was finalized on November 13, 2006.[12][13]
+
+On April 13, 2007, Google reached an agreement to acquire DoubleClick for $3.1 billion, transferring to Google valuable relationships
+that DoubleClick had with Web publishers and advertising agencies.[14] The deal was approved despite anti-trust concerns raised by
+competitors Microsoft and AT&T.[15]
+
+On August 15, 2011, Google made what was, at its time, its largest-ever acquisition to date when it announced that it would acquire
+Motorola Mobility for $12.5 billion[16][17] subject to approval from regulators in the United States and Europe. This purchase was
+made in part to help Google gain Motorola's considerable patent portfolio on mobile phones and wireless technologies, to help protect
+Google in its ongoing patent disputes with other companies,[18] mainly Apple and Microsoft,[19] and to allow it to continue to freely
+offer Android.[20] The merger was completed on May 22, 2012, after the approval of China.[21]
+
+In June 2013, Google acquired Waze, a $966 million deal.[22] While Waze would remain an independent entity, its social features, such
+as its crowdsourced location platform, were reportedly valuable integrations between Waze and Google Maps, Google's own mapping
+service.[23]
+On January 26, 2014, Google announced it had agreed to acquire DeepMind Technologies, a privately held artificial intelligence
+company from London. DeepMind describes itself as having the ability to combine the best techniques from machine learning and
+systems neuroscience to build general-purpose learning algorithms. DeepMind's first commercial applications were used in simulations,
+e-commerce and games. As of December 2013, it was reported that DeepMind had roughly 75 employees.[24] Technology news website
+Recode reported that the company was purchased for $400 million though it was not disclosed where the information came from. A
+Google spokesman would not comment on the price.[25][26] The purchase of DeepMind aids in Google's recent growth in the artificial
+intelligence and robotics community.[27]
+List of mergers and acquisitions
+
+                                                                                                    Used as or
+Number    Acquisition date           Company           Business          Country     Price (USD)    integrated            Ref.
+                                                                                                       with
+                                                                                                    Google         [28][29][30][31]
+1        February 12, 2001    DejaNews             Usenet                                —
+                                                                                                    Groups
+
+                                                                                                    Google
+                                                   Web search                                                      [32]
+2        September 20, 2001   Outride                                                    —          Personalized
+                                                   engine
+                                                                                                    Search
+
+3        February 2003        Pyra Labs            Weblog software                       —          Blogger        [33]
+
+
+                                                   Customer                                         Google
+4        April 2003           Neotonic Software    relationship                          —          Groups,        [34]
+                                                   management                                       Gmail
+                                                                                                    AdSense,       [35][36][37][38][39]
+5        April 2003           Applied Semantics    Online advertising                $102,000,000
+                                                                                                    AdWords
+                                                                            United
+                                                                        States                      Google
+                                                   Web search                                                      [40]
+6        September 30, 2003   Kaltix                                                     —          Personalized
+                                                   engine
+                                                                                                    Search
+
+                                                                                                    AdSense,       [41]
+7        October 2003         Sprinks              Online advertising                    —
+                                                                                                    AdWords
+
+8        October 2003         Genius Labs          Blogging                              —          Blogger        [42]
+
+
+9        May 10, 2004         Ignite Logic         HTML editor                           —          Google Sites   [43]
+
+
+                                                                                                    Picasa,        [44]
+10       July 13, 2004        Picasa               Image organizer                       —
+                                                                                                    Blogger
+
+11       September 2004       ZipDash              Traffic analysis                      —                         [45]
+                                                                                                    Google
+                                                                                                    Maps           [46]
+12       October 2004         Where2                                                     —
+                                                                        Australia
+
+                                                   Map analysis                                     Google
+                                                                                                    Maps,          [47]
+13       October 27, 2004     Keyhole                                                    —
+                                                                                                    Google
+                                                                                                    Earth
+                                                                            United
+                              Urchin Software                           States                      Google         [48]
+14       March 28, 2005                            Web analytics                         —
+                              Corporation                                                           Analytics
+                                                   Social networking                                Google         [49]
+15       May 12, 2005         Dodgeball                                                  —
+                                                   service                                          Latitude
+
+                              Akwan Information                                                     Internet       [50]
+16       July 19, 2005                             Search engines          Brazil        —
+                              Technologies                                                          backbone
+                                                                                                    Google         [51]
+17       July 2005            Reqwireless          Mobile browser           Canada       —
+                                                                                                    Mobile
+
+                                                   Mobile operating                                                [52][53]
+18       August 17, 2005      Android                                                 $50,000,000   Android
+                                                   system
+                                                                            United                                 [54]
+19       November 2005        Skia                 Graphics library                      —          Skia
+                                                                        States
+                                                                                                    Google         [55]
+20       December 27, 2005    Phatbits             Widget engine                         —
+                                                                                                    Desktop
+
+21       December 31, 2005    allPAY                                                     —                         [56]
+                                                                                                    Google
+                                                   Mobile software
+                                                                        Germany                     Mobile         [56]
+22       December 31, 2005    bruNET                                                     —
+
+23       January 17, 2006     dMarc Broadcasting   Advertising                       $102,000,000   AdSense        [57]
+
+
+                                                                                                    Google         [58]
+24       February 14, 2006    Measure Map          Weblog software                       —
+                                                                            United                  Analytics
+                                                                        States                                     [59]
+25       March 9, 2006        Upstartle            Word processor                        —          Google Docs
+
+                                                   3D modeling                                      Google         [60]
+26       March 14, 2006       @Last Software                                             —
+                                                   software                                         Sketchup
+                                                   Web search                                       Google         [61]
+27       April 9, 2006        Orion                                                      —
+                                                   engine               Australia                   Search
+
+                                                   Online                   United                  Google         [62][63]
+28       June 1, 2006         2Web Technologies                                          —
+                                                   spreadsheets         States                      Spreadsheet
+                                                                                                Picasa,
+                          Neven Vision                                                                         [64]
+29   August 15, 2006                      Computer vision                           —           Google
+                          Germany                                Germany
+                                                                                                Goggles
+
+30   October 9, 2006      YouTube         Video sharing                        $1,650,000,000   YouTube        [65][66]
+                                                                     United
+                                                                 States                                        [67]
+31   October 31, 2006     JotSpot         Web application                           —           Google Sites
+
+                                                                                                Google         [68]
+32   December 18, 2006    Endoxon         Mapping                                $28,000,000
+                                                                 Switzerland                    Maps
+
+                                          In-game                    United                                    [69]
+33   February 16, 2007    Adscape                                                $23,000,000    AdSense
+                                          advertising            States
+
+                                                                                                Google         [70]
+34   March 16, 2007       Trendalyzer     Statistical software       Sweden         —
+                                                                                                Analytics
+
+                                          Social networking
+35   May 28, 2007         Crusix                                                    —           YouTube                   —
+                                          service                    United
+                                          Presentation           States
+36   April 17, 2007       Tonic Systems                                             —           Google Docs    [71]
+                                          program
+
+                                                                                                Google Talk,
+37   April 19, 2007       Marratech       Videoconferencing          Sweden      $15,000,000    Google         [72]
+                                                                                                Hangouts
+
+38   April 13, 2007       DoubleClick     Online advertising                   $3,100,000,000   AdSense        [73][74][75]
+                                                                     United
+                                                                 States                         Google         [76]
+39   May 11, 2007         GreenBorder     Computer security                         —
+                                                                                                Chrome
+
+40   June 1, 2007         Panoramio       Photo sharing              Spain          —           Panoramio      [77]
+
+
+41   June 3, 2007         FeedBurner      Web feed                              $100,000,000    FeedBurner     [78]
+
+
+                                          Parallel                                                             [79]
+42   June 5, 2007         PeakStream                                                —           Android
+                                          processing
+                                          Presentation                                                         [80]
+43   June 19, 2007        Zenter                                                    —           Google Docs
+                                          program
+
+                                                                     United                     Google         [81][82]
+44   July 2, 2007         GrandCentral    Voice over IP                          $45,000,000
+                                                                 States                         Voice
+
+                                          Aerial                                                Google         [83]
+45   July 20, 2007        ImageAmerica                                              —
+                                          photography                                           Maps
+                                          Communications                                                       [84]
+46   July 9, 2007         Postini                                               $625,000,000    Gmail
+                                          security
+
+                                          Social networking                                                    [85]
+47   September 27, 2007   Zingku                                                    —
+                                          service                                               Google
+                                                                                                Mobile
+48   October 9, 2007      Jaiku           Microblogging              Finland        —                          [86]
+
+
+                                                                     United                                    [87]
+49   July 30, 2008        Omnisio         Online video                           $15,000,000    YouTube
+                                                                 States
+                                                                     South                                     [88]
+50   September 12, 2008   TNC             Weblog software                           —           Blogger
+                                                                 Korea
+
+                                          Video                      United                     WebM,          [89]
+51   August 5, 2009       On2                                                   $133,000,000
+                                          compression            States                         YouTube
+
+                                                                                                Google
+52   September 16, 2009   reCAPTCHA       Security                                  —           Books,         [90]
+                                                                                                reCAPTCHA
+                                                                                                DoubleClick,   [91][92][93]
+53   November 9, 2009     AdMob           Mobile advertising                        —
+                                                                                                Invite Media
+
+                                                                                                Google Talk,
+54   November 9, 2009     Gizmo5          Voice over IP                          $30,000,000    Google         [94]
+                                                                                                Hangouts
+
+55   November 23, 2009    Teracent        Online advertising                        —           AdSense        [95]
+
+
+                                                                                                Google
+                                          Collaborative real-                                                  [96]
+56   December 4, 2009     AppJet                                                    —           Wave,
+                                          time editor
+                                                                                                Google Docs
+
+57   February 12, 2010    Aardvark        Social search                          $50,000,000    Aardvark       [97]
+
+
+58   February 17, 2010    reMail          Email search                              —           Gmail          [98]
+
+
+59   March 1, 2010        Picnik          Photo editing                             —           Picasa         [99][100]
+                                                Microsoft Office                                                 [101]
+60   March 5, 2010        DocVerse                                                  $25,000,000   Google Docs
+                                                files sharing site
+                                                Online video                                                     [102]
+61   April 2, 2010        Episodic                                                    —           YouTube
+                                                platform start-up
+
+                                                Visual search                                     Google         [103]
+62   April 12, 2010       Plink                                          Ireland      —
+                                                engine                                            Goggles
+
+                                                                         United                                  [104]
+63   April 20, 2010       Agnilux               Server CPUs                           —           Android
+                                                                     States
+                                                                                                  iGoogle,       [105]
+64   April 27, 2010       LabPixies             Gadgets                 Israel        —
+                                                                                                  Android
+
+                                                Desktop                                                          [106]
+65   April 30, 2010       BumpTop                                        Canada     $30,000,000   Android
+                                                environment
+
+                                                Video and audio                                                  [107][108]
+66   May 18, 2010         Global IP Solutions                                       $68,200,000   WebRTC
+                                                compression
+
+67   May 20, 2010         Simplify Media        Music streaming                       —           Android        [109]
+
+                                                                         United                                  [110]
+68   May 21, 2010         Ruba.com              Travel                                —           iGoogle
+                                                                     States
+69   June 3, 2010         Invite Media          Advertising                         $81,000,000   DoubleClick    [111]
+
+
+                                                                                                  Google         [112]
+70   July 16, 2010        Metaweb               Semantic search                       —
+                                                                                                  Search
+                                                                                                  Android,
+                                                                                                  Google
+                                                Mobile payment,                                                  [113]
+71   August 2010          Zetawire                                       Canada       —           Wallet,
+                                                NFC
+                                                                                                  Google
+                                                                                                  Checkout
+
+                                                Java/Eclipse/AJAX                                 Google Web     [114][115]
+72   August 4, 2010       Instantiations                                              —
+                                                developer tools                                   Toolkit
+
+                                                                                                  Google+,
+73   August 5, 2010       Slide.com             Social gaming                      $228,000,000   Orkut,         [116]
+                                                                                                  Google Play
+                                                                         United
+                                                Social Gold                                       Google+,       [117]
+74   August 10, 2010      Jambool                                    States         $70,000,000
+                                                payment                                           Orkut
+
+                                                Visual search                                     Google         [118][119]
+75   August 15, 2010      Like.com                                                 $100,000,000
+                                                engine                                            Shopping
+
+                                                Social networking                                 Google,        [120]
+76   August 30, 2010      Angstro                                                     —
+                                                service                                           Google Alert
+                                                                                                  Google,        [121]
+77   August 30, 2010      SocialDeck            Social gaming            Canada       —
+                                                                                                  Google+
+
+                                                                                                  Google         [122]
+78   September 13, 2010   Quiksee               Online video            Israel      $10,000,000
+                                                                                                  Maps
+
+                                                Schedule                 United                                  [123][124]
+79   September 28, 2010   Plannr                                                      —           Google+
+                                                management           States
+
+80   October 1, 2010      BlindType             Touch typing             Greece       —           Android        [125][126]
+
+
+                                                                                                  Google
+                                                                         United                   Voice,         [127]
+81   December 3, 2010     Phonetic Arts         Speech synthesis                      —
+                                                                     Kingdom                      Google
+                                                                                                  Translate
+
+                          Widevine                                                                               [128]
+82   December 3, 2010                           DRM                                   —           Google TV
+                          Technologies
+
+                                                                         United                   Google         [129]
+83   January 13, 2011     eBook Technologies    E-book                                —
+                                                                     States                       Books
+                                                                                                  Google         [130]
+84   January 25, 2011     SayNow                Voice recognition                     —
+                                                                                                  Voice
+
+85   March 1, 2011        Zynamics              Security                              —           Project Zero   [131][132]
+                                                                     Germany
+
+                                                Price comparison         United                   Google         [133][134]
+86   March 7, 2011        BeatThatQuote.com                                         $65,000,000
+                                                service              Kingdom                      Shopping
+
+                                                                         United                                  [135]
+87   March 7, 2011        Next New Networks     Online video                          —
+                                                                     States
+                                                                                                  YouTube
+                          Green Parrot                                                                           [136]
+88   March 16, 2011                             Digital video            Ireland      —
+                          Pictures
+
+89   April 8, 2011        PushLife              Service provider         Canada     $25,000,000   Google Play    [137]
+                                                                                                       Google         [138][139]
+90    April 12, 2011       ITA Software           Travel technology                    $676,000,000
+                                                                                                       Flights
+                                                                            United                                    [140]
+91    April 26, 2011       TalkBin                Mobile software                          —           Android
+                                                                        States
+                                                                                                       Google         [141]
+92    May 23, 2011         Sparkbuy               Product search                           —
+                                                                                                       Shopping
+                                                                                                       Google+
+                                                  Social media                                                        [142]
+93    June 3, 2011         PostRank                                         Canada         —           Google
+                                                  analytics service
+                                                                                                       Analytics
+
+                                                                                                       DoubleClick,   [143][144]
+94    June 9, 2011         Admeld                 Online advertising                   $400,000,000
+                                                                                                       Invite Media
+
+                                                                                                       Google TV,
+                                                                                                       Google         [145]
+95    June 18, 2011        SageTV                 Media center                             —
+                                                                                                       Fiber,
+                                                                                                       Android TV
+                                                                                                       Google         [146][147]
+96    July 8, 2011         Punchd                 Loyalty program                          —
+                                                                                                       Offers
+
+97    July 21, 2011        Fridge                 Social groups                            —           Google+        [148]
+
+
+                                                  Facial recognition                                                  [149][150]
+98    July 23, 2011        PittPatt                                                        —           Android
+                                                  system
+                                                                            United
+                                                  One deal a day        States                         Google         [151]
+99    August 1, 2011       Dealmap                                                         —
+                                                  service                                              Offers
+                                                                                                       Android,
+                                                                                                       Google TV,
+                                                  Mobile device                                                       [152]
+100   August 15, 2011      Motorola Mobility                                         $12,500,000,000   Android TV,
+                                                  manufacturer
+                                                                                                       Patent
+                                                                                                       portfolio
+
+                                                                                                       Google         [153]
+101   September 7, 2011    Zave Networks          Digital coupons                          —
+                                                                                                       Offers
+
+                                                                                                       Google
+                                                  Restaurant                                           Places,        [154][155][156]
+102   September 8, 2011    Zagat                                                       $151,000,000
+                                                  reviews                                              Google
+                                                                                                       Maps
+                                                  One deal a day                                       Google         [157]
+103   September 19, 2011   DailyDeal                                                   $114,000,000
+                                                  service               Germany                        Offers
+
+                                                                                                       Google+
+                                                  Social media                                                        [158]
+104   October 11, 2011     SocialGrapple                                    Canada         —           Google
+                                                  analytics service
+                                                                                                       Analytics
+
+                                                  Instantaneous                                        Google         [159]
+105   November 10, 2011    Apture                                                          —
+                                                  search                                               Search
+
+                                                  Social circle                                                       [160]
+106   November 14, 2011    Katango                                                         —           Google+
+                                                  organization
+                                                  Music rights                                                        [161]
+107   December 9, 2011     RightsFlow                                                      —           YouTube
+                                                  management
+
+                                                  Local
+                                                                                                       Google         [162][163]
+108   December 13, 2011    Clever Sense           recommendations                          —
+                                                                            United                     Maps
+                                                  app
+                                                                        States
+109   March 16, 2012       Milk                   Software company                         —           Google+        [164]
+
+
+                                                                                                       Google
+                                                                                                       Wallet,        [165]
+110   April 2, 2012        TxVia                  Online payments                          —
+                                                                                                       Google
+                                                                                                       Checkout
+
+111   June 4, 2012         Meebo                  Social networking                    $100,000,000    Google+        [166]
+
+
+112   June 5, 2012         Quickoffice            Mobile office suite                      —           Google Docs    [167]
+
+
+113   July 20, 2012        Sparrow                Mobile apps               France      $25,000,000    Gmail          [168][169][170]
+
+
+                                                  Android-powered                                      Android        [171]
+114   2012                 WIMM Labs                                                       —
+                                                  smartwatches              United                     Wear
+                                                  Social media          States                         Google,
+115   August 1, 2012       Wildfire Interactive                                        $450,000,000                   [172]
+                                                  marketing                                            Google+
+
+116   September 7, 2012    VirusTotal.com         Security                  Spain          —           Chronicle      [173][174]
+
+
+                                                                            United                     Google,        [175][176][177]
+117   September 17, 2012   Nik Software           Photography                              —
+                                                                        States                         Android
+118   October 1, 2012      Viewdle               Facial recognition       Ukraine     $45,000,000    Android        [178][179]
+
+
+                                                                          United                     Google         [180][181]
+119   November 28, 2012    Incentive Targeting   Digital coupons                         —
+                                                                      States                         Offers
+
+                                                                                                     Google
+120   November 30, 2012    BufferBox             Package delivery         Canada      $17,000,000    Shopping,      [182][183]
+                                                                                                     Android
+                           Channel               Product                  United                     Google         [184]
+121   February 6, 2013                                                               $125,000,000
+                           Intelligence          ecommerce            States                         Shopping
+
+                                                 Deep Neural                                                        [185][186]
+122   March 12, 2013       DNNresearch                                    Canada      $44,000,000    Google, X
+                                                 Networks
+
+                           Talaria                                                                   Google         [187]
+123   March 15, 2013                             Cloud computing                         —
+                           Technologies                                                              Cloud
+
+124   April 12, 2013       Behavio               Social prediction                       —           Google Now     [188]
+
+                                                                          United
+                                                                                                     Google
+                                                 Natural language     States                                        [189]
+125   April 23, 2013       Wavii                                                      $30,000,000    Knowledge
+                                                 processing
+                                                                                                     Graph
+
+                                                 Airborne wind                                                      [190]
+126   May 23, 2013         Makani Power                                                  —           X
+                                                 turbines
+
+                                                 GPS navigation                                      Google         [9]
+127   June 11, 2013        Waze                                          Israel      $966,000,000
+                                                 software                                            Maps, Waze
+                                                                                                     Google         [191]
+128   September 16, 2013   Bump                  Mobile software                         —
+                                                                                                     Photos
+                                                                          United
+                                                 Gesture              States                         Google,        [192]
+129   October 2, 2013      Flutter               recognition                          $40,000,000
+                                                                                                     Android, X
+                                                 technology
+
+                                                 DroidBooster app                                                   [193]
+130   October 22, 2013     FlexyCore                                      France      $23,000,000    Android
+                                                 for Android
+                                                 Robotics,                                                          [194]
+131   December 2, 2013     Schaft                                         Japan          —
+                                                 humanoid robots
+
+                           Industrial            Robotic arms,                                                      [194]
+132   December 3, 2013                                                                   —
+                           Perception            computer vision
+
+133   December 4, 2013     Redwood Robotics      Robotic arms                            —                          [194]
+
+
+134   December 5, 2013     Meka Robotics         Robots                                  —                          [194]
+                                                                                                     X
+                                                                          United
+135   December 6, 2013     Holomni               Robotic wheels       States             —                          [194]
+
+
+136   December 7, 2013     Bot & Dolly           Robotic cameras                         —                          [194]
+
+
+137   December 8, 2013     Autofuss              Ads and design                          —                          [194]
+
+
+138   December 10, 2013    Boston Dynamics       Robotics                                —                          [194][195]
+
+
+                                                 Timely app for                                                     [196]
+138   January 4, 2014      Bitspin                                                       —           Android
+                                                 Android              Switzerland
+
+139   January 13, 2014     Nest Labs             Home automation                    $3,200,000,000   Nest Labs      [197][198]
+                                                                          United
+                                                                      States                                        [199]
+140   January 15, 2014     Impermium             Internet security                       —           Project Zero
+
+                           DeepMind              Artificial               United                     Google         [200][201]
+141   January 26, 2014                                                               $625,000,000
+                           Technologies          intelligence         Kingdom                        DeepMind
+
+142   February 16, 2014    SlickLogin            Internet Security       Israel          —           Project Zero   [202]
+
+
+                                                                          United                     DoubleClick,   [203]
+143   February 21, 2014    spider.io             Anti-click fraud                        —
+                                                                      Kingdom                        AdSense
+
+144   March 12, 2014       GreenThrottle         Gadgets                                 —           Android        [204][205]
+                                                                          United
+                                                                      States                                        [206][207][208]
+145   April 14, 2014       Titan Aerospace       High-altitude UAVs                      —           Project Loon
+
+                                                                          United                     Google         [209]
+146   May 2, 2014          Rangespan             E-commerce                              —
+                                                                      Kingdom                        Shopping
+                                                                          United                     Google
+                                                 Online advertising                                                 [210]
+147   May 6, 2014          Adometry                                   States             —           Analytics
+                                                 attribution
+                                                                                                     AdSense
+
+                                                 Restaurant                                          Google My      [211]
+148   May 7, 2014          Appetas                                                       —
+                                                 website creation                                    Business
+
+149   May 7, 2014          Stackdriver           Cloud computing                         —           Google         [212]
+                                                                                                     Cloud
+                                                                                                   Platform
+
+                                                Online energy                                                     [213]
+150   May 7, 2014          MyEnergy                                                    —           Nest Labs
+                                                usage monitoring
+                                                                                                   Google         [214]
+151   May 16, 2014         Quest Visual         Augmented reality                      —
+                                                                                                   Translate
+
+                                                Mobile device                                      Android for    [215]
+152   May 19, 2014         Divide                                                      —
+                                                management                                         Work
+
+                                                                                                   Google
+153   June 10, 2014        Skybox Imaging       Satellite                           $500,000,000   Maps,          [216]
+                                                                                                   Project Loon
+
+154   June 19, 2014        mDialog              Online advertising        Canada       —           DoubleClick    [217]
+
+
+                           Alpental                                                                               [217]
+155   June 19, 2014                             Wireless                               —           Google
+                           Technologies
+
+156   June 20, 2014        Dropcam              Home monitoring                     $555,000,000   Nest Labs      [218]
+                                                                          United
+                                                Automated             States                                      [219]
+157   June 25, 2014        Appurify                                                  $95,000,000   Android
+                                                application testing
+
+                                                                                                   Google Play,   [220]
+158   July 1, 2014         Songza               Music streaming                        —
+                                                                                                   Android TV
+                                                Graphics
+159   July 23, 2014        drawElements         compatibility             Finland      —           Android        [221]
+                                                testing
+
+                                                                                                   Google
+160   August 6, 2014       Emu                  IM client                              —           Hangouts,      [222]
+                                                                                                   Google Now
+
+161   August 6, 2014       Directr              Mobile video                           —           YouTube        [223]
+
+
+                                                Artificial
+162   August 17, 2014      Jetpac               intelligence, image                    —           Picasa         [224]
+                                                recognition
+
+163   August 23, 2014      Gecko Design         Mechanical design                      —           X              [225]
+                                                                          United
+                                                Cloud-based           States                       Google
+164   August 26, 2014      Zync Render          visual effects                         —           Cloud          [226]
+                                                software                                           Platform
+
+165   September 10, 2014   Lift Labs            Liftware                               —           Verily         [227]
+
+
+166   September 11, 2014   Polar                Social polling                         —           Google+        [228]
+
+
+                                                Application                                        Google
+167   October 21, 2014     Firebase             development                            —           Cloud          [229]
+                                                platform                                           Platform
+
+                           Dark Blue Labs &     Artificial                United                   Google         [230]
+168   October 23, 2014                                                               $10,000,000
+                           Vision Factory       intelligence          Kingdom                      DeepMind
+
+169   October 24, 2014     Revolv               Home automation                        —           Nest Labs      [231]
+
+
+                                                Mobile software                                                   [232]
+170   November 19, 2014    RelativeWave                                                —           Android
+                                                prototyping
+
+171   December 17, 2014    Vidmaker             Video editing                          —           YouTube        [233]
+
+
+                                                                          United                   YouTube for    [234][235]
+172   February 4, 2015     Launchpad Toys       Child-friendly apps                    —
+                                                                      States                       Kids
+                                                Multimedia sharing                                                [236]
+173   February 8, 2015     Odysee                                                      —           Google+
+                                                and storage
+
+174   February 23, 2015    Softcard             Mobile payments                        —           Android Pay    [237][238]
+
+
+                                                App advertising                                                   [239]
+175   February 24, 2015    Red Hot Labs                                                —           Google Play
+                                                and discovery
+
+                                                Surround sound                                     Google         [240]
+176   April 16, 2015       Thrive Audio                                   Ireland      —
+                                                technology                                         Cardboard
+                                                Virtual reality           United                                  [240]
+177   April 16, 2015       Skillman & Hackett                                          —           Tilt Brush
+                                                software              States
+
+                                                                                                   Google
+                                                                                                   Inbox,         [241]
+178   May 4, 2015          Timeful              Mobile software                        —
+                                                                                                   Google
+                                                                                                   Calendar
+
+                                                Mobile app                                                        [242]
+179   May 28, 2015         Pulse.io                                                    —           Android
+                                                optimizer
+                                           Mobile application                               Android,       [243]
+180   June 18, 2015        Agawi                                                —
+                                           streaming                                        Google Play
+                                           Mobile software                                                 [244]
+181   July 21, 2015        Pixate                                               —           Android
+                                           prototyping
+
+                                           E-book                                           Google Play
+182   September 21, 2015   Oyster                                               —
+                                           subscriptions                                    Books
+
+                                           Rich
+183   September 30, 2015   Jibe Mobile     Communication                        —           Messages       [245]
+                                           Services
+
+                                           360-degree                                                      [246]
+185   October 17, 2015     Digisfera                                            —           Street View
+                                           photography          Portugal
+
+                                                                                            Google         [247]
+186   November 11, 2015    Fly Labs        Video editing                        —
+                                                                                            Photos
+
+                                                                                            Google
+                                                                    United                                 [248]
+187   November 11, 2015    bebop           Cloud software                    $380,000,000   Cloud
+                                                                States
+                                                                                            Platform
+                                           Platform for                                                    [249]
+188   February 12, 2016    BandPage                                             —           YouTube
+                                           musicians
+
+                                           Enterprise                                                      [250]
+189   February 18, 2016    Pie                                                  —           Spaces
+                                           communications       Singapore
+
+                                           Interactive                                                     [251]
+190   May 2, 2016          Synergyse                                Canada      —           Google Docs
+                                           learning platform
+                                           Internet service         United                                 [252]
+191   June 22, 2016        Webpass                                              —           Google Fiber
+                                           provider             States
+
+                                                                                            Google         [253]
+192   July 6, 2016         Moodstocks      Image recognition        France      —
+                                                                                            Photos
+
+                                                                                            Google
+                                           Cloud-based video                                               [254]
+193   July 8, 2016         Anvato                                               —           Cloud
+                                           services
+                                                                                            Platform
+
+194   July 12, 2016        Kifi            Link management                      —           Spaces         [255]
+
+
+                                           Mobile developer                                                [256]
+195   July 27, 2016        LaunchKit                                            —           Firebase
+                                           tools
+
+196   August 8, 2016       Orbitera        Cloud software                    $100,000,000                  [257]
+                                                                                            Google
+                                           API management                                   Cloud
+197   September 8, 2016    Apigee          and predictive                    $625,000,000   Platform       [258]
+                                           analytics
+
+                                           Location-based                                   Google         [259][260]
+198   September 15, 2016   Urban Engines                            United      —
+                                           analytics                                        Maps
+                                                                States
+                                           Natural language                                 Google         [261][262]
+199   September 19, 2016   API.AI                                               —
+                                           processing                                       Assistant
+
+200   October 11, 2016     FameBit         Branded content                      —           YouTube        [263]
+
+
+                                           Eye tracking,                                                   [264][265]
+201   October 24, 2016     Eyefluence                                           —
+                                           virtual reality
+
+202   November 5, 2016     LeapDroid       Android emulator                     —           Android        [266]
+
+
+                                           Cloud-based                                      Google
+203   November 21, 2016    Qwiklabs        hands-on training                    —           Cloud          [267]
+                                           platform                                         Platform
+
+                                                                                            Android        [268]
+204   December 13, 2016    Cronologics     Smartwatches                         —
+                                                                                            Wear
+                                                                                            Google Duo,
+                                           Voice                                                           [269]
+205   January 5, 2017      Limes Audio                              Sweden      —           Google
+                                           communication
+                                                                                            Hangouts
+
+                                           Mobile app                                                      [270]
+206   January 19, 2017     Fabric                                               —           Firebase
+                                           platform
+
+                                                                                            Google
+207   March 8, 2017        Kaggle          Data science                         —           Cloud          [271]
+                                                                    United
+                                                                                            Platform
+                                                                States
+208   March 9, 2017        AppBridge       Productivity suite                   —           Google Docs    [272]
+
+
+                                           Virtual reality                                                 [273]
+209   May 10, 2017         Owlchemy Labs                                        —
+                                           studio
+                                             Artificial                                                          [274]
+210   July 12, 2017        Halli Labs                                  India          —
+                                             intelligence
+
+211   August 16, 2017      AIMatter          Computer vision           Belarus        —           YouTube        [275][276][277]
+
+
+                                             Talent and
+212   September 21, 2017   HTC (portions)    intellectual              Taiwan    $1,100,000,000   Google Pixel   [278][279][280]
+                                             property licenses
+                                             Single sign-on and                                   Google
+213   September 26, 2017   Bitium            identity                                 —           Cloud          [281]
+                                             management                                           Platform
+
+                                                                                                  Accelerated
+214   October 9, 2017      Relay Media       AMP converter             United         —           Mobile         [282]
+                                                                   States                         Pages
+
+                                                                                                  Google Play
+                                                                                                  Music,         [283]
+215   October 11, 2017     60db              Podcasts                                 —
+                                                                                                  Google
+                                                                                                  Podcasts
+                                                                       United                                    [284][285]
+216   January 11, 2018     Redux             Audio                                    —
+                                                                   Kingdom
+
+                                                                                                  Google
+                                                                       United                                    [286]
+217   March 27, 2018       Tenor             GIF image search                         —           Images,
+                                                                   States
+                                                                                                  Gboard
+
+218   May 9, 2018          Velostrata        Cloud migration          Israel          —                          [287]
+                                                                                                  Google
+                                                                                                  Cloud
+                                                                       United                                    [288]
+219   May 14, 2018         Cask              Big data, Hadoop                         —           Platform
+                                                                   States
+                                                                       United                                    [289][290]
+220   August 6, 2018       GraphicsFuzz      GPU reliability                          —           Android
+                                                                   Kingdom
+
+221   September 19, 2018   Senosis           Health monitoring                        —           Nest Labs      [291]
+
+
+                                             Machine learning,
+222   October 2, 2018      Onward            natural language          United         —                          [292][293]
+                                             processing            States
+
+                           Workbench         Education                                            Google         [294]
+223   November 28, 2018                                                               —
+                           Education         technology                                           Classroom
+                                             Indian Railways
+                                                                                                  Google         [295][296]
+224   December 10, 2018    Sigmoid Labs      train tracking app        India       $40,000,000
+                                                                                                  Maps
+                                             Where Is My Train
+
+                                                                                                  Google
+                           DevOps Research   Research and                                                        [297]
+225   December 20, 2018                                                               —           Cloud
+                           and Assessment    assessment                United                     Platform
+                                                                   States
+                                             Question and                                         Google         [298][299]
+226   January 3, 2019      Superpod                                                $60,000,000
+                                             answer app                                           Assistant
+                                                                                                  Google
+                                             Big data, cloud                                                     [300][301][302]
+227   February 19, 2019    Alooma                                     Israel      $150,000,000    Cloud
+                                             migration
+                                                                                                  Platform
+
+228   March 31, 2019       Nightcorn         Video sharing                            —           YouTube        [303]
+                                                                   Germany
+
+229   June 6, 2019         Looker            Big data, analytics                 $2,600,000,000                  [304]
+
+
+230   July 9, 2019         Elastifile        File storage                             —           Google         [305]
+                                                                       United
+                                                                                                  Cloud
+                                                                   States                                        [306]
+231   October 16, 2019     Socratic          Learning apps                            —           Platform
+
+232   November 18, 2019    CloudSimple       Cloud hosting                            —                          [307]
+
+
+                                             Video game                                                          [308]
+233   December 19, 2019    Typhoon Studios                             Canada         —           Stadia
+                                             development
+
+                                                                                                  Google
+                                             Mobile app                United                                    [309]
+234   January 14, 2020     AppSheet                                                   —           Cloud
+                                             development           States
+                                                                                                  Platform
+
+                                             Local retail                                         Google         [310]
+235   January 14, 2020     Pointy                                      Ireland    $163,000,000
+                                             inventory feeds                                      Maps
+                                                                                                  Google
+                           Cornerstone       Mainframe, cloud                                                    [311]
+236   February 19, 2020                                                               —           Cloud
+                           Technology B.V.   migration             Netherlands
+                                                                                                  Platform
+
+237   June 30, 2020        North             Smart glasses             Canada     $180,000,000                   [312][313]
+                                                                     United                                   [314]
+238   August 25, 2020      Stratozone      Cloud assessment                          —           Google
+                                                                 States
+                                                                                                 Cloud
+                                                                     United                      Platform     [315][316]
+239   December 8, 2020     Dataform        Big data, analytics                       —
+                                                                 Kingdom
+
+                                           ChromiumOS                                            ChromeOS     [317][318][319]
+240   December 11, 2020    Neverware                                                 —
+                                           distribution                                          Flex
+
+                                                                                                 Google
+                                           Backup, disaster                                                   [320]
+241   December 14, 2020    Actifio                                                   —           Cloud
+                                           recovery
+                                                                                                 Platform
+                                                                     United
+242   January 14, 2021     Fitbit          Wearables                            $2,100,000,000   Wear OS      [321][322]
+                                                                 States
+
+                                                                                                 Tensor
+243   February 2021        Provino         Cloud hardware                            —           processing   [323]
+                                                                                                 unit
+
+      April 5, 2021        Dysonics        Audio hardware                            —           Pixel Buds   [324]
+244
+      July 21, 2021        Simsim          E-commerce                India       $100,000,000    YouTube      [325]
+
+
+                                                                                                 Google       [326]
+245   September 3, 2021    Playspace       Collaboration tool                        —
+                                                                     United                      Workspace
+                                                                 States                          Google
+246   October 18, 2021     MuJoCo          Robotics simulator                        —                        [327]
+                                                                                                 DeepMind
+
+247   January 4, 2022      Siemplify                                Israel       $500,000,000    Google       [328][329]
+                                           Cybersecurity                                         Cloud
+248   March 8, 2022        Mandiant                                             $5,400,000,000   Platform     [330]
+
+
+249   March 16, 2022       Raxium          AR hardware                          $1,000,000,000                [331][332]
+                                                                     United
+                                                                 States
+                                           Artificial
+250   April 22, 2022       Vicarious       intelligence,                             —           Intrinsic    [333]
+                                           robotics software
+
+                                           Mobile edge                                                        [334]
+251   April 29, 2022       MobiledgeX                                                —           Google
+                                           computing             Germany
+                                                                                                 Cloud
+                                           Cybersecurity                                         Platform     [335]
+252   May 13, 2022         Foreseeti                                 Sweden          —
+                                           software
+                                                                     United
+                                           Artificial            States                                       [336]
+253   August 2022          Alter                                                 $100,000,000
+                                           intelligence              Czech
+                                                                 Republic
+
+                                           Air quality                                           Google       [337]
+254   September 20, 2022   BreezoMeter                              Israel           —
+                                           monitoring                                            Maps
+
+                                                                                                 Google for   [338]
+255   October 11, 2022     BrightBytes     Data and analytics                        —
+                                                                                                 Education
+                           Sound Life                                                                         [339][340]
+256   October 26, 2022                     Health monitoring         United          —
+                           Sciences
+                                                                 States
+                           Open Source
+257   December 15, 2022    Robotics        Robotics software                         —           Intrinsic    [341]
+                           Corporation
+
+                                           Artificial                                                         [342][343]
+258   June 2, 2023         Photomath                                 Croatia         —           Bard
+                                           intelligence
+                                           Virtual app               United                                   [344]
+259   June 5, 2024         Cameyo                                                    —           ChromeOS
+                                           delivery              States
+
+                                           LLM test and              United                                   [345]
+260   September 16, 2024   Evaluable AI                                              —
+                                           comparison tool       States
+
+                                           Coding
+                                                                     United                                   [345]
+261   November 12, 2024    MutableAI       documentation                             —
+                                                                 States
+                                           tool
+                                           Text and image to         United                                   [345]
+262   November 21, 2024    Galileo AI                                                —
+                                           user interface tool   States
+
+                                           Automated code            United                                   [345]
+263   November 26, 2024    Specs                                                     —
+                                           testing               States
+
+                           HTC's Vive XR   Virtual and                                                        [346]
+264   January 2025                                                   Taiwan      $250,000,000    Android XR
+                           Team            augmented reality
+                                                                                                 Google
+265   March 2025           Wiz             Cybersecurity            Israel     $32,000,000,000   Cloud        [347][348]
+                                                                                                 Platform
+                                                      Camera-free eye-
+                                 AdHawk               tracking                                                           [349][345]
+ 266       March 2025                                                         Canada           —
+                                 Microsystems         technology, Smart
+                                                      glasses
+                                                      Artificial                                          Google         [350]
+ 267       May 2025              Galileo AI                                                    —
+                                                      Intelligence                                        Gemini
+
+                                                      Superconducting                                     Google         [351]
+ 268       October 2025          Atlantic Quantum                             United           —
+                                                      Qubit Hardware                                      Quantum
+                                                                          States
+                                                      Data center,
+ 269       December 22, 2025     Intersect            energy                             $4,750,000,000                  [352]
+                                                      infrastructure
+
+
+
+Divestitures
+On December 10, 2012, Google sold the manufacturing operations of Motorola Mobility to Flextronics for $75 million.[353] As a part of
+the agreement, Flextronics will manufacture undisclosed Android and other mobile devices.[354] On December 19, 2012, Google sold
+the Motorola Home business division of Motorola Mobility to Arris Group for $2.35 billion in a cash-and-stock transaction. As a part of
+this deal, Google acquired a 15.7% stake in Arris Group valued at $300 million.[355][356]
+
+On January 29, 2014, Google announced that it would divest Motorola Mobility to Lenovo for $2.91 billion, a fraction of the original
+$12.5 billion price paid by Google to acquire the company. Google retained all but 2000 of Motorola's patents and entered into cross-
+licensing deals.[357]
+
+In 2017, Google sold off its satellite business, Terra Bella, to Planet Labs for an undisclosed price and entered into a multi-year
+agreement to license Earth imagery from the company.[358]
+
+
+
+See also
+   CapitalG, Alphabet's growth capital investment fund
+   GV, Alphabet's venture capital firm
+   List of largest mergers and acquisitions
+   Lists of corporate acquisitions and mergers
+
+
+References
+ 1. Rusli, Evelyn M. (October 27, 2011). "For Google, a New High in Deal-Making" (https://dealbook.nytimes.com/2011/10/
+    27/google-hits-new-ma-record/). The New York Times. Retrieved December 7, 2011.
+ 2. "EU clears Google's $32 billion bid for Wiz cybersecurity company" (https://economictimes.indiatimes.com/tech/technol
+    ogy/eu-clears-googles-32-bn-bid-for-wiz-cybersecurity-company/articleshow/128166636.cms). The Economic Times.
+    February 10, 2026. ISSN 0013-0389 (https://search.worldcat.org/issn/0013-0389). Retrieved February 10, 2026.
+ 3. Chee, F. Y. (2026, February 10). Google secures EU antitrust approval for $32 billion Wiz acquisition (https://www.reute
+    rs.com/world/google-secures-eu-antitrust-approval-32-billion-wiz-acquisition-2026-02-10/). Reuters.
+ 4. Constine, Josh (April 26, 2012). "SketchUp Is Google's First Divestment In Years, And It Made A Profit" (https://techcrun
+    ch.com/2012/04/26/sketchup-google-first-divestment/). TechCrunch. Retrieved April 6, 2013.
+ 5. Pepitone, Julianne (April 4, 2013). "Frommer's founder buys back travel guide brand from Google" (https://money.cnn.c
+    om/2013/04/04/technology/google-frommer/index.html?source=cnn_bin). CNNMoney.com. Retrieved May 6, 2013.
+ 6. Bacus, John (April 26, 2012). "A new home for SketchUp" (http://sketchupdate.blogspot.com/2012/04/new-home-for-sk
+    etchup.html). SketchUp. Retrieved May 6, 2013.
+ 7. "WideOrbit Acquires Google Radio Automation" (https://web.archive.org/web/20130317121019/http://www.wideorbit.co
+    m/news-archives/3-news/news-archives/141-wideorbit-acquires-google-radio-automation/). WideOrbit. August 5, 2009.
+    Archived from the original (http://www.wideorbit.com/news-archives/3-news/news-archives/141-wideorbit-acquires-goog
+    le-radio-automation/) on March 17, 2013. Retrieved May 6, 2013.
+ 8. "In Silicon Valley, Mergers Must Meet the Toothbrush Test" (https://dealbook.nytimes.com/2014/08/17/in-silicon-valley-m
+    ergers-must-meet-the-toothbrush-test/?_php=true&_type=blogs&_php=true&_type=blogs&_r=1&/). The New York
+    Times. August 17, 2014. Retrieved August 18, 2014.
+ 9. Empson, Rip (July 29, 2013). "Yahoo And Google Are Both Spending Big Money On Acquisition Sprees And What That
+    Says About Their Futures" (https://techcrunch.com/2013/07/29/yahoo-and-google-are-both-spending-big-money-on-acq
+    uisition-sprees-and-what-that-says-about-their-futures/?ncid=tcdaily). TechCrunch. AOL Inc. Retrieved July 29, 2013.
+10. Arrington, Michael (October 9, 2006). "Google Has Acquired YouTube" (https://techcrunch.com/2006/10/09/google-has-
+    acquired-youtube/). TechCrunch. AOL. Retrieved March 15, 2017.
+11. Sorkin, Andrew Ross; Peters, Jeremy W. (October 9, 2006). "Google to Acquire YouTube for $1.65 Billion" (https://www.
+    nytimes.com/2006/10/09/business/09cnd-deal.html). The New York Times. Retrieved March 15, 2017.
+12. Arrington, Michael (November 13, 2006). "Google Closes YouTube Acquisition" (https://techcrunch.com/2006/11/13/goo
+    gle-closes-youtube-acquisition/). TechCrunch. AOL. Retrieved March 15, 2017.
+13. Auchard, Eric (November 14, 2006). "Google closes YouTube deal" (https://www.reuters.com/article/us-google-idUSWE
+    N973120061114). Reuters. Thomson Reuters. Retrieved March 15, 2017.
+14. Story, Louise; Helft, Miguel (April 14, 2007). "Google Buys DoubleClick for $3.1 Billion" (https://www.nytimes.com/2007/
+    04/14/technology/14DoubleClick.html). The New York Times. Retrieved March 9, 2017.
+15. Auletta, Ken (2009). Googled: The End of the World As We Know It. New York: The Penguin Press.
+    ISBN 9780753522431.
+16. Tsukayama, Hayley (August 15, 2011). "Google agrees to acquire Motorola Mobility" (https://www.washingtonpost.com/
+    blogs/faster-forward/post/google-agrees-to-acquire-motorola-mobility/2011/08/15/gIQABmTkGJ_blog.html). The
+    Washington Post. Retrieved August 17, 2011.
+17. "Google to Acquire Motorola Mobility — Google Investor Relations" (http://investor.google.com/releases/2011/0815.htm
+    l). Google. Retrieved August 17, 2011.
+18. Page, Larry. "Official Google Blog: Supercharging Android: Google to Acquire Motorola Mobility" (http://googleblog.blog
+    spot.com/2011/08/supercharging-android-google-to-acquire.html). Google Blog at Blogspot.com. Retrieved August 17,
+    2011.
+19. Hughes, Neil (August 15, 2011). "Google CEO: 'Anticompetitive' Apple, Microsoft forced Motorola deal" (https://www.ap
+    pleinsider.com/articles/11/08/15/google_ceo_anticompetitive_apple_microsoft_forced_motorola_deal.html).
+    AppleInsider. Retrieved August 17, 2011.
+20. Cheng, Roger (August 15, 2011). "Google to buy Motorola Mobility for $12.5B" (https://news.cnet.com/8301-1035_3-20
+    092362-94/google-to-buy-motorola-mobility-for-$12.5b/). CNet News.
+21. "Google" (https://www.bbc.co.uk/news/business-18164190). BBC News. May 22, 2012. Retrieved May 23, 2012.
+22. Kerr, Dara (July 25, 2013). "Google reveals it spent $966 million in Waze acquisition" (https://www.cnet.com/news/googl
+    e-reveals-it-spent-966-million-in-waze-acquisition/). CNET. CBS Interactive. Retrieved June 12, 2017.
+23. Lunden, Ingrid (June 11, 2013). "Google Bought Waze For $1.1B, Giving A Social Data Boost To Its Mapping Business"
+    (https://techcrunch.com/2013/06/11/its-official-google-buys-waze-giving-a-social-data-boost-to-its-location-and-mapping
+    -business/). TechCrunch. AOL. Retrieved June 12, 2017.
+24. Chowdhry, Amit (January 27, 2014). "Google To Acquire Artificial Intelligence Company DeepMind" (https://www.forbes.
+    com/sites/amitchowdhry/2014/01/27/google-to-acquire-artificial-intelligence-company-deepmind/). Forbes. Retrieved
+    January 27, 2014.
+25. Helgren, Chris (January 27, 2014). "Google to buy artificial intelligence company DeepMind" (https://www.reuters.com/a
+    rticle/us-google-deepmind-idUSBREA0Q03220140127). Reuters. Archived (https://web.archive.org/web/201509260657
+    32/http://www.reuters.com/article/2014/01/27/us-google-deepmind-idUSBREA0Q03220140127) from the original on
+    September 26, 2015. Retrieved January 27, 2014.
+26. Ribeiro, Jon (January 27, 2014). "Google buys artificial intelligence company DeepMind" (http://www.pcworld.com/articl
+    e/2091500/google-acquires-artificial-intelligence-company-deepmind.html). PC World. Retrieved January 27, 2014.
+27. Opam, Kwame (January 26, 2014). "Google buying AI startup DeepMind for a reported $400 million" (https://www.theve
+    rge.com/2014/1/26/5348640/google-deepmind-acquisition-robotics-ai). The Verge. Vox Media. Retrieved March 9,
+    2017.
+28. "Google acquires Deja" (https://web.archive.org/web/20190406155104/https://www.geek.com/news/google-acquires-de
+    ja-544420/). Geek.com. Ziff Davis. February 12, 2001. Archived from the original (http://www.geek.com/news/google-ac
+    quires-deja-544420/) on April 6, 2019. Retrieved May 10, 2017.
+29. Cullen, Drew (February 12, 2001). "Google saves Deja.com Usenet service" (https://www.theregister.co.uk/2001/02/12/
+    google_saves_deja_com_usenet/). The Register. Situation Publishing. Retrieved May 10, 2017.
+30. "Google Acquires Usenet Discussion Service and Significant Assets from Deja.com" (https://web.archive.org/web/2001
+    0215015838/http://www.google.com/press/pressrel/pressrelease48.html). February 12, 2001. Archived from the original
+    (https://www.google.com/press/pressrel/pressrelease48.html) on February 15, 2001. Retrieved April 4, 2007.
+31. "Digital history saved" (http://news.bbc.co.uk/2/hi/science/nature/1709527.stm). BBC News. BBC. December 14, 2001.
+    Retrieved May 10, 2017.
+32. McCaffrey, Cindy (September 20, 2001). "Google Acquires Technology Assets of Outride Inc" (https://web.archive.org/w
+    eb/20010928201821/http://www.google.com/press/pressrel/outride.html). Archived from the original (https://www.googl
+    e.com/press/pressrel/outride.html) on September 28, 2001. Retrieved April 4, 2007.
+33. Sherman, Chris (February 18, 2003). "Puzzling Out Google's Blogger Acquisition" (https://web.archive.org/web/200801
+    18213952/http://searchenginewatch.com/showPage.html?page=2161891). Search Engine Watch. Archived from the
+    original (http://searchenginewatch.com/showPage.html?page=2161891) on January 18, 2008. Retrieved January 8,
+    2008.
+34. "Google acquires Neotonic Software" (http://www.searchenginejournal.com/google-acquires-neotonic-software/621/).
+    Search Engine Journal. June 4, 2004. Retrieved April 4, 2007.
+35. "Google Buys Applied Semantics" (https://web.archive.org/web/20071227211631/http://searchenginewatch.com/showP
+    age.html?page=2196001). Search Engine Watch. April 23, 2003. Archived from the original (http://searchenginewatch.c
+    om/showPage.html?page=2196001) on December 27, 2007. Retrieved January 8, 2008.
+36. "Google Buys Applied Semantics" (http://newsbreaks.infotoday.com/NewsBreaks/Google-Buys-Applied-Semantics-167
+    13.asp). Infotoday. April 28, 2003. Retrieved May 5, 2015.
+37. Morrissey, Brian (April 23, 2013). "Today in History: Google Buys Applied Semantics" (https://digiday.com/social/today-i
+    n-history-google-buys-applied-semantics/). Digiday. Retrieved May 10, 2017.
+38. Bracetti, Alex (January 8, 2013). "The 15 Most Important Tech Acquisitions of All Time" (http://www.complex.com/pop-cu
+    lture/2013/01/the-15-most-important-tech-acquisitions-of-all-time/). Complex. Verizon Hearst Media Partners. Retrieved
+    May 10, 2017.
+39. Sullivan, Danny (February 27, 2013). "AdSense Turns 10: Reflections On Google's Great Leap Beyond Search Ads" (ht
+    tp://marketingland.com/adsense-turns-10-reflections-on-googles-great-leap-34684). Marketing Land. Retrieved May 10,
+    2017.
+40. Orlowski, Andrew (September 30, 2003). "Google buys search engine – PageRank RIP?" (https://www.theregister.co.u
+    k/2003/09/30/google_buys_search_engine_pagerank/). The Register. Retrieved January 8, 2008.
+41. Grunberg, Ilana (November 5, 2003). "Google Acquires Sprinks" (https://web.archive.org/web/20130109163507/http://w
+    ww.searchnewz.com/searchnewz-12-20031105GoogleAcquiresSprinks.html). SearchNewz. Archived from the original
+    (http://www.searchnewz.com/searchnewz-12-20031105GoogleAcquiresSprinks.html) on January 9, 2013. Retrieved
+    July 3, 2007.
+42. "List of Companies Acquired by Google" (https://web.archive.org/web/20070629114918/http://www.seoconsultants.co
+    m/google/acquisitions/). SEO Consultants. Archived from the original (http://www.seoconsultants.com/google/acquisitio
+    ns/) on June 29, 2007. Retrieved July 3, 2007.
+43. "Google Quietly Acquires Ignite Logic" (https://web.archive.org/web/20110325042751/http://www.webpronews.com/goo
+    gle-quietly-acquires-ignite-logic-2004-05). WebProNews. May 10, 2004. Archived from the original (http://www.webpron
+    ews.com/google-quietly-acquires-ignite-logic-2004-05) on March 25, 2011. Retrieved April 4, 2007.
+44. Mara, Janis (July 13, 2007). "Google Acquires Picasa" (http://www.clickz.com/clickz/news/1692071/google-acquires-pic
+    asa). ClickZ. Retrieved January 8, 2008.
+45. Bazeley, Michael (March 30, 2005). "Google acquires traffic info start-up Zipdash" (https://web.archive.org/web/201511
+    22120428/http://www.siliconbeat.com/entries/2005/03/30/google_acquires_traffic_info_startup_zipdash.html).
+    SiliconBeat. Archived from the original (http://www.siliconbeat.com/entries/2005/03/30/google_acquires_traffic_info_star
+    tup_zipdash.html) on November 22, 2015. Retrieved January 8, 2008.
+46. LeMay, Renai (July 29, 2005). "Google mapper advises: take browsers to the limit" (https://web.archive.org/web/200902
+    02181659/http://news.cnet.co.uk/software/0%2C39029694%2C39191133%2C00.htm). CNET. Archived from the
+    original (http://news.cnet.co.uk/software/0,39029694,39191133,00.htm) on February 2, 2009. Retrieved January 8,
+    2008.
+47. "Google Acquires Keyhole Corp" (https://www.google.com/press/pressrel/keyhole.html). October 27, 2004. Retrieved
+    April 4, 2007.
+48. "Google Agrees To Acquire Urchin" (https://www.google.com/intl/en/press/pressrel/urchin.html). March 28, 2005.
+    Retrieved April 4, 2007.
+49. "Google buys Dodgeball" (https://www.engadget.com/2005/05/12/google-buys-dodgeball/). Engadget. May 12, 2005.
+    Retrieved April 4, 2007.
+50. "Google Continues International Expansion, Opens Offices in Latin America" (https://www.google.com/press/pressrel/lat
+    am_office.html). November 17, 2005. Retrieved April 4, 2007.
+51. "Google turning Canada into mobile software mecca" (https://www.theregister.co.uk/2006/01/10/mobile_can_goog/).
+    The Register. January 10, 2006. Retrieved April 4, 2007.
+52. "Google's Biggest Acquisitions So Far, And What They Became" (http://www.gizmodo.com.au/2011/08/googles-16-bigg
+    est-acquisitions-so-far-and-what-happened-to-them/). Gizmodo. August 16, 2011. Retrieved August 17, 2011.
+53. "Google Buys Android for Its Mobile Arsenal" (https://web.archive.org/web/20150228085314/http://www.bloomberg.co
+    m/bw/stories/2005-08-16/google-buys-android-for-its-mobile-arsenal). Business Week. August 17, 2005. Archived from
+    the original (https://www.bloomberg.com/bw/stories/2005-08-16/google-buys-android-for-its-mobile-arsenal) on
+    February 28, 2015. Retrieved April 4, 2007.
+54. Krishnan, Anne (January 6, 2007). "Google already has foothold in Triangle" (https://web.archive.org/web/20090113181
+    301/http://www.newsobserver.com/685/story/529318.html). The News & Observer. Archived from the original (http://ww
+    w.newsobserver.com/685/story/529318.html) on January 13, 2009. Retrieved April 4, 2007.
+55. Mills, Elinor (June 27, 2007). "Ex-Googler tells all to Microsoft" (https://web.archive.org/web/20131020105546/http://ne
+    ws.cnet.com/8301-10784_3-9736281-7.html). CNET. Archived from the original (https://news.cnet.com/8301-10784_3-
+    9736281-7.html) on October 20, 2013. Retrieved March 18, 2008.
+56. "Google Subsidiaries" (https://www.sec.gov/Archives/edgar/data/1288776/000119312508032690/dex2101.htm). U.S.
+    Securities and Exchange Commission. Retrieved March 19, 2008.
+57. "Google Acquires dMarc Radio for Million" (https://web.archive.org/web/20120401230914/http://www.informationweek.c
+    om/news/177100734). Information Week. January 17, 2006. Archived from the original (http://www.informationweek.co
+    m/news/177100734) on April 1, 2012. Retrieved May 6, 2013.
+58. "Here comes Measure Map" (http://googleblog.blogspot.com/2006/02/here-comes-measure-map.html). Official Google
+    Blog. February 14, 2006. Retrieved April 4, 2007.
+59. "Google buys Web word-processing technology" (https://news.cnet.com/2100-1032_3-6048136.html). CNET. March 9,
+    2007. Retrieved April 4, 2007.
+60. "Google acquires @Last Software" (https://news.cnet.com/Google-acquires-Last-Software/2100-1030_3-6049511.htm
+    l). CNET. March 14, 2006. Retrieved April 4, 2007.
+61. Oates, John (April 10, 2006). "Google buys Orion algorithm" (https://www.theregister.co.uk/2006/04/10/google_buys_ori
+    on/). The Register. Retrieved March 22, 2008.
+62. Roberts, Paul (June 7, 2006). "Google bites the Big Apple" (https://web.archive.org/web/20090108070645/http://weblo
+    g.infoworld.com/techwatch/archives/006662.html). InfoWorld. Archived from the original (http://weblog.infoworld.com/te
+    chwatch/archives/006662.html) on January 8, 2009. Retrieved April 4, 2007.
+63. Chan, Rex (February 1, 2007). "Strategic Use of Information Technology" (https://web.archive.org/web/2010061209033
+    3/http://crito.uci.edu/papers/2007/Google.pdf) (PDF). University of California, Irvine. Archived from the original (http://w
+    ww.crito.uci.edu/papers/2007/Google.pdf) (PDF) on June 12, 2010. Retrieved March 19, 2008.
+64. "A better way to organize photos?" (http://googleblog.blogspot.com/2006/08/better-way-to-organize-photos.html).
+    Official Google Blog. August 15, 2006. Retrieved April 2, 2007.
+65. La Monica, Paul R (October 9, 2006). "Google to buy YouTube for billion" (https://money.cnn.com/2006/10/09/technolog
+    y/googleyoutube_deal/index.htm?cnn=yes). CNN. Retrieved October 9, 2006.
+66. "Google To Acquire YouTube for Billion in Stock" (https://www.google.com/press/pressrel/google_youtube.html).
+    Retrieved March 19, 2008.
+67. Ames, Ben (October 31, 2006). "Google Buys JotSpot, Offers Free Wiki Pages" (https://web.archive.org/web/20111202
+    005749/http://www.pcworld.com/article/127718/google_buys_jotspot_offers_free_wiki_pages.html). PC World. Archived
+    from the original (http://www.pcworld.com/article/127718/google_buys_jotspot_offers_free_wiki_pages.html) on
+    December 2, 2011. Retrieved October 9, 2006.
+68. Perez, Juan Carlos (December 18, 2006). "Google buys Endoxon" (http://www.infoworld.com/t/data-management/googl
+    e-buys-endoxon-483). InfoWorld. Retrieved April 2, 2007.
+69. "Google buys video game ad firm Adscape" (https://www.usatoday.com/tech/gaming/2007-03-18-google-adscape_N.ht
+    m). USA Today. March 18, 2007. Retrieved May 6, 2013.
+70. Rosmarin, Rachel (March 16, 2007). "Google Buys Data Visualization Software" (https://www.forbes.com/2007/03/16/g
+    oogle-trendalyzer-gapminder-tech-internet_cx_rr_0316google.html). Forbes. Retrieved April 2, 2007.
+71. "We want to welcome the team from Tonic Systems to Google" (http://googleblog.blogspot.com/2007/04/were-expectin
+    g.html). Official Google Blog. April 13, 2007. Retrieved April 17, 2007.
+72. "Collaborating with Marratech" (http://googleblog.blogspot.com/2007/04/collaborating-with-marratech.html). Official
+    Google Blog. April 19, 2007. Retrieved April 19, 2007.
+73. Wojcicki, Susan (April 13, 2007). "The next step in Google advertising" (http://googleblog.blogspot.com/2007/04/next-st
+    ep-in-google-advertising.html). Official Google Blog. Retrieved January 8, 2008.
+74. "US Clears Google Acquisition of DoubleClick" (https://web.archive.org/web/20110812034028/http://articles.economicti
+    mes.indiatimes.com/2007-12-23/news/28436375_1_citi-s-bpo-genpact-travelguru). Economic Times. December 23,
+    2007. Archived from the original (http://articles.economictimes.indiatimes.com/2007-12-23/news/28436375_1_citi-s-bpo
+    -genpact-travelguru) on August 12, 2011. Retrieved December 22, 2007.
+75. West, Ellen (March 11, 2008). "Google Closes Acquisition of DoubleClick" (https://www.google.com/intl/en/press/pressr
+    el/20080311_doubleclick.html). Retrieved March 18, 2008.
+76. Kawamoto, Dawn (May 29, 2007). "Google acquires GreenBorder Technologies" (https://web.archive.org/web/2013102
+    0105644/http://news.cnet.com/8301-10784_3-9723251-7.html). CNET. Archived from the original (https://news.cnet.co
+    m/8301-10784_3-9723251-7.html) on October 20, 2013. Retrieved January 8, 2008.
+77. Duncan, Geoff (June 1, 2007). "Google has announced plans to acquire Spain's Panoramio photo sharing service" (http
+    s://web.archive.org/web/20090208182007/http://news.digitaltrends.com/news-article/13161/google-to-acquire-panorami
+    o). Digital Trends. Archived from the original (http://news.digitaltrends.com/news-article/13161/google-to-acquire-panor
+    amio) on February 8, 2009. Retrieved June 1, 2007.
+78. "Google buys Internet news delivery firm FeedBurner" (http://www.theage.com.au/news/Technology/Google-buys-Intern
+    et-news-delivery-firm-FeedBurner/2007/06/02/1180205546869.html). The Age. Melbourne. June 2, 2007. Retrieved
+    March 22, 2008.
+79. "Google shivs server crowd with PeakStream buy" (https://www.theregister.co.uk/2007/06/05/google_buys_peakstrea
+    m/). The Register. June 5, 2007. Retrieved June 5, 2007.
+80. "We're pleased to announce that we've acquired the assets of Zenter" (http://googleblog.blogspot.com/2007/06/more-s
+    haring.html). Official Google Blog. June 19, 2007. Retrieved January 8, 2008.
+81. "Moving to Google Voice!" (http://googlevoiceblog.blogspot.com/2009/03/moving-to-google-voice.html). Official Google
+    Voice Blog. March 12, 2009. Retrieved March 13, 2009.
+82. "We're pleased to announce that we have acquired GrandCentral Communications" (http://googleblog.blogspot.com/20
+    07/07/all-aboard.html). Official Google Blog. July 2, 2007. Retrieved July 2, 2007.
+83. "We have acquired ImageAmerica, a company that builds high resolution cameras for the collection of aerial imagery"
+    (http://google-latlong.blogspot.com/2007/07/imaging-america.html). Google LatLong Blog. July 20, 2007. Retrieved
+    July 21, 2007.
+84. "Google buys Postini for m" (https://web.archive.org/web/20090208204018/http://www.vnunet.com/vnunet/news/21937
+    93/google-buys-postini). vnunet. July 9, 2007. Archived from the original (http://www.vnunet.com/vnunet/news/2193793/
+    google-buys-postini) on February 8, 2009. Retrieved January 8, 2008.
+85. Niccolai, James (September 29, 2007). "Google Buys Mobile Social Network Zingku" (https://web.archive.org/web/2012
+    0103080049/http://www.pcworld.com/article/137853/google_buys_mobile_social_network_zingku.html). PC World.
+    Archived from the original (http://www.pcworld.com/article/137853/google_buys_mobile_social_network_zingku.html)
+    on January 3, 2012. Retrieved January 8, 2008.
+86. "Google acquires Jaiku" (https://web.archive.org/web/20090226013418/http://jaiku.com/help/google). Jaiku. October 9,
+    2007. Archived from the original (http://jaiku.com/help/google) on February 26, 2009. Retrieved January 8, 2008.
+ 87. "YouTube and Omnisio Join Forces" (https://web.archive.org/web/20090307102130/https://www.youtube.com/blog?entr
+     y=2J_iwL4szts). YouTube Blog. July 30, 2008. Archived from the original (https://www.youtube.com/blog?entry=2J_iwL
+     4szts) on March 7, 2009. Retrieved July 30, 2008.
+ 88. Das, Anupreeta (September 13, 2008). "Google buys Korean blogging software company" (https://www.reuters.com/arti
+     cle/us-tatter-google-idUSN1247430620080913). Reuters. Archived (https://web.archive.org/web/20120514085240/htt
+     p://www.reuters.com/article/2008/09/13/us-tatter-google-idUSN1247430620080913) from the original on May 14, 2012.
+     Retrieved March 24, 2009.
+ 89. "Google Bullied Out Of Another Million In Cash By On2 Shareholders" (http://www.businessinsider.com/google-adds-ca
+     sh-to-its-on2-acquisition-to-close-the-deal-2010-1). Business Insider. January 7, 2010. Retrieved August 17, 2011.
+ 90. "Teaching computers to read: Google acquires reCAPTCHA" (http://googleblog.blogspot.com/2009/09/teaching-comput
+     ers-to-read-google.html). September 16, 2009. Retrieved September 16, 2009.
+ 91. "Facts about Google's acquisition of AdMob" (http://googleblog.blogspot.com/2010/05/weve-officially-acquired-admob.h
+     tml). September 16, 2009. Retrieved September 16, 2009.
+ 92. Albanesius, Chloe (May 27, 2010). "Google Closes Acquisition of AdMob" (https://web.archive.org/web/2012033103381
+     5/http://appscout.pcmag.com/business/270037-google-closes-acquisition-of-admob). AppScout. Archived from the
+     original (http://www.appscout.com/2010/05/google_closes_acquisition_of_a.php) on March 31, 2012. Retrieved
+     June 16, 2010.
+ 93. Albanesius, Chloe (November 9, 2010). "Google Acquires Mobile Display Ad Firm AdMob" (https://www.pcmag.com/arti
+     cle2/0,2817,2355609,00.asp). PC Magazine. Ziff Davis Publishing Holdings Inc. Retrieved June 16, 2010.
+ 94. "Exclusive: Google Has Acquired Gizmo5" (https://techcrunch.com/2009/11/09/exclusive-google-has-acquired-gizmo
+     5/). TechCrunch. September 16, 2009. Retrieved November 9, 2009.
+ 95. "Google Has Acquired Teracent" (http://googleblog.blogspot.com/2009/11/displaying-best-display-ad-with.html).
+     November 24, 2009. Retrieved November 28, 2009.
+ 96. "Google Acquires AppJet" (https://web.archive.org/web/20100102004315/http://etherpad.com/ep/blog/posts/google-acq
+     uires-appjet). December 4, 2009. Archived from the original (http://etherpad.com/ep/blog/posts/google-acquires-appjet)
+     on January 2, 2010. Retrieved December 4, 2009.
+ 97. "Google acquires social search engine Aardvark" (https://web.archive.org/web/20131107210012/http://news.cnet.com/8
+     301-30684_3-10451975-265.html). February 12, 2010. Archived from the original (https://news.cnet.com/8301-30684_3
+     -10451975-265.html) on November 7, 2013. Retrieved February 12, 2010.
+ 98. "Google Continues Shopping Spree; Acquires reMail And Former Gmail Employee" (https://techcrunch.com/2010/02/1
+     7/google-continues-shopping-spree-acquires-remail-and-former-gmail-employee/). TechCrunch. February 17, 2010.
+     Retrieved February 17, 2010.
+ 99. "Picnik Acquired by Google" (https://web.archive.org/web/20120323143007/http://blog.picnik.com/2010/03/google-acqui
+     res-picnik/). March 1, 2010. Archived from the original (http://blog.picnik.com/2010/03/google-acquires-picnik/) on
+     March 23, 2012. Retrieved March 1, 2010.
+100. "Deals may rise as tech firms overflow with cash" (http://research.tdameritrade.com/public/markets/news/story.asp?doc
+     key=4018-A8B6844A2BA14A0A849300733257FE2A-0TLIDSONFHNAGB2UOGUSOPFIB1). May 13, 2010. Retrieved
+     May 13, 2010.
+101. "Google Acquires Docverse To Further Office Arms Race" (https://techcrunch.com/2010/03/05/google-acquires-docvers
+     e-to-further-office-arms-race/). TechCrunch. March 5, 2010. Retrieved May 6, 2013.
+102. "Episodic Joins Google" (https://web.archive.org/web/20110710194533/http://www.episodic.com/episodic-joins-googl
+     e/). April 2, 2010. Archived from the original (http://www.episodic.com/episodic-joins-google/) on July 10, 2011.
+     Retrieved April 2, 2010.
+103. "Google Acquires Its First Ever UK Startup. Visual Search Engine Plink" (https://thenextweb.com/uk/2010/04/12/google-
+     acquires-uk-startup-visual-search-engine-plink/?awesm=tnw.to_15wLA). April 12, 2010. Retrieved April 12, 2010.
+104. "Google buys Agnilux, eyeing processors" (https://web.archive.org/web/20130524015453/http://tech.fortune.cnn.com/2
+     010/04/21/google-buys-agnilux-eyeing-processors/). CNN. April 21, 2010. Archived from the original (http://tech.fortune.
+     cnn.com/2010/04/21/google-buys-agnilux-eyeing-processors/) on May 24, 2013. Retrieved July 9, 2013.
+105. "Google buys Labpixies" (https://web.archive.org/web/20110612034155/http://www.informationweek.com/news/hardwar
+     e/desktop/224600616). InformationWeek. April 27, 2010. Archived from the original (http://www.informationweek.com/n
+     ews/hardware/desktop/224600616) on June 12, 2011. Retrieved April 27, 2010.
+106. Womack, Brian (May 2, 2010). "Google Buys Bump Technologies, Maker of 3-D Desktop Software" (https://www.bloom
+     berg.com/news/2010-05-03/google-buys-canada-s-bump-technologies-maker-of-3-d-desktop-software.html).
+     Bloomberg, L.P. Retrieved April 30, 2010.
+107. "Google Buys GIPS to Challenge Skype in VOIP" (http://www.eweek.com/c/a/VOIP-and-Telephony/Google-Buys-GIPS-
+     to-Challenge-Skype-in-VOIP-897883/). eWeek. May 18, 2010. Retrieved May 20, 2012.
+108. Gomes, Lee (May 18, 2010). "Google's Latest Telephony Play" (https://www.forbes.com/2010/05/18/google-microsoft-vi
+     deoconferencing-technology-telephony.html). Forbes. Retrieved November 27, 2010.
+109. "Google Buys Simplify Media To Power Music Syncing For New iTunes Competitor" (https://techcrunch.com/2010/05/2
+     0/google-buys-simplify-media-to-power-music-syncing-for-new-itunes-competitor/). TechCrunch. May 20, 2010.
+     Retrieved February 25, 2010.
+110. "Serial entrepreneur Mike Cassidy sells Ruba to Google" (https://venturebeat.com/2010/05/21/serial-entrepreneur-mike
+     -cassidy-sells-ruba-to-google/nclick_check=1). Venturebeat. May 21, 2010. Retrieved September 22, 2010.
+111. "Google's Final Price Tag for Invite Media: Million" (http://allthingsd.com/20100609/googles-final-price-tag-for-invite-me
+     dia-81-million/). Media Memo – All Things Digital. June 9, 2010. Retrieved May 6, 2013.
+112. Gantman, Jennifer (July 16, 2010). "Metaweb joins Google – The Freebase Blog" (https://web.archive.org/web/2013110
+     5041343/http://semanticweb.com/metaweb-joins-google_b16224). Semantic Web. Archived from the original (http://se
+     manticweb.com/metaweb-joins-google_b16224) on November 5, 2013. Retrieved May 6, 2013.
+113. "Google Confirms Zetawire Buy for NFC vs. Apple, RIM" (http://www.eweek.com/c/a/Mobile-and-Wireless/Google-Confi
+     rms-Zetawire-Buy-for-NFC-vs-Apple-RIM-700697/). eWeek. December 14, 2010. Retrieved May 6, 2013.
+114. Siemers, Erik (August 5, 2010). "Instantiations acquired by Google" (http://www.bizjournals.com/portland/stories/2010/0
+     8/02/daily38.html). Retrieved August 5, 2010.
+115. "Google buys Java tools from Instantiations" (http://www.sdtimes.com/link/34546). August 5, 2010. Retrieved August 5,
+     2010.
+116. "SAD MAX: Google Just Bought Slide For A Measly Million" (http://www.businessinsider.com/google-just-bought-slide-f
+     or-182-million-watch-out-facebook-2010-8). Business Insider. August 4, 2010. Retrieved August 17, 2011.
+117. "Google to Acquire jambool" (https://techcrunch.com/2010/08/09/google-aquires-jambool-social-gold/). TechCrunch.
+     August 10, 2010. Retrieved August 10, 2010.
+118. "Google to Acquire Like.com" (https://techcrunch.com/2010/08/15/google-to-acquire-like-com-after-leaving-them-at-the-
+     altar-in-2005/). TechCrunch. August 15, 2010. Retrieved August 15, 2010.
+119. "Geek chic: Google launches Boutiques.com" (http://www.computerworld.com/s/article/9197187/Geek_chic_Google_la
+     unches_Boutiques.com). November 18, 2010. Retrieved December 4, 2010.
+120. "Google buys Angstro" (https://web.archive.org/web/20110728223910/http://abcnews.go.com/technology). ABC News.
+     August 30, 2010. Archived from the original (https://abcnews.go.com/Technology/wireStory?id=11515316) on July 28,
+     2011. Retrieved August 30, 2010.
+121. "Google buys Canadian gaming company SocialDeck" (https://www.theglobeandmail.com/report-on-business/small-bus
+     iness/exit/selling-your-business/google-buys-canadian-gaming-company-socialdeck/article1690273/). The Globe and
+     Mail. Toronto. August 30, 2010. Retrieved August 30, 2010.
+122. "Google purchases Israeli startup Quiksee" (https://www.jpost.com/Israel/Article.aspx?id=188074). September 13,
+     2010. Retrieved September 13, 2010.
+123. "Google Buys Schedule Management Startup Plannr" (https://techcrunch.com/2010/09/28/google-plannr/). TechCrunch.
+     September 28, 2010. Retrieved May 6, 2013.
+124. "Google has acquired Plannr. If you are looking for a Google alternative, Google Calendar" (http://www.useplannr.com).
+     Retrieved May 6, 2013.
+125. "BlindType has been acquired by Google!" (https://web.archive.org/web/20101007062505/http://www.blindtype.com/blo
+     g.html?entry=temp). Archived from the original (http://www.blindtype.com/blog.html?entry=temp) on October 7, 2010.
+     "We are excited to announce that BlindType has been acquired by Google! We want to thank everyone for their
+     overwhelming support and positive feedback."
+126. "Google Acquires Impressive Touchscreen Keyboard Startup BlindType" (https://techcrunch.com/2010/10/01/google-ac
+     quires-impressive-touchscreen-keyboard-startup-blindtype/). TechCrunch. October 1, 2010. Retrieved December 4,
+     2010.
+127. "Can we talk? Better speech technology with Phonetic Arts" (http://googleblog.blogspot.com/2010/12/can-we-talk-better
+     -speech-technology.html). Official Google Blog. December 3, 2010. Retrieved December 4, 2010.
+128. "On demand is in demand: we've agreed to acquire Widevine" (http://googleblog.blogspot.com/2010/12/on-demand-is-i
+     n-demand-weve-agreed-to.html). Official Google Blog. December 3, 2010. Retrieved December 4, 2010.
+129. "Google acquires eBook Technologies" (http://www.infoworld.com/d/the-industry-standard/google-acquires-ebook-techn
+     ologies-465). InfoWorld. Retrieved May 6, 2013.
+130. "Google acquires SayNow" (https://web.archive.org/web/20110723090237/http://www.saynow.com/info/press_google).
+     SayNow. Archived from the original (http://www.saynow.com/info/press_google) on July 23, 2011.
+131. "zynamics acquired by Google !" (http://blog.zynamics.com/2011/03/01/zynamics-acquired-by-google/). Zynamics.
+     Retrieved May 6, 2013.
+132. "Google Buys Security Analytics Software Developer Zynamics" (https://techcrunch.com/2011/03/01/google-buys-secur
+     ity-analytics-startup-zynamics/). Techcrunch. March 2011. Retrieved May 6, 2013.
+133. "Beat that! Google acquires the UK's BeatThatQuote.com for m" (https://techcrunch.com/2011/03/07/beat-that-google-a
+     cquires-the-uks-beatthatquote-com-for-37-7m/). Techcrunch Europe. March 7, 2011. Retrieved May 6, 2013.
+134. "Making financial comparisons easy with Google Advisor" (http://googleblog.blogspot.com/2011/05/making-financial-co
+     mparisons-easy-with.html). May 19, 2011. Retrieved May 6, 2013.
+135. "It's Official: YouTube Buys Next New Networks" (https://web.archive.org/web/20121104185918/http://gigaom.com/vide
+     o/youtube-buys-next-new-networks/). GigaOm. March 7, 2011. Archived from the original (http://gigaom.com/video/yout
+     ube-buys-next-new-networks/) on November 4, 2012. Retrieved May 6, 2013.
+136. "YouTube Continues To Amp Up Its Content Quality, Buys Green Parrot Pictures" (https://techcrunch.com/2011/03/15/y
+     outube-continues-to-amp-up-its-content-quality-efforts-by-buying-green-parrot-pictures/). Techcrunch. March 15, 2011.
+     Retrieved May 6, 2013.
+137. "Google Buys Mobile Entertainment Platform Pushlife" (https://techcrunch.com/2011/04/08/google-buys-mobile-entertai
+     nment-platform-pushlife/). Techcrunch. April 8, 2011. Retrieved May 6, 2013.
+138. "Google and ITA Software Sign Acquisition Agreement" (http://investor.google.com/releases/2010/0701.html). Google
+     Investor Relations. July 1, 2010. Retrieved July 1, 2010.
+139. "ITA Software by Google" (https://web.archive.org/web/20160925051814/http://www.itasoftware.com/about/).
+     September 25, 2016. Archived from the original (http://www.itasoftware.com/about/) on September 25, 2016. Retrieved
+     December 14, 2020.
+140. "Google Acquires TalkBin, A Feedback Platform For Businesses That's Only Five Months Old" (https://techcrunch.com/2
+     011/04/25/google-acquires-talkbin-a-feedback-platform-for-businesses-thats-only-five-months-old/). Techcrunch. April
+     26, 2011. Retrieved May 6, 2013.
+141. "Google Acquires 'Kayak For Consumer Electronics' Sparkbuy" (https://techcrunch.com/2011/05/23/google-acquires-ka
+     yak-for-consumer-electronics-sparkbuy/). Techcrunch. May 23, 2011. Retrieved May 6, 2013.
+142. "Google Acquires PostRank, An Analytics Service For The Social Web" (https://techcrunch.com/2011/06/03/google-acq
+     uires-postrank-an-analytics-service-for-the-social-web/). Techcrunch. June 3, 2011. Retrieved May 6, 2013.
+143. "Google Acquires AdMeld For Million" (https://techcrunch.com/2011/06/09/google-acquires-admeld-for-400-million/).
+     Techcrunch. June 9, 2011. Retrieved May 6, 2013.
+144. "Helping publishers get the most from display advertising with Admeld" (http://doubleclickpublishers.blogspot.com/2011/
+     06/helping-publishers-get-most-from.html). DoubleClick Publisher Blog. June 13, 2011. Retrieved May 6, 2013.
+145. "It appears Google's Fiber TV box may be powered by SageTV" (http://9to5google.com/2012/07/26/it-appears-that-goo
+     gles-fiber-tv-box-may-be-powered-by-sagetv/). 9to5Google. July 26, 2012. Retrieved July 9, 2016.
+146. "Google To Buy Mobile Loyalty Card Startup Punchd" (https://techcrunch.com/2011/07/08/google-to-buy-mobile-loyalty-
+     card-startup-punchd/). Techcrunch. July 8, 2011. Retrieved May 6, 2013.
+147. "Google Confirms That It Has Acquired Digital Loyalty Startup Punchd" (https://techcrunch.com/2011/07/11/google-conf
+     irms-that-it-has-acquired-digital-loyalty-startup-punchd/). Techcrunch. July 11, 2011. Retrieved May 6, 2013.
+148. "Google+ Makes Its First Acquisition And Buys Social Group Startup Fridge" (http://www.businessinsider.com/google-m
+     akes-its-first-aquisition-and-buys-social-group-startup-fridge-2011-7/). Business Insider. July 21, 2011. Retrieved
+     May 6, 2013.
+149. "Google Acquires Facial Recognition Software Company PittPatt" (https://techcrunch.com/2011/07/22/google-acquires-f
+     acial-recognition-software-company-pittpatt/). TechCrunch. July 23, 2011. Retrieved May 6, 2013.
+150. Sofge, Erik (February 2014). "The End of Anonymity" (http://www.popsci.com/article/technology/end-anonymity).
+     Popular Science. 284 (2): 52. Retrieved January 14, 2014.
+151. "Google Scoops Up Daily Deal Aggregator 'The Dealmap' " (https://techcrunch.com/2011/08/01/google-scoops-up-daily
+     -deal-aggregator-the-dealmap/). TechCrunch. August 1, 2011. Retrieved May 6, 2013.
+152. Fong, April; Dobby, Christine (September 7, 2012). "Gadget wars heat up as new Apple iPhone looms" (http://business.f
+     inancialpost.com/2012/09/07/gadget-wars-heat-up-as-new-apple-iphone-looms/). Financial Post. Retrieved
+     September 9, 2012.
+153. Weiss, Todd R. (August 13, 2012). "Google Buys Frommer's to Expand Local Search Content" (http://www.eweek.com/
+     c/a/Search-Engines/Google-Buys-Frommers-to-Expand-Local-Search-Content-715723/). eWeek. Retrieved
+     September 9, 2012.
+154. Meyer, Marissa (September 8, 2011). "Google just got Zagat Rated" (http://googleblog.blogspot.com/2011/09/google-ju
+     st-got-zagat-rated.html). The Official Google Blog. Retrieved May 6, 2013.
+155. Efrati, Amir. "Google Paid Million for Zagat" (http://allthingsd.com/20110909/google-paid-125-million-for-zagat/).
+     AllThingsD. Retrieved May 6, 2013.
+156. Womack, Brian (October 26, 2011). "Google Discloses Million Price Tag for Zagat Service" (https://web.archive.org/we
+     b/20111029213909/http://www.businessweek.com/news/2011-10-26/google-discloses-151-million-price-tag-for-zagat-s
+     ervice.html). Bloomberg Television. Archived from the original (http://www.businessweek.com/news/2011-10-26/google-
+     discloses-151-million-price-tag-for-zagat-service.html) on October 29, 2011. Retrieved May 6, 2013.
+157. "Google buys German deals site DailyDeal to take Offers global" (https://www.reuters.com/article/idUS8624414352011
+     0919). Reuters. September 19, 2011. Archived (https://web.archive.org/web/20151002114553/http://www.reuters.com/a
+     rticle/2011/09/19/idUS86244143520110919) from the original on October 2, 2015. Retrieved May 6, 2013.
+158. "Google Acquires Twitter Analytics Startup SocialGrapple" (http://searchenginewatch.com/article/2116376/Google-Acqu
+     ires-Twitter-Analytics-Startup-SocialGrapple). Search Engine Watch. October 11, 2011. Retrieved May 6, 2013.
+159. "Google Buys Contextual Rich News Browsing Startup Apture To Beef Up Chrome" (https://techcrunch.com/2011/11/1
+     0/google-buys-contextual-rich-news-browsing-startup-apture-to-beef-up-chrome/). TechCrunch. Retrieved May 6, 2013.
+160. "Google Acquires Katango, The Automatic Friend Sorter" (https://techcrunch.com/2011/11/10/google-acquires-katango-
+     the-automatic-friend-sorter/). TechCrunch. Retrieved May 6, 2013.
+161. Sisario, Ben (December 9, 2011). "YouTube Buys Company That Processes Music Royalties" (https://mediadecoder.blo
+     gs.nytimes.com/2011/12/09/youtube-buys-company-that-processes-music-royalties/). The New York Times. Retrieved
+     May 6, 2013.
+162. "Google Acquires Clever Sense, Creator Of Local Recommendations App Alfred" (https://techcrunch.com/2011/12/13/g
+     oogle-acquires-clever-sense-creator-of-local-recommendations-app-alfred/). TechCrunch. Retrieved May 6, 2013.
+163. "Google Will Shut Down Alfred, The Local Recommendations App, July 19" (https://techcrunch.com/2013/07/11/google-
+     will-shut-down-alfred-the-local-recommendations-app-july-19/). TechCrunch. July 11, 2013. Retrieved April 25, 2017.
+164. Segall, Laurie. "Google nabs Digg founder to boost Google+" (https://money.cnn.com/2012/03/20/technology/startups/
+     Google-Digg-Milk/index.htm). CNNMoney. CNN. Retrieved May 6, 2013.
+165. "Google Buys TxVia, Banks On Better Payment Technology (And 100M Customers) For Google Wallet" (https://techcru
+     nch.com/2012/04/02/google-buys-txvia-banking-on-better-payment-tech-and-100m-customers-for-google-wallet/).
+     TechCrunch. Retrieved May 6, 2013.
+166. "Google is acquiring messaging and advertising service Meebo for its Google+ team" (https://thenextweb.com/google/2
+     012/06/04/google-is-acquiring-messaging-service-meebo/). The Next Web. June 4, 2012. Retrieved May 6, 2013.
+167. "Google + Quickoffice = get more done anytime, anywhere" (http://googleblog.blogspot.com/2012/06/google-quickoffice
+     -get-more-done.html). June 5, 2012. Retrieved May 6, 2013.
+168. "Google Acquires iOS/Mac Email Client Sparrow" (https://techcrunch.com/2012/07/20/google-acquires-iosmac-email-cli
+     ent-sparrow/). Techcrunch. July 20, 2012. Retrieved May 6, 2013.
+169. Leca, Dom (July 20, 2012). "Sparrow + Google" (https://web.archive.org/web/20120720181450/http://sprw.me/).
+     Sparrow. Archived from the original (http://sprw.me/) on July 20, 2012. Retrieved July 20, 2012.
+170. Cunningham, Andrew (July 20, 2012). "Google acquires Sparrow, integrates it into the Gmail team" (https://arstechnica.
+     com/business/2012/07/google-acquires-sparrow-integrates-it-into-the-gmail-team/). Ars Technica. Retrieved July 20,
+     2012.
+171. Lomas, Natasha (August 31, 2013). "Google Confirms It Has Acquired Android Smartwatch Maker WIMM Labs" (http
+     s://techcrunch.com/2013/08/31/google-acquires-wimm-labs/?ncid=tcdaily). TechCrunch. AOL Inc. Retrieved
+     September 8, 2013.
+172. Constine, Josh (August 6, 2012). "Google Slaps M Golden Handcuffs On Wildfire To Retain Employees After M
+     Acquisition" (https://techcrunch.com/2012/08/06/google-wildfire-100-million/). TechCrunch. Retrieved September 9,
+     2012.
+173. VirusTotal Team (September 7, 2012). "An update from VirusTotal" (http://blog.virustotal.com/2012/09/an-update-from-vi
+     rustotal.html). VirusTotal.com. Retrieved September 7, 2012.
+174. "Google acquires free security service VirusTotal" (https://www.zdnet.com/article/google-acquires-free-security-service-
+     virustotal/). ZDNET. September 7, 2012. Retrieved September 8, 2012.
+175. "Google takes on Instagram and Facebook by acquiring top iOS photo app Snapseed" (https://www.theverge.com/201
+     2/9/17/3346182/google-acquires-snapseed-nik-software). The Verge. September 17, 2012. Retrieved September 17,
+     2012.
+176. Nik Software Team. "Google Acquires Nik Software" (https://web.archive.org/web/20130207232613/http://www.niksoftw
+     are.com/google/usa/index.php?view=news%2Fmain.shtml&locale=usa). Nik Software. Archived from the original (http://
+     www.niksoftware.com/google/usa/index.php?locale=usa&view=news%2Fmain.shtml) on February 7, 2013. Retrieved
+     September 17, 2012.
+177. Lemaire, Brad (September 17, 2012). "Google to acquire Nik Software" (http://www.proactiveinvestors.com/companies/
+     news/34819/google-to-acquire-nik-software-34819.html). Proactive Investors. Retrieved September 17, 2012.
+178. Mills, Elinor (October 1, 2012). "Google buying face recognition firm Viewdle" (https://news.cnet.com/8301-1023_3-575
+     23863-93/google-buying-face-recognition-firm-viewdle/). CNET. Retrieved May 6, 2013.
+179. Lardinois, Frederic (October 3, 2012). "Confirmed: Google's Motorola Mobility Acquires Image And Gesture Recognition
+     Company Viewdle" (https://techcrunch.com/2012/10/03/googles-motorola-mobility-acquires-image-and-gesture-recognit
+     ion-company-viewdle/). TechCrunch. Retrieved May 6, 2013.
+180. "Google buys Cambridge online marketing firm" (https://www.boston.com/business/innovation/2012/11/28/google-buys-
+     cambridge-online-marketing-firm/oD22I0r5NcT3lvf76sn0lM/story.html). Boston.com. Retrieved November 28, 2012.
+181. "Google nabs coupon-marketing startup Incentive Targeting" (https://www.zdnet.com/article/google-nabs-coupon-marke
+     ting-startup-incentive-targeting/). ZDNet. Retrieved November 28, 2012.
+182. "Google snaps up Waterloo startup BufferBox" (http://business.financialpost.com/2012/11/30/google-snaps-up-waterloo
+     -startup-bufferbox/). The National Post. Retrieved November 30, 2012.
+183. "Google acquires Amazon Locker Competitor BufferBox" (https://techcrunch.com/2012/11/30/google-acquires-waterloo-
+     based-e-commerce-startup-amazon-locker-competitor-and-yc-graduate-bufferbox/). The National Post. Retrieved
+     November 30, 2012.
+184. "Google Acquires Channel Intelligence For $125M To Boost Product Referrals And E-Commerce With Users" (https://te
+     chcrunch.com/2013/02/06/google-acquires-channel-intelligence-to-boost-product-recommendations-and-e-commer-wit
+     h-users/). TechCrunch. February 6, 2013. Retrieved July 9, 2016.
+185. "U of T neural networks start-up acquired by Google" (http://media.utoronto.ca/media-releases/u-of-t-neural-networks-st
+     art-up-acquired-by-google/). University of Toronto. Retrieved March 13, 2013.
+186. "The Secret Auction That Set Off the Race for AI Supremacy" (https://www.wired.com/story/secret-auction-race-ai-supre
+     macy-google-microsoft-baidu/). Wired. Retrieved March 17, 2021.
+187. Lardinois, Frederic (March 15, 2013). "Google Acquires Web Application Server Talaria To Enhance Its Cloud Platform"
+     (https://techcrunch.com/2013/03/15/google-acquires-web-application-server-talaria-to-enhance-its-cloud-platform/).
+     TechCrunch. Retrieved May 6, 2013.
+188. Woods, Ben (April 16, 2013). "Google acquires Android mobile-data firm Behavio" (https://news.cnet.com/8301-1035_3
+     -57579855-94/google-acquires-android-mobile-data-firm-behavio/). CNet. Retrieved April 16, 2013.
+189. "Google Buys Wavii For North Of Million" (https://techcrunch.com/2013/04/23/google-buys-wavii-for-north-of-30-millio
+     n/). TechCrunch. Retrieved April 25, 2013.
+190. "X Acquires Makani Power And Its Airborne Wind Turbines" (https://techcrunch.com/2013/05/22/google-x-acquires-mak
+     ani-power-and-its-airborne-wind-turbines/). TechCrunch. Retrieved May 23, 2013.
+191. Albanesius, Chloe (September 16, 2013). "Google Buys Bump App for Easy Sharing" (https://www.pcmag.com/article2/
+     0,2817,2424452,00.asp). PC Mag. Retrieved September 16, 2013.
+192. "Google Acquires YC-Backed Flutter, A Gesture Recognition Technology Startup, For Around M" (https://techcrunch.co
+     m/2013/10/02/google-acquires-yc-backed-flutter-a-gesture-recognition-technology-startup/). TechCrunch. Retrieved
+     October 2, 2013.
+193. "Google buys the company behind DroidBooster to speed up Android, cross fingers for KitKat" (http://www.phonearena.
+     com/news/Google-buys-the-company-behind-DroidBooster-to-speed-up-Android-cross-fingers-for-KitKat_id48565).
+     PhoneArena. Retrieved October 22, 2013.
+194. Markoff, John (December 4, 2013). "Google Puts Money on Robots, Using the Man Behind Android" (https://www.nytim
+     es.com/2013/12/04/technology/google-puts-money-on-robots-using-the-man-behind-android.html). The New York
+     Times. Retrieved December 13, 2013.
+195. John Markoff (December 14, 2013). "Google Adds to Its Menagerie of Robots" (https://www.nytimes.com/2013/12/14/te
+     chnology/google-adds-to-its-menagerie-of-robots.html). The New York Times. Retrieved December 14, 2013.
+196. Sarafolean, Nick. "Google joins hands with Bitspin, the creators of Timely" (http://androidandme.com/2014/01/news/goo
+     gle-joins-hands-with-bitspin-the-creators-of-timely). Android and Me. Retrieved January 5, 2014.
+197. "Google to Acquire Nest" (http://investor.google.com/releases/2014/0113.html). Retrieved January 13, 2014.
+198. Google Buys Nest Labs for B (https://spectrum.ieee.org/google-buys-nest-labs-for-32b), IEEE Spectrum, 2014.01.14
+199. "Alphabet Investor Relations - Investor Relations - Alphabet" (http://investor.google.com/releases/2014/0113.html).
+     Investor.google.com. Retrieved July 9, 2016.
+200. "The superhero of artificial intelligence: can this genius keep it in check?" (https://www.theguardian.com/technology/201
+     6/feb/16/demis-hassabis-artificial-intelligence-deepmind-alphago). The Guardian. February 2016.
+201. "UK AI start-up Google's biggest European acquisition" (https://web.archive.org/web/20140305093053/http://eandt.theie
+     t.org/news/2014/jan/deepmind-google-acquisition.cfm). Archived from the original (http://eandt.theiet.org/news/2014/ja
+     n/deepmind-google-acquisition.cfm/) on March 5, 2014. Retrieved January 26, 2014.
+202. Kumparak, Greg (February 16, 2014). "Google Acquires SlickLogin, The Sound-Based Password Alternative" (https://te
+     chcrunch.com/2014/02/16/google-acquires-slicklogin-the-sound-based-password-alternative/). Techrunch. Retrieved
+     February 16, 2014.
+203. "Investing in a cleaner, more accountable web with spider.io" (http://doubleclickadvertisers.blogspot.be/2014/02/investin
+     g-in-cleaner-more-accountable.html). DoubleClick Advertiser Blog. February 21, 2014. Retrieved February 22, 2014.
+204. Gibbs, Samuel. "Google buys Green Throttle Games, fuelling 'Nexus TV' speculation | Technology" (https://www.thegua
+     rdian.com/technology/2014/mar/12/google-buys-green-throttle-games-fuelling-nexus-tv-speculation). The Guardian.
+     Retrieved July 9, 2016.
+205. "Google's Acquisition Of Green Throttle Games Could Signal Better Native Android Gaming" (https://techcrunch.com/20
+     14/03/12/googles-acquisition-of-green-throttle-games-could-signal-better-native-android-gaming/). TechCrunch. March
+     12, 2014. Retrieved July 9, 2016.
+206. "Google Acquires Titan Aerospace, The Drone Company Pursued By Facebook" (https://techcrunch.com/2014/04/14/go
+     ogle-acquires-titan-aerospace-the-drone-company-pursued-by-facebook/). TechCrunch. April 14, 2014. Retrieved
+     July 9, 2016.
+207. Mack, Eric. "Google Confirms Purchase Of Titan Aerospace For Data Drone Effort" (https://www.forbes.com/sites/ericm
+     ack/2014/04/14/google-reportedly-buying-solar-drone-maker-not-facebook/). Forbes.com. Retrieved July 9, 2016.
+208. Oreskovic, Alexei (April 14, 2014). "Google to buy drone-maker Titan Aerospace" (https://www.reuters.com/article/us-go
+     ogle-titan-aerospace-idUSBREA3D1H620140414). Reuters. Archived (https://web.archive.org/web/20150924195821/ht
+     tp://www.reuters.com/article/2014/04/14/us-google-titan-aerospace-idUSBREA3D1H620140414) from the original on
+     September 24, 2015. Retrieved July 9, 2016.
+209. "Google Buys Rangespan To Add Big Data-Based Inventory Management To Google Shopping" (https://techcrunch.co
+     m/2014/05/02/google-buys-rangespan-to-add-supply-chain-management-to-its-e-commerce-business/). TechCrunch.
+     Retrieved May 2, 2014.
+210. "Google to Acquire Online Attribution Firm Adometry" (https://blogs.wsj.com/cmo/2014/05/06/google-to-acquire-online-a
+     ttribution-firm-adometry/). Wall Street Journal. Retrieved May 7, 2014.
+211. "To Battle Yelp, Google Buys Appetas, A Website Builder For Restaurants" (https://techcrunch.com/2014/05/07/to-battle
+     -yelp-google-buys-appetas-a-website-builder-for-restaurants-will-shut-it-down/). TechCrunch. Retrieved May 7, 2014.
+212. "Google Acquires Cloud Monitoring Service Stackdriver" (https://techcrunch.com/2014/05/07/google-acquires-cloud-mo
+     nitoring-service-stackdriver/). TechCrunch. Retrieved May 7, 2014.
+213. "Acquires MyEnergy" (https://nest.com/press/nest-acquires-myenergy/). Nest.com. May 7, 2013. Retrieved July 9,
+     2016.
+214. "Google Has Acquired Quest Visual, The Maker Of Camera-Based Translation App Word Lens" (https://techcrunch.co
+     m/2014/05/16/google-has-acquired-quest-visual-the-maker-of-camera-based-translation-app-word-lens/). TechCrunch.
+     Retrieved October 14, 2015.
+215. "Google Buys an Enterprise Android Company, Divide (Formerly Known as Enterproid)" (http://www.recode.net/2014/5/
+     19/11627030/google-buys-an-enterprise-android-company-divide-formerly-known-as). Re/code. May 19, 2014.
+     Retrieved July 8, 2016.
+216. "Google just bought a satellite company for $500 million" (https://www.engadget.com/2014/06/10/google-acquires-skyb
+     ox-imaging-satellites). Engadget. Retrieved June 11, 2014.
+217. "Google nabs two startups for wireless tech, ad boost" (http://www.bizjournals.com/sanjose/news/2014/06/19/google-na
+     bs-two-startups-for-wireless-tech-ad.html). Silicon Valley Business Journal. Retrieved June 19, 2014.
+218. "Nest acquires Dropcam: Is this what a connected home looks like?" (https://www.csmonitor.com/Innovation/Horizons/2
+     014/0623/Nest-acquires-Dropcam-Is-this-what-a-connected-home-looks-like). CSMonitor.com. June 23, 2014.
+     Retrieved July 9, 2016.
+219. "Google Acquires Mobile Testing Platform Appurify, Will Keep It Open On iOS And Android" (https://techcrunch.com/201
+     4/06/25/google-appurify). TechCrunch. June 25, 2014. Retrieved July 8, 2016.
+220. "Google Buys Songza" (https://techcrunch.com/2014/07/01/google-buys-songza/). TechCrunch. Retrieved July 1, 2014.
+221. "Google Acquires drawElements" (https://dealbook.nytimes.com/2014/07/23/google-acquires-drawelements/). New
+     York Times. July 23, 2014. Retrieved July 24, 2014.
+222. "Google Acquires Emu, An IM Client With Siri-Like Intelligence" (https://techcrunch.com/2014/08/06/google-acquires-e
+     mu-an-im-client-with-siri-like-intelligence/). TechCrunch. Retrieved August 6, 2014.
+223. "Google's YouTube Buys Mobile Video Startup Directr" (https://blogs.wsj.com/digits/2014/08/06/googles-youtube-buys-
+     mobile-video-startup-directr/). Wall Street Journal. Retrieved August 6, 2014.
+224. "Google Acquires Image-Recognition Expert Jetpac for Undisclosed Sum" (https://www.pcmag.com/article2/0,2817,246
+     2746,00.asp/). PC. Retrieved August 18, 2014.
+225. "Google Acquires Mechanical Engineering Firm Gecko Design" (https://online.wsj.com/articles/google-acquires-industri
+     al-design-firm-gecko-design-1408729693). Wall Street Journal. Retrieved August 23, 2014.
+226. "Google Acquires Zync To Bring Visual Effects Rendering To Its Cloud Platform" (https://techcrunch.com/2014/08/26/go
+     ogle-acquires-zync-to-bring-visual-effects-rendering-to-its-cloud-platform/). TechCrunch. Retrieved August 26, 2014.
+227. "Google Buys Lift Labs in Further Biotech Push" (https://bits.blogs.nytimes.com/2014/09/10/google-buys-lift-labs-in-furt
+     her-biotech-push/). The New York Times. September 10, 2014. Retrieved September 10, 2014.
+228. "Google's Deal for Polar Shows it Has Not Given Up On Google+" (https://blogs.wsj.com/digits/2014/09/11/googles-dea
+     l-for-polar-shows-it-has-not-given-up-on-google/). Wall Street Journal. Retrieved September 11, 2014.
+229. "Welcome Firebase to the Google Cloud Platform Team" (http://googlecloudplatform.blogspot.com/2014/10/welcome-fir
+     ebase-to-google-cloud-platform.html). googlecloudplatform.blogspot.com. Retrieved October 21, 2014.
+230. "Google's DeepMind Acqui-Hires Two AI Teams In The UK, Partners With Oxford" (https://techcrunch.com/2014/10/23/g
+     oogles-deepmind-acqui-hires-two-ai-teams-in-the-uk-partners-with-oxford/). TechCrunch. Retrieved October 23, 2014.
+231. "Google's Nest Acquires Smart Home Hub Startup Revolv To Control Every Device In Your Home" (https://www.forbes.c
+     om/sites/aarontilley/2014/10/24/googles-nest-acquires-smart-home-hub-maker-revolv/). Forbes. Retrieved October 24,
+     2014.
+232. "Google acquires iOS app prototyping startup RelativeWave" (https://thenextweb.com/google/2014/11/19/google-acquir
+     es-native-mobile-prototyping-startup-relativewave/). The Next Web. Retrieved November 19, 2014.
+233. "YouTube Buys Vidmaker, a Collaborative Video Editing Tool" (http://www.xconomy.com/wisconsin/2014/12/18/youtube-
+     buys-vidmaker-a-collaborative-video-editing-tool/). Xconomy. Retrieved December 25, 2014.
+234. "Google acquires maker of Toontastic storytelling app" (https://www.cnet.com/news/google-acquires-toontastic-for-tike-f
+     riendly-tinkering/). C-net. Retrieved February 4, 2015.
+235. "YouTube for kids edges closer as Google buys apps firm Launchpad Toys" (https://www.theguardian.com/technology/2
+     015/feb/05/google-launchpad-toys-youtube-for-kids). The Guardian. Retrieved February 5, 2015.
+236. "Google Acquires Odysee, An App For Private Photo/Video Backup And Sharing, Team Joins Google+" (https://techcru
+     nch.com/2015/02/08/google-odysee/). TechCrunch. Retrieved February 8, 2015.
+237. "Google Wallet will soon come pre-installed on Verizon, AT&T, and T-Mobile Android phones" (https://www.theverge.co
+     m/2015/2/23/8091407/google-wallet-softcard-partnership). The Verge. February 23, 2015. Retrieved February 23,
+     2015.
+238. "Google Wallet, Softcard partner to take on Apple Pay" (https://www.cnet.com/news/google-wallet-softcard-partner-on-
+     mobile-payments/). CNET. Retrieved February 23, 2015.
+239. "Google Acquires Mobile Startup That Manages Facebook Ads" (https://www.bloomberg.com/news/articles/2015-02-24/
+     google-acquires-mobile-startup-that-manages-facebook-ads). Bloomberg. Retrieved February 27, 2015.
+240. "Google's Works with Cardboard program promises 'awesome VR' for everyone" (https://www.theverge.com/2015/4/16/
+     8431303/google-works-with-cardboard-announced-virtual-reality). The Verge. Retrieved April 16, 2015.
+241. "Google Acquires Timeful To Bring Smart Scheduling To Google Apps" (https://techcrunch.com/2015/05/04/google-acqu
+     ires-timeful-to-bring-smart-scheduling-to-google-apps/). TechCrunch. Retrieved May 4, 2015.
+242. [1] (https://venturebeat.com/2015/05/28/google-acquires-mobile-app-performance-startup-pulse-io/}) Archived (https://w
+     eb.archive.org/web/20160307195040/http://venturebeat.com/2015/05/28/google-acquires-mobile-app-performance-star
+     tup-pulse-io/) March 7, 2016, at the Wayback Machine
+243. "Google Confirms Acquisition Of Agawi, A Specialist In Streaming Native Mobile Apps" (https://techcrunch.com/2015/0
+     6/18/report-last-year-google-secretly-acquired-agawi-a-specialist-in-streaming-native-mobile-apps/#.e0ajhi:LH7U).
+     TechCrunch. Retrieved October 7, 2015.
+244. "Google Acquires Mobile App Prototyping Tool Pixate" (https://techcrunch.com/2015/07/21/google-acquires-mobile-app-
+     prototyping-tool-pixate/). TechCrunch. July 21, 2015. Retrieved July 8, 2016.
+245. "Google Acquires Jibe Mobile To Help Adopt New Standard for Carrier Messaging" (https://techcrunch.com/2015/09/30/
+     google-acquires-jibe-mobile-to-help-adopt-new-standard-for-carrier-messaging/). TechCrunch. Retrieved October 6,
+     2015.
+246. "Google acquires 360-degree photography startup Digisfera to beef up Street View" (https://venturebeat.com/2015/10/1
+     7/google-acquires-360-degree-photography-startup-digisfera-to-beef-up-street-view/). venturebeat. Retrieved
+     October 17, 2015.
+247. "Google Acquires Fly Labs To Join Its Google Photos Team" (https://techcrunch.com/2015/11/06/google-acquires-fly-lab
+     s-to-join-its-photos-team/). venturebeat. Retrieved November 11, 2015.
+248. "Google Paid $380 Million for Diane Greene's Startup" (http://fortune.com/2016/01/04/google-paid-380-million-for-diane
+     -greenes-startup/). Fortune.com. Retrieved November 11, 2015.
+249. "Youtube acquires BandPage" (https://techcrunch.com/2016/02/12/youtube-acquires-bandpage/). TechCrunch.
+     February 12, 2016. Retrieved February 12, 2016.
+250. "Google eats Pie" (https://techcrunch.com/2016/02/18/google-eats-pie/). TechCrunch. February 18, 2016. Retrieved
+     February 18, 2016.
+251. "Google acquires Synergyse, an interactive training service for Google Apps" (https://techcrunch.com/2016/05/02/googl
+     e-acquires-synergyse-an-interactive-training-service-for-google-apps/). TechCrunch. May 2, 2016. Retrieved July 8,
+     2016.
+252. Neiger, Chris (June 24, 2016). "Google Fiber Acquires Webpass to Expand Its Internet Presence -- The Motley Fool" (ht
+     tp://www.fool.com/investing/2016/06/24/google-fiber-acquires-webpass-to-expand-its-intern.aspx). Retrieved July 23,
+     2016.
+253. Mejia, Zameena (July 12, 2016). "Google Buys Image Recognition Company Moodstocks" (http://footwearnews.com/20
+     16/business/uncategorized/google-moodstocks-tech-image-recognition-shoes-238021/). Retrieved July 23, 2016.
+254. "Google Cloud Platform Acquires Anvato" (https://www.pcmag.com/news/345932/google-cloud-platform-acquires-anvat
+     o). PC Magazine. July 8, 2016. Retrieved July 8, 2016.
+255. Smith, Jake. "Google acquires collaboration startup Kifi for Google Spaces" (https://www.zdnet.com/article/google-acqu
+     ires-collaboration-startup-kifi-for-google-spaces/). ZDNet. Retrieved July 23, 2016.
+256. "Google acquires LaunchKit, will discontinue hosted mobile development services" (https://venturebeat.com/2016/07/2
+     7/google-acquires-launchkit-will-discontinue-hosted-mobile-development-services/). VentureBeat. July 27, 2016.
+     Retrieved August 4, 2016.
+257. "Google Buys Orbitera, a Platform for Cloud Marketplaces, for $100M+" (https://techcrunch.com/2016/08/08/google-buy
+     s-orbitera-a-platform-for-building-marketplaces-cloud-software/). TechCrunch. August 8, 2016. Retrieved August 8,
+     2016.
+258. Gagliordi, Natalie. "Google Buys Apigee for $625 Million" (https://www.zdnet.com/article/google-buys-apigee-for-625-mil
+     lion/). ZDNet. CBS Interactive. Retrieved September 8, 2016.
+259. "Google's Latest Acquisition Should Make Maps a Bit Better" (https://www.engadget.com/2016/09/17/google-urban-engi
+     nes-purchase/). Engadget. AOL. September 18, 2016. Retrieved September 18, 2016.
+260. "Google Acquires Urban Engines to Bring Its Location-Based Analytics to Google Maps" (https://venturebeat.com/2016/
+     09/15/google-acquires-urban-engines-to-bring-its-location-based-analytics-to-google-maps/). VentureBeat. September
+     16, 2016. Retrieved September 18, 2016.
+261. "Making Conversational Interfaces Easier to Build" (https://developers.googleblog.com/2016/09/making-conversational-
+     interfaces-easier-to-build.html). Google Developers Blog. Retrieved October 1, 2016.
+262. "Google buys Api.ai, a voice-command startup, to help build natural-language interfaces" (https://www.geekwire.com/20
+     16/google-buys-api-ai-voice-command-startup-help-build-natural-language-interfaces/). GeekWire. September 19,
+     2016. Retrieved July 6, 2017.
+263. Ha, Anthony (October 11, 2016). "Google acquires FameBit to connect YouTube creators with marketers" (https://techcr
+     unch.com/2016/10/11/google-acquires-famebit-to-connect-youtube-creators-with-brands/). TechCrunch. Retrieved
+     October 16, 2016.
+264. "Eyefluence is joining Google! - Eyefluence" (https://web.archive.org/web/20161025174136/http://eyefluence.com/eyefl
+     uence-joins-google/). Eyefluence. October 24, 2016. Archived from the original (http://eyefluence.com/eyefluence-joins-
+     google/) on October 25, 2016. Retrieved October 25, 2016.
+265. Matney, Lucas (October 25, 2016). "Google buys Eyefluence eye-tracking startup" (https://techcrunch.com/2016/10/24/
+     google-buys-eyefluence-eye-tracking-startup/). TechCrunch. Retrieved October 25, 2016.
+266. "Announcement on LeapDroid and Google" (http://www.leapdroid.com). www.leapdroid.com. Retrieved November 18,
+     2017.
+267. "Welcome Qwiklabs to Google Cloud" (https://www.blog.google/topics/google-cloud/welcome-qwiklabs-google-cloud/).
+     Google. November 21, 2016. Retrieved November 14, 2017.
+268. "Google acquires smartwatch OS startup Cronologics, founded by ex-employees" (https://arstechnica.com/gadgets/201
+     6/12/google-acquires-smartwatch-os-startup-cronologics-founded-by-ex-employees/). Ars Technica. December 13,
+     2016. Retrieved December 13, 2016.
+269. "Google acquires Limes Audio to create "the best online voice quality on the market" " (http://www.androidpolice.com/20
+     17/01/05/google-acquires-limes-audio-create-best-online-voice-quality-market/). Android Police. January 5, 2017.
+     Retrieved January 6, 2017.
+270. Li, Abner (January 18, 2017). "Google acquires Twitter's Fabric mobile app dev tools, will be integrated into Firebase"
+     (https://9to5google.com/2017/01/18/google-twitter-fabric-acquisition-firebase/). 9to5Google. Retrieved January 19,
+     2017.
+271. Novet, Jordan (March 8, 2017). "Google confirms acquisition of data science startup Kaggle" (https://venturebeat.com/2
+     017/03/08/google-confirms-acquisition-of-data-science-startup-kaggle/). VentureBeat. Retrieved March 8, 2017.
+272. Lardinois, Frederic (March 9, 2017). "Google acquires AppBridge to help enterprises move their files to its cloud
+     services" (https://techcrunch.com/2017/03/09/google-acquires-appbridge-to-help-enterprises-move-their-files-to-its-clou
+     d-services/). TechCrunch. Retrieved April 25, 2017.
+273. Roberston, Adi (May 10, 2017). "Google just acquired one of the most successful VR game studios" (https://www.thever
+     ge.com/2017/5/10/15614274/google-daydream-vr-owlchemy-labs-acquisition-job-simulator). The Verge. Retrieved
+     May 12, 2017.
+274. Tiwari, Vardaan (July 12, 2017). "Google Acquires 4-Months Old Indian Startup Halli Labs Founded By Ex-Stayzilla
+     Employees" (https://web.archive.org/web/20170916025552/https://www.indianweb2.com/2017/07/12/google-acquires-4
+     -months-old-indian-startup-halli-labs-founded-ex-stayzilla-employees/). IndianWeb2.com. Archived from the original (htt
+     ps://www.indianweb2.com/2017/07/12/google-acquires-4-months-old-indian-startup-halli-labs-founded-ex-stayzilla-empl
+     oyees/) on September 16, 2017. Retrieved July 12, 2017.
+275. Lunden, Ingrid (August 16, 2017). "Google acquires AIMatter, maker of the Fabby computer vision app" (https://techcru
+     nch.com/2017/08/16/google-acquires-aimatter-maker-of-the-fabby-computer-vision-app/). techcrunch.com. Retrieved
+     August 17, 2017.
+276. Novet, Jordan (August 16, 2017). "Google buys a start-up whose apps change your hair color in selfies" (https://www.c
+     nbc.com/2017/08/16/google-buys-aimatter-the-startup-behind-fabby-selfie-apps.html). CNBC. Retrieved August 17,
+     2017.
+277. Coldewey, Devin (March 2, 2018). "Google's new YouTube Stories feature lets you swap out your background (no
+     green screen required)" (https://techcrunch.com/2018/03/01/googles-new-youtube-stories-feature-lets-you-swap-out-yo
+     ur-background-no-green-screen-required/). Retrieved March 2, 2018.
+278. Balakrishnan, Saheli Roy Choudhury, Anita (September 20, 2017). "Google agrees to buy part of HTC for $1.1 billion"
+     (https://www.cnbc.com/2017/09/20/google-htc-sign-cooperation-agreement.html). CNBC. Retrieved September 21,
+     2017.
+279. "Google is buying part of HTC's smartphone team for $1.1 billion" (https://www.theverge.com/2017/9/20/16340108/goo
+     gle-htc-smartphone-team-acquisition-announced). The Verge. Retrieved September 21, 2017.
+280. "Google signs agreement with HTC, continuing our big bet on hardware" (https://www.blog.google/topics/hardware/goo
+     gle-signs-agreement-htc-continuing-our-big-bet-hardware/). Google. September 21, 2017. Retrieved September 21,
+     2017.
+281. "Google Cloud acquires cloud identity management company Bitium" (https://techcrunch.com/2017/09/26/google-cloud-
+     acquires-cloud-identity-management-company-bitium).
+282. Lunden, Ingrid. "Google acquires Relay Media to convert ordinary web pages to AMP pages" (https://techcrunch.com/2
+     017/10/09/google-acquires-relay-media-for-its-amp-converting-tech-to-ramp-up-its-mobile-effort/). TechCrunch.
+     Retrieved January 10, 2018.
+283. "Google just bought a podcast app cofounded by former Netflix executives" (http://www.businessinsider.com/google-ac
+     quires-podcast-app-60db-2017-10). Business Insider. Retrieved January 10, 2018.
+284. "Redux ST acquired by Google" (https://acquiredby.co/google-acquisitions/redux-st/4520/). AcquiredBy. Retrieved
+     March 31, 2019.
+285. "Google acquired Redux, a U.K. startup focused on audio and haptics" (https://techcrunch.com/2018/01/11/google-acq
+     uired-redux-a-u-k-startup-focused-on-audio-and-haptics/). TechCrunch. January 11, 2018. Retrieved March 31, 2019.
+286. "Google is acquiring GIF platform Tenor" (https://techcrunch.com/2018/03/27/google-acquires-gif-platform-tenor/).
+     TechCrunch. March 27, 2018. Retrieved March 27, 2018.
+287. "Google to acquire cloud migration startup Velostrata" (https://techcrunch.com/2018/05/09/google-to-acquire-cloud-migr
+     ation-startup-velostrata/). TechCrunch.
+288. "Google acquires Cask Data to beef up its tools for building and running big data analytics" (https://techcrunch.com/201
+     8/05/16/google-acquires-cask-data-to-beef-up-its-tools-for-building-and-running-big-data-analytics/). TechCrunch.
+     Retrieved July 12, 2018.
+289. "Google acquires GraphicsFuzz, a firm which specializes in testing GPU reliability" (https://www.xda-developers.com/go
+     ogle-acquires-graphicsfuzz/). xda-developers. August 6, 2018. Retrieved August 6, 2018.
+290. "Google acquires GraphicsFuzz, a service that tests Android graphics drivers" (https://techcrunch.com/2018/08/06/goog
+     le-acquires-graphicsfuzz-a-service-that-tests-android-graphics-drivers/). TechCrunch. Retrieved August 7, 2018.
+291. D'Onfro, Jillian (September 19, 2018). "Google's Nest went to great lengths to hide health ambitions when it acquired
+     Seattle start-up" (https://www.cnbc.com/2018/09/19/nest-not-google-bought-senosis-health-start-up-summer-2017.htm
+     l). CNBC. Retrieved October 1, 2018.
+292. "Google acquires customer service automation startup Onward" (https://techcrunch.com/2018/10/02/google-acquires-c
+     ustomer-service-automation-startup-onward/). TechCrunch. Retrieved October 2, 2018.
+293. "Onward joins Google" (https://web.archive.org/web/20181002215223/https://onward.ai/update). onward.ai. Archived
+     from the original (https://onward.ai/update) on October 2, 2018. Retrieved October 2, 2018.
+294. Mirabella, Lorraine (November 28, 2018). "Google acquires Baltimore-based educational technology firm Workbench -
+     Baltimore Sun" (https://web.archive.org/web/20181201181122/https://www.baltimoresun.com/business/bs-bz-google-ac
+     quires-workbench-20181128-story.html). Baltimore Sun. Archived from the original (https://www.baltimoresun.com/busi
+     ness/bs-bz-google-acquires-workbench-20181128-story.html) on December 1, 2018. Retrieved June 7, 2019.
+295. "Google has acquired one of India's most popular train tracking apps - TechCrunch" (https://techcrunch.com/2018/12/1
+     0/where-is-my-train-its-with-google-now). December 10, 2018.
+296. "Where is my Train acquired by Google" (https://acquiredby.co/google-acquisitions/where-is-my-train/4978/).
+     AcquiredBy. Retrieved March 31, 2019.
+297. "Google Cloud is acquiring a research startup founded by some of the top names in DevOps" (https://www.businessinsi
+     der.com/google-cloud-acquires-devops-research-and-assessment-2018-12). December 20, 2018.
+298. "Google picks up company behind Q&A app" (https://www.axios.com/google-acquires-superpod-qa-app-38d68263-712
+     2-447b-9d81-58fadc404cb9.html). January 3, 2019.
+299. "Google buys expert community and 'answer engine' Superpod for $60 million" (https://searchengineland.com/google-b
+     uys-expert-community-and-answer-engine-superpod-for-60-million-310020). Search Engine Land. January 4, 2019.
+     Retrieved January 14, 2019.
+300. "Google buys Israeli data migration co Alooma for $150m" (https://en.globes.co.il/en/article-google-buys-israeli-data-mi
+     gration-co-alooma-1001273938). Globes. February 19, 2019. Retrieved December 21, 2023.
+301. "Google announces intent to acquire Alooma to simplify cloud migration" (https://cloud.google.com/blog/topics/inside-go
+     ogle-cloud/google-announces-intent-to-acquire-alooma-to-simplify-cloud-migration/). Google Cloud Blog. Retrieved
+     February 19, 2019.
+302. Weinberger, Yoni Broyde & Yair. "Alooma signs an agreement to join the Google Cloud family | Alooma" (https://www.al
+     ooma.com/blog/alooma-plans-to-join-google-cloud). www.alooma.com. Retrieved February 19, 2019.
+303. "Nightcorn" (https://web.archive.org/web/20190607051859/https://nightcorn.com/). nightcorn.com. Archived from the
+     original (https://nightcorn.com/) on June 7, 2019. Retrieved June 7, 2019.
+304. "Google to buy analytics software firm Looker for $2.6 billion" (https://www.reuters.com/article/us-looker-m-a-alphabet-i
+     dUSKCN1T71QF). June 7, 2019. Retrieved June 7, 2019.
+305. "Google to acquire Elastifile" (https://cloud.google.com/blog/topics/inside-google-cloud/expanding-our-enterprise-file-sto
+     rage-offerings-to-simplify-the-management-and-scaling-of-data). July 9, 2019. Retrieved October 30, 2019.
+306. "Google discloses its acquisition of mobile learning app Socratic as it relaunches on iOS" (https://techcrunch.com/2019/
+     08/16/google-discloses-its-acquisition-of-mobile-learning-app-socratic-as-it-relaunches-on-ios/). October 16, 2019.
+     Retrieved October 30, 2019.
+307. Novet, Jordan; Elias, Jennifer (November 18, 2019). "Google buys a small cloud partner to make it easier for customers
+     to use VMware on its cloud" (https://www.cnbc.com/2019/11/18/google-buys-cloudsimple-which-helps-run-vmware-wor
+     kloads.html). CNBC. Archived (https://web.archive.org/web/20191119005443/https://www.cnbc.com/2019/11/18/google
+     -buys-cloudsimple-which-helps-run-vmware-workloads.html) from the original on November 19, 2019. Retrieved
+     November 19, 2019.
+308. Takahashi, Dean (December 19, 2019). "Google buys triple-A game dev Typhoon Studio to beef up Stadia" (https://vent
+     urebeat.com/2019/12/19/google-buys-triple-a-game-dev-typhoon-studio-to-beef-up-stadia/). VentureBeat. Archived (htt
+     ps://web.archive.org/web/20191227010715/https://venturebeat.com/2019/12/19/google-buys-triple-a-game-dev-typhoo
+     n-studio-to-beef-up-stadia/) from the original on December 27, 2019. Retrieved December 27, 2019.
+309. Miller, Ron (January 15, 2020). "Google acquires AppSheet to bring no-code development to Google Cloud" (https://tec
+     hcrunch.com/2020/01/14/google-acquires-appsheet-to-bring-no-code-development-to-google-cloud/). TechCrunch.
+     Archived (https://web.archive.org/web/20200116000134/https://techcrunch.com/2020/01/14/google-acquires-appsheet-t
+     o-bring-no-code-development-to-google-cloud/?_guc_consent_skip=1579132924) from the original on January 16,
+     2020. Retrieved January 16, 2020.
+310. Lunden, Ingrid (January 14, 2020). "Google acquires Pointy, a startup to help brick-and-mortar retailers list products
+     online, for $163M" (https://techcrunch.com/2020/01/14/google-is-buying-pointy-a-startup-that-helps-brick-and-mortar-ret
+     ailers-list-products-online/). TechCrunch. Retrieved January 18, 2020.
+311. "Google Cloud acquires Cornerstone Technology to help you migrate your mainframe" (https://cloud.google.com/blog/to
+     pics/inside-google-cloud/helping-customers-migrate-their-mainframe-workloads-to-google-cloud). Google Cloud Blog.
+     Retrieved October 3, 2020.
+312. Bursztynsky, Jessica (June 30, 2020). "Google acquires North, which makes smart glasses similar to Google Glass" (ht
+     tps://www.cnbc.com/2020/06/30/google-acquires-north-augmented-reality-glasses-start-up.html). CNBC. Retrieved
+     July 1, 2020.
+313. Stein, Scott. "Google acquires smartglasses maker North" (https://www.cnet.com/news/google-acquires-smartglasses-
+     maker-north/). CNET. Retrieved July 1, 2020.
+314. "StratoZone" (https://www.stratozone.com/). www.stratozone.com. Retrieved December 14, 2020.
+315. "Dataform is joining Google Cloud" (https://dataform.co/blog/dataform-is-joining-google-cloud). dataform.co. Retrieved
+     December 14, 2020.
+316. "Google quietly acquires Dataform, the UK startup helping businesses manage data warehouses" (https://techcrunch.c
+     om/2020/12/09/google-quietly-acquires-dataform/). TechCrunch. December 9, 2020. Retrieved December 14, 2020.
+317. Chin, Monica (December 16, 2020). "Google acquires Neverware, a company that turns old PCs into Chromebooks" (ht
+     tps://www.theverge.com/2020/12/16/22179242/google-neverware-chromebook-laptops-chrome-os-software). The
+     Verge. Retrieved December 21, 2020.
+318. Salter, Jim (December 16, 2020). "Google bought CloudReady, the largest ChromiumOS distribution" (https://arstechnic
+     a.com/gadgets/2020/12/google-acquired-neverware-makers-of-cloudready-chromeos-variant/). Ars Technica. Retrieved
+     December 16, 2020.
+319. Warren, Tom (July 14, 2022). "Google's Chrome OS Flex is now available for old PCs and Macs" (https://www.theverge.
+     com/2022/7/14/23215019/google-chrome-os-flex-operating-system-pc-mac-available). The Verge. Retrieved July 14,
+     2022.
+320. Kovar, Joseph F. (December 2, 2020). "Google To Acquire Actifio To Beef Up Google Cloud Data Protection" (https://ww
+     w.crn.com/news/storage/google-to-acquire-actifio-to-beef-up-google-cloud-data-protection). CRN. Retrieved January 2,
+     2021.
+321. Feiner, Lauren (November 1, 2019). "Google to acquire Fitbit, valuing the smartwatch maker at about $2.1 billion" (http
+     s://www.cnbc.com/2019/11/01/google-to-acquire-fitbit-valuing-the-smartwatch-maker-at-about-2point1-billion.html).
+     CNBC. Retrieved November 27, 2019.
+322. Bohn, Dieter (November 1, 2019). "Google is buying Fitbit: now what?" (https://www.theverge.com/2019/11/1/2094399
+     3/google-fitbit-acquisition-smartwatch-wearable-fitness-nest-htc-hardware-software). The Verge. Retrieved
+     November 27, 2019.
+323. Harris, Mark (May 7, 2021). "Exclusive: Google Snaps Up Network-On-Chip Startup Provino" (https://spectrum.ieee.or
+     g/google-snaps-up-networkonchip-startup-provino). IEEESpectrum. Retrieved May 25, 2021.
+324. Schoon, Ben (April 5, 2021). "Google acquires 3D audio startup Dysonics" (https://9to5google.com/2021/04/05/google-
+     acquires-3d-audio-startup-dysonics-to-develop-new-audio-hardware-possibly-pixel-buds/). 9to5Google. Retrieved
+     April 5, 2021.
+325. FP, trending (July 28, 2021). "Youtube acquires simsim" (https://www.firstpost.com/tech/news-analysis/youtube-acquire
+     s-simsim-an-indian-e-commerce-platform-to-help-people-find-and-buy-products-9844001.html). 9to5Google. Retrieved
+     April 5, 2021.
+326. Li, Abner (September 3, 2021). "Google Workspace acquires Playspace, a video, screenshare, & whiteboard
+     collaboration tool" (https://9to5google.com/2021/09/03/google-workspace-playspace/). 9to5Google. Retrieved
+     September 5, 2021.
+327. Wiggers, Kyle (October 18, 2021). "DeepMind acquires and open-sources robotics simulator MuJoCo" (https://ventureb
+     eat.com/2021/10/18/deepmind-acquires-and-open-sources-robotics-simulator-mujoco/). VentureBeat.com. Venture
+     Beat. Retrieved November 16, 2021.
+328. Hu, Krystal; Mathews, Eva (January 4, 2022). "Google buys Israeli security startup Siemplify for $500 mln" (https://ww
+     w.reuters.com/markets/deals/google-beefs-up-internet-security-with-siemplify-buyout-2022-01-04/). Reuters.com.
+     Reuters. Retrieved January 4, 2022.
+329. Research, Forrester. "Google acquisition of Siemplify is a knockout punch for standalone SOAR" (https://www.zdnet.co
+     m/article/google-acquisition-of-siemplify-is-a-knockout-punch-for-standalone-soar/). ZDNet. Retrieved January 8, 2022.
+330. "Mandiant Purchase Ups Google's Cybersecurity Offerings" (https://www.morningstar.com/articles/1083286/mandiant-p
+     urchase-ups-googles-cybersecurity-offerings). Morningstar, Inc. March 8, 2022. Retrieved March 9, 2022.
+331. Sisco, Josh; Nellis, Stephen; Olson, Mathew; Krouse, Sarah (March 16, 2022). "Google Buys Hardware Startup
+     Raxium to Fuel AR Ambitions" (https://www.theinformation.com/articles/google-buys-hardware-startup-raxium-to-fuel-ar
+     -ambitions). The Information. Archived (https://web.archive.org/web/20220316183353/https://www.theinformation.com/a
+     rticles/google-buys-hardware-startup-raxium-to-fuel-ar-ambitions) from the original on March 16, 2022. Retrieved
+     March 19, 2022.
+332. Lawler, Richard (May 4, 2022). "Google bought a MicroLED display company that could help make AR headsets better
+     and cheaper" (https://www.theverge.com/2022/5/4/23057579/google-acquires-raxium-microled-ar-vr-displays). The
+     Verge.
+333. Heater, Brian (April 22, 2022). "Intrinsic acquires fellow robotic software firm Vicarious" (https://techcrunch.com/2022/0
+     4/22/alphabet-owned-intrinsic-is-acquiring-fellow-robotic-software-firm-vicarious/). TechCrunch. Retrieved May 3, 2022.
+334. Le Maistre, Ray (April 22, 2022). "MobiledgeX acquired by Google" (https://www.telecomtv.com/content/edge/mobiledg
+     ex-acquired-by-google-cloud-44315/). TelecomTV. Retrieved May 3, 2022.
+335. Heater, Brian (May 13, 2022). "Foreseeti was acquired by Google" (https://nordic9.com/news/foreseeti-was-acquired-by
+     -google/). Nordic9. Retrieved May 13, 2022.
+336. Singh, Manish (October 27, 2022). "Google acquires Twitter-backed AI avatar startup Alter for $100 million" (https://tech
+     crunch.com/2022/10/27/google-acquires-twitter-backed-ai-avatar-startup-alter-for-100-million-source-says/).
+     TechCrunch.
+337. Vidal, Elihay (September 20, 2022). "Google acquires Israeli climatech startup BreezoMeter for over $200 million" (http
+     s://www.calcalistech.com/ctechnews/article/sycbrdpbi). ctech. Retrieved September 23, 2022.
+338. Mollenkamp, Daniel (October 11, 2022). "Google Discreetly Acquires Edtech Analytics Company BrightBytes - EdSurge
+     News" (https://www.edsurge.com/news/2022-10-11-google-discreetly-acquires-edtech-analytics-company-brightbytes).
+     EdSurge.com. EdSurge. Retrieved October 12, 2022.
+339. Schubert, Charlotte (October 26, 2022). "Exclusive: Google quietly acquired a Seattle digital health startup that built an
+     app to monitor breathing" (https://www.geekwire.com/2022/exclusive-google-quietly-acquired-a-seattle-digital-health-sta
+     rtup-that-built-an-app-to-monitor-breathing/). Geekwire. Retrieved October 26, 2022.
+340. "CoMotion spinoff Sound Life Sciences acquired by Google" (https://comotion.uw.edu/blog/comotion-spinoff-sound-life-
+     sciences-acquired-by-google/). CoMotion. Retrieved December 15, 2022.
+341. Crowe, Steve (December 15, 2022). "Intrinsic acquires ROS maker Open Source Robotics Corp" (https://www.therobotr
+     eport.com/intrinsic-acquires-ros-maker-open-source-robotics-corp/). The Robot Report. Retrieved December 15, 2022.
+342. "EU regulators clear Google's maths app deal" (https://www.reuters.com/markets/deals/eu-regulators-clear-googles-ma
+     ths-app-deal-2023-03-28/). Reuters. March 28, 2023. Archived (https://web.archive.org/web/20230328173335/https://w
+     ww.reuters.com/markets/deals/eu-regulators-clear-googles-maths-app-deal-2023-03-28/) from the original on March
+     28, 2023. Retrieved September 22, 2023.
+343. Ivezić, Bernard (June 2, 2023). "Google potvrdio za Jutarnji list: Dovršili smo najveću startup akviziciju u povijesti
+     Hrvatske" (https://novac.jutarnji.hr/novac/startup-report/google-potvrdio-za-jutarnji-list-dovrsili-smo-najvecu-startup-akvi
+     ziciju-u-povijesti-hrvatske-15342213) [Google confirmed to Jutarnji list: We completed the largest startup acquisition in
+     the history of Croatia]. Jutarnji list (in Croatian). Archived (https://web.archive.org/web/20230602203645/https://novac.ju
+     tarnji.hr/novac/startup-report/google-potvrdio-za-jutarnji-list-dovrsili-smo-najvecu-startup-akviziciju-u-povijesti-hrvatske-
+     15342213) from the original on June 2, 2023. Retrieved September 22, 2023.
+344. Warren, Tom (June 5, 2024). "Google acquires Cameyo to integrate Windows app virtualization into ChromeOS" (http
+     s://www.theverge.com/2024/6/5/24171900/google-cameyo-acquisition-chromeos-windows-app-virtualization). The
+     Verge. Retrieved June 8, 2024.
+345. "List of Acquisitions" (https://digital-markets-act-cases.ec.europa.eu/acquisitions). Digital Markets Act (DMA). Retrieved
+     April 16, 2026.
+346. Singh, Manish (January 23, 2025). "Google buys part of HTC's XR business for $250M" (https://techcrunch.com/2025/0
+     1/22/google-buys-part-of-htc-virtual-reality-unit-for-250-million/). TechCrunch. Retrieved March 20, 2025.
+347. "Confirmed: Google buys Wiz for $32B to beef up in cloud security" (https://techcrunch.com/2025/03/18/google-is-buyin
+     g-wiz-for-32b-to-beef-up-in-cloud-security/). TechCrunch.com. March 18, 2025. Retrieved March 18, 2025.
+348. "Google announces agreement to acquire Wiz" (https://blog.google/inside-google/company-announcements/google-agr
+     eement-acquire-wiz/). Google. March 18, 2025.
+349. "Google Is Poised to Acquire Eye-Tracking Startup for Future Glasses" (https://www.bloomberg.com/news/articles/2025
+     -03-11/google-googl-is-poised-to-acquire-eye-tracking-startup-adhawk-for-glasses). Bloomberg. March 11, 2025.
+     Retrieved April 16, 2026.
+350. "Thrilled to share that Galileo AI has been acquired by Google! When Arnaud and I founded Galileo in 2022, the idea of
+     using text prompts to design interfaces felt like a beautiful fiction – ambitious… | Helen Zhou | 31 comments" (https://w
+     ww.linkedin.com/posts/helenzh_thrilled-to-share-that-galileo-ai-has-been-activity-7330712454429057025-OqpV).
+     www.linkedin.com. Retrieved October 6, 2025.
+351. Jolly, Andrew (October 3, 2025). "Google Quantum AI Brings Atlantic Quantum into Its Team" (https://www.hpcwire.com/
+     2025/10/03/google-quantum-ai-brings-atlantic-quantum-into-its-team/). HPCwire. Retrieved October 6, 2025.
+352. Capoot, Ashley (December 22, 2025). "Alphabet to acquire data center and energy infrastructure company Intersect" (h
+     ttps://www.cnbc.com/2025/12/22/alphabet-to-acquire-intersect.html). CNBC. Retrieved December 23, 2025.
+353. Cooper, Daniel (December 11, 2012). "Motorola's retreat continues, sells factories in China and Brazil to Flextronics for
+     $75 million" (https://www.engadget.com/2012/12/11/motorola-flextronics/). Engadget. AOL. Retrieved March 9, 2017.
+354. "Flextronics acquires Motorola Mobility's plants in China, Brazil" (https://www.zdnet.com/article/flextronics-acquires-mot
+     orola-mobilitys-plants-in-china-brazil/). ZDNet. December 11, 2012.
+355. Seifert, Dan (December 19, 2012). "Google sells Motorola Home set top box division to Arris for $2.35 billion" (https://w
+     ww.theverge.com/2012/12/19/3786086/google-sells-motorola-home-to-arris-for-2-35-billion-in-cash-and-stock). The
+     Verge. Vox Media. Retrieved April 7, 2017.
+356. Lardinois, Frederic (December 19, 2012). "Motorola Home Finds A New Home At Arris. Google Sells Broadband Unit
+     For $2.35B To Double Down On Mobile" (https://techcrunch.com/2012/12/19/motorola-home-finds-a-new-home-at-arris-
+     google-sells-broadband-unit-for-2-35b-to-double-down-on-mobile/). TechCrunch. AOL. Retrieved April 7, 2017.
+357. Kang, Cecilia (January 30, 2014). "Google sells Motorola Mobility to Lenovo for $2.91 billion" (https://www.washingtonp
+     ost.com/business/technology/google-sells-motorola-mobility-to-lenovo-for-291-billion/2014/01/29/92836bce-8932-11e3-
+     833c-33098f9e5267_story.html). The Washington Post. Retrieved January 30, 2014.
+358. Etherington, Darrell (February 3, 2017). "Google selling Terra Bella satellite imaging business to Planet" (https://techcru
+     nch.com/2017/02/03/google-selling-terra-bella-satellite-imaging-business-to-planet/). TechCrunch. Archived (https://we
+     b.archive.org/web/20170222062422/https://techcrunch.com/2017/02/03/google-selling-terra-bella-satellite-imaging-busi
+     ness-to-planet/) from the original on February 22, 2017. Retrieved December 18, 2019.
+
+
+ External links
+     Google's subsidiaries – US Securities and Exchange Commission (https://www.sec.gov/Archives/edgar/data/1288776/0
+     00119312507044494/dex2101.htm)
+
+ Retrieved from "https://en.wikipedia.org/w/index.php?title=List_of_mergers_and_acquisitions_by_Alphabet&oldid=1352515431"
+
